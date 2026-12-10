@@ -1,0 +1,28 @@
+{"question_id": 167, "subject": "数学", "question": "设双曲线C:(x^{2})/(a^{2})−(y^{2})/(b^{2})=1(a>0,b>0)的左右焦点分别为F_{1}、F_{2}，过F_{2}作平行于y轴的直线交C于A，B两点，若|F_{1}A|=13,|AB|=10，则C的离心率为___________．", "answer": "3/2", "answer_type": "number"}
+{"question_id": 168, "subject": "数学", "question": "若曲线y=e^{x}+x在点(0,1)处的切线也是曲线y=ln(x+1)+a的切线，则a=__________.", "answer": "ln2", "answer_type": "text"}
+{"question_id": 170, "subject": "数学", "question": "记△ABC内角A、B、C的对边分别为a，b，c，已知sinC=√(2)cosB，a^{2}+b^{2}−c^{2}=√(2)ab （1）求B； （2）若△ABC的面积为3+√(3)，求c．", "answer": "（1）B=π/3 （2）2√(2)", "answer_type": "text"}
+{"question_id": 171, "subject": "数学", "question": "已知A(0,3)和P(3,3/2)为椭圆C:(x^{2})/(a^{2})+(y^{2})/(b^{2})=1(a>b>0)上两点. （1）求C的离心率; （2）若过P的直线l交C于另一点B，且△ABP的面积为9，求l的方程．", "answer": "（1）1/2 （2）直线l的方程为3x-2y-6=0或x-2y=0", "answer_type": "text"}
+{"question_id": 175, "subject": "数学", "question": "(1+5i)i的虚部为（ ） A. −1 B. 0 C. 1 D. 6", "answer": "C", "answer_type": "letter"}
+{"question_id": 176, "subject": "数学", "question": "设全集U={x|x是小于9的正整数}，集合A={1,3,5}，则∁_{U}A中元素个数为（ ） A. 0 B. 3 C. 5 D. 8", "answer": "C", "answer_type": "letter"}
+{"question_id": 177, "subject": "数学", "question": "若双曲线C的虚轴长为实轴长的√(7)倍，则C的离心率为（ ） A. √(2) B. 2 C. √(7) D. 2√(2)", "answer": "D", "answer_type": "letter"}
+{"question_id": 178, "subject": "数学", "question": "若点(a,0)(a>0)是函数y=2tan(x−π/3)的图象的一个对称中心，则a的最小值为（ ） A. π/4 B. π/2 C. π/3 D. (4π)/3", "answer": "C", "answer_type": "letter"}
+{"question_id": 179, "subject": "数学", "question": "设f(x)是定义在R上且周期为2的偶函数，当2≤x≤3时，f(x)=5−2x，则f(−3/4)=（ ） A. −1/2 B. −1/4 C. 1/4 D. 1/2", "answer": "A", "answer_type": "letter"}
+{"question_id": 180, "subject": "数学", "question": "帆船比赛中，运动员可借助风力计测定风速的大小和方向，测出的结果在航海学中称为视风风速，视风风速对应的向量，是真风风速对应的向量与船行风速对应的向量之和，其中船行风速对应的向量与船速对应的向量大小相等，方向相反.图1给出了部分风力等级、名称与风速大小的对应关系.已知某帆船运动员在某时刻测得的视风风速对应的向量与船速对应的向量如图2（风速的大小和向量的大小相同），单位（m/s），则真风为（ ） 等级 风速大小m/s 名称 2 1.1~3.3 轻风 3 3.4~5.4 微风 4 5.5~7.9 和风 5 8.0~10.1 劲风 [图] A. 轻风 B. 微风 C. 和风 D. 劲风", "answer": "A", "answer_type": "letter"}
+{"question_id": 183, "subject": "数学", "question": "在正三棱柱ABC−A_{1}B_{1}C_{1}中，D为BC中点，则（ ） A. AD⊥A_{1}C B. BC⊥平面AA_{1}D C. CC_{1}//平面AA_{1}D D. AD//A_{1}B_{1}", "answer": "BC", "answer_type": "text"}
+{"question_id": 184, "subject": "数学", "question": "设抛物线C:y^{2}=6x的焦点为F，过F的直线交C于A、B，过F且垂直于AB的直线交l:x=−3/2于E，过点A作准线l的垂线，垂足为D，则（ ） A. |AD|=|AF| B. |AE|=|AB| C. |AB|≥6 D. |AE|⋅|BE|≥18", "answer": "ACD", "answer_type": "text"}
+{"question_id": 186, "subject": "数学", "question": "若直线y=2x+5是曲线y=e^{x}+x+a的切线，则a=_________.", "answer": "4", "answer_type": "number"}
+{"question_id": 187, "subject": "数学", "question": "若一个等比数列的前4项和为4，前8项和为68，则该等比数列的公比为_________.", "answer": "±2", "answer_type": "text"}
+{"question_id": 189, "subject": "数学", "question": "为研究某疾病与超声波检查结果的关系，从做过超声波检查的人群中随机调查了1000人，得到如下列联表： 超声波检查结果 组别 正常 不正常 合计 患该疾病 20 180 200 未患该疾病 780 20 800 合计 800 200 1000 （1）记超声波检查结果不正常者患该疾病的概率为P，求P的估计值； （2）根据小概率值α=0.001的独立性检验，分析超声波检查结果是否与患该疾病有关. 附χ^{2}=(n(ad−bc)^{2})/((a+b)(c+d)(a+c)(b+d))， P(x^{2}⩾k) 0.005 0.010 0.001 k 3.841 6.635 10.828", "answer": "（1）9/10 （2）有关", "answer_type": "text"}
+{"question_id": 190, "subject": "数学", "question": "设数列{a_{n}}满足a_{1}=3，(a_{n+1})/n=(a_{n})/(n+1)+1/(n(n+1)) （1）证明：{na_{n}}为等差数列； （2）设f(x)=a_{1}x+a_{2}x^{2}+⋯+a_{m}x^{m}，求f(−2)．", "answer": "（1）证明见解析； （2）f(-2)=7/9-((3m+7)(-2)^{m})/9", "answer_type": "text"}
+{"question_id": 194, "subject": "数学", "question": "样本数据6,8,4,5,12的中位数为（ ） A. 5 B. 6 C. 8 D. 9", "answer": "B", "answer_type": "letter"}
+{"question_id": 195, "subject": "数学", "question": "已知平面向量a，b⃗不共线，且2a+yb⃗=xa，则（ ） A. x=2，y=−3 B. x=−2，y=3 C. x=2，y=3 D. x=−2，y=−3", "answer": "A", "answer_type": "letter"}
+{"question_id": 196, "subject": "数学", "question": "已知集合A={sin(7π)/6,cos(5π)/3,tan(5π)/4}，B={−(√(3))/2,−1/2,1}，则A∩B=（ ） A. {−(√(3))/2,−1/2} B. {−(√(3))/2,1} C. {−1/2,1} D. {−(√(3))/2,−1/2,1}", "answer": "C", "answer_type": "letter"}
+{"question_id": 197, "subject": "数学", "question": "曲线y=5x+8lnx在点(1,5)处的切线方程为（ ） A. y=3x+2 B. y=5x C. y=8x−3 D. y=13x−8", "answer": "D", "answer_type": "letter"}
+{"question_id": 198, "subject": "数学", "question": "已知抛物线C_{1}:y^{2}=2p_{1}x（p_{1}>0）和C_{2}:x^{2}=2p_{2}y（p_{2}>0）均经过点(4,8)，则C_{1}的焦点与C_{2}的焦点之间的距离为（ ） A. 12 B. 4√(5) C. 6 D. (√(65))/2", "answer": "D", "answer_type": "letter"}
+{"question_id": 199, "subject": "数学", "question": "已知函数f(x)=(x+2)/(e^{x}+a)的最大值为1，则a=（ ） A. 1/2 B. 1 C. 3/2 D. 2", "answer": "B", "answer_type": "letter"}
+{"question_id": 202, "subject": "数学", "question": "设z=3+2i，则（ ） A. z=3−2i B. |z|=5 C. z^{2}=5+12i D. (z+3)/(z−i)∈R", "answer": "ACD", "answer_type": "text"}
+{"question_id": 203, "subject": "数学", "question": "在空间中，A、B为两个定点，动点C到直线AB的距离为2，动点D到直线AB的距离为1．若二面角C−AB−D为60°，则（ ） A. ∠CAD≥60° B. CD≥√(3) C. 当AB⊥CD时，CD⊥平面ABD D. 当AB⊥平面ACD时，AC⊥AD", "answer": "BC", "answer_type": "text"}
+{"question_id": 205, "subject": "数学", "question": "双曲线5x^{2}−6y^{2}=1的离心率为__________．", "answer": "(√(66))/6", "answer_type": "text"}
+{"question_id": 206, "subject": "数学", "question": "已知f(x)=2sin(ax+θ)（a∈Z，0≤θ<2π）是偶函数，f(x)在区间(0,π/2)单调递增．则θ=__________，f((2π)/3)=__________．", "answer": "①. (3π)/2 ②. 1", "answer_type": "text"}
+{"question_id": 208, "subject": "数学", "question": "如图，在直三棱柱ABC−A_{1}B_{1}C_{1}中，∠ACB=90°，AC=BC，D，E分别为AB，AC_{1}的中点． [图] （1）证明：DE//平面BCC_{1}B_{1}； （2）设CC_{1}=2，直线DE与平面ACC_{1}A_{1}所成的角为45°，求直线DE到平面BCC_{1}B_{1}的距离．", "answer": "（1）由题意证明如下： 如图，作出符合题意图形，连接BC_{1}，  在△ABC_{1}中，D，E分别为AB，AC_{1}中点，∴DE//BC_{1}， ∵DE⊄平面BCC_{1}B_{1}，BC_{1}⊂平面BCC_{1}B_{1}， ∴DE//平面BCC_{1}B_{1} （2）距离为1", "answer_type": "text"}
+{"question_id": 209, "subject": "数学", "question": "已知在△ABC中，AB=3，BC=2√(3)，cosB=(√(3))/3． （1）求cosA； （2）设D，E两点满足：D在BA的延长线上，DE//BC，AE⊥AC．若DE=√(6)，求CE．", "answer": "（1）1/3 （2）3√(5)", "answer_type": "text"}

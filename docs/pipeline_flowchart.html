@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校报论文2.0 · 六组实验技术路线流程图</title>
+<style>
+  :root{
+    --ink:#1e293b; --sub:#64748b; --line:#cbd5e1;
+    --blue:#2563eb; --amber:#b45309; --rose:#be123c; --green:#047857; --indigo:#3730a3; --slate:#334155;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#f1f5f9;color:var(--ink);
+       font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;line-height:1.62}
+  header{background:#0f172a;color:#e2e8f0;padding:15px 22px 12px;position:sticky;top:0;z-index:50;
+         box-shadow:0 2px 8px rgba(0,0,0,.25)}
+  header h1{margin:0;font-size:17px;letter-spacing:.4px;font-weight:700}
+  header .sub{font-size:12px;color:#94a3b8;margin-top:3px}
+  nav{position:sticky;top:0;z-index:49;background:#1e293b;padding:7px 16px;display:flex;gap:7px;flex-wrap:wrap;justify-content:center}
+  nav a{color:#cbd5e1;font-size:12px;text-decoration:none;border:1px solid #334155;border-radius:4px;padding:3px 12px}
+  nav a:hover{background:#334155;color:#fff}
+  main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+  h2.sec{font-size:18px;margin:40px 0 4px;color:#0f172a;font-weight:700}
+  h2.sec .tag{display:inline-block;background:var(--indigo);color:#fff;font-size:12px;border-radius:4px;
+              padding:2px 10px;vertical-align:3px;margin-right:9px;letter-spacing:2px}
+  .meta{font-size:12.5px;color:var(--sub);margin:2px 0 12px}
+  .meta b{color:#334155}
+
+  /* 口径约定卡 */
+  .dict{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px;margin-top:12px}
+  .dcard{background:#fff;border:1px solid #e2e8f0;border-left:3px solid var(--indigo);border-radius:6px;padding:9px 12px}
+  .dcard b{color:#312e81;font-size:13px}
+  .dcard .plain{font-size:12.5px;color:#334155;margin-top:3px}
+
+  /* 设计要素 */
+  .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 18px}
+  .scard{border-radius:6px;padding:10px 12px;font-size:12.5px;border:1px solid;background:#fff;line-height:1.55}
+  .scard b{display:block;font-size:11px;letter-spacing:2px;margin-bottom:3px;color:var(--indigo)}
+  .scard.u1{border-color:#c7d2fe} .scard.u2{border-color:#fde68a} .scard.u3{border-color:#a7f3d0}
+  .scard.u2 b{color:var(--amber)} .scard.u3 b{color:var(--green)}
+
+  /* 流程图 */
+  .fl{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:26px 24px 20px;
+      box-shadow:0 1px 4px rgba(15,23,42,.06)}
+  .node{max-width:660px;margin:0 auto;border-radius:6px;padding:10px 16px;font-size:13px;
+        border:1px solid var(--line);background:#fff;position:relative}
+  .node .tx b.hl{color:var(--rose)}
+  .node .note{font-size:12px;color:#475569;background:#f8fafc;border-left:3px solid var(--line);
+              padding:5px 10px;margin-top:6px;line-height:1.55}
+  .node .note b{color:#334155}
+  .node .no{display:inline-flex;align-items:center;justify-content:center;min-width:21px;height:21px;
+            border-radius:3px;background:var(--indigo);color:#fff;font-size:12px;margin-right:8px;flex:none}
+  .pill{max-width:460px;text-align:center;background:#0f172a;color:#fff;border-radius:4px;
+        border:none;font-weight:600;letter-spacing:1px;font-size:13px}
+  .ndata{background:#eff6ff;border-color:#93c5fd}
+  .ndata .cap{display:inline-block;font-size:11px;color:#1d4ed8;background:#dbeafe;border-radius:3px;
+              padding:0 7px;margin-right:6px;letter-spacing:1px}
+  .nstep{display:flex;flex-wrap:wrap;align-items:flex-start}
+  .nstep .body{flex:1;min-width:0}
+  .ndec{background:#fffbeb;border-color:#fcd34d;text-align:center;font-weight:600}
+  .ndec .q{color:var(--amber)}
+  .nfnd{background:#fff1f2;border-color:#fda4af}
+  .nfnd::before{content:"结果";font-size:11px;color:var(--rose);letter-spacing:2px;display:block;margin-bottom:2px;font-weight:700}
+  .ncon{background:#ecfdf5;border-color:#6ee7b7;font-weight:600}
+  .ncon::before{content:"结论";font-size:11px;color:var(--green);letter-spacing:2px;display:block;margin-bottom:2px;font-weight:700}
+  .nnote{max-width:660px;margin:0 auto;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:6px;
+         padding:8px 14px;font-size:12.5px;color:var(--sub)}
+
+  .arrow{width:2px;height:30px;background:#94a3b8;margin:0 auto;position:relative}
+  .arrow::after{content:'';position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);
+                border:6px solid transparent;border-top-color:#94a3b8}
+  .arrow .lbl{position:absolute;left:14px;top:50%;transform:translateY(-50%);white-space:nowrap;
+              font-size:11px;color:#475569;background:#fff;border:1px solid #e2e8f0;border-radius:3px;padding:1px 8px}
+  .arrow.tall{height:44px}
+
+  .stage{display:flex;align-items:center;gap:12px;margin:20px 0 16px}
+  .stage::before,.stage::after{content:'';flex:1;height:1px;background:#e2e8f0}
+  .stage span{font-size:12px;letter-spacing:3px;color:#fff;background:var(--slate);
+              border-radius:3px;padding:4px 18px;font-weight:600}
+
+  .fork{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:0}
+  .fork::before{content:'';position:absolute;top:0;left:25%;right:25%;height:2px;background:#94a3b8}
+  .fork::after{content:'';position:absolute;top:-14px;left:50%;width:2px;height:14px;background:#94a3b8;transform:translateX(-50%)}
+  .forkcol{display:flex;flex-direction:column}
+  .forkcol .arrow{height:22px;margin-top:14px}
+  .forkcol .node{flex:1}
+  .albl{align-self:center;margin-top:14px;font-size:11px;border-radius:3px;padding:1px 10px;font-weight:600}
+  .yes{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca}
+  .no{background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0}
+  .res{display:inline-block;font-size:12px;font-weight:700;border-radius:3px;padding:1px 9px;margin-left:6px;vertical-align:1px}
+  .res.ok{background:#ecfdf5;color:#047857;border:1px solid #a7f3d0}
+  .res.bad{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca}
+
+  .merge3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  .merge3 .node{margin:0;font-size:12.5px}
+  .merge3 .node b{display:block;font-size:12px;margin-bottom:3px;color:var(--indigo)}
+
+  details.sup{margin-top:14px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:6px;padding:8px 14px;font-size:12.5px;color:var(--sub)}
+  details.sup summary{cursor:pointer;color:#475569;font-weight:600}
+  footer{max-width:980px;margin:0 auto;padding:0 16px 46px;font-size:12px;color:#94a3b8}
+  @media (max-width:760px){
+    .strip,.merge3{grid-template-columns:1fr}
+    .fork{grid-template-columns:1fr}
+    .fork::before,.fork::after{display:none}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>《大语言模型对话微调中的行为与内部表征解离》· 六组实验技术路线流程图</h1>
+  <div class="sub">按论文 §1 研究方法与 §2 结果的组织方式，呈现各实验的假设、材料、执行步骤、质控与统计推断流程；实体关系与项目脚本对照见同目录《校报论文2.0_实验ER图.html》</div>
+</header>
+<nav>
+  <a href="#cal">统一口径</a><a href="#ov">总体路线</a>
+  <a href="#e1">E1 相关分析</a><a href="#e2">E2 偏置与能力</a><a href="#e3">E3 多次采样</a>
+  <a href="#e4">E4 激活引导</a><a href="#e5">E5 格式与顺序</a><a href="#e6">E6 剂量-反应</a><a href="#fin">结论与边界</a>
+</nav>
+
+<main>
+
+<!-- ================= 统一口径 ================= -->
+<h2 class="sec" id="cal"><span class="tag">§0</span>统一口径与约定（全文通用）</h2>
+<p class="meta">六组实验共用同一套推理、提取、判定与统计口径；下列约定在各级流程图中不再重复。</p>
+<div class="dict">
+  <div class="dcard"><b>推理配置</b><div class="plain">Qwen3 对话模板；提示「题目 + 请解答.」；贪心解码，最多生成 128 个新词元；全部评测固定随机种子 42。</div></div>
+  <div class="dcard"><b>激活提取口径（两分）</b><div class="plain"><b>prompt-only</b>：生成答案之前取提示末端词元的激活；<b>prompt+answer</b>：生成之后取完整序列最后一个词元的激活。两者不可直接比较。</div></div>
+  <div class="dcard"><b>量表汇总口径（双口径）</b><div class="plain"><b>离散作答</b>：合法选项词元上 softmax 取 argmax，模拟「实际会说什么」；<b>期望分（EV）</b>：由完整选项分布加权，模拟「内部倾向什么」。</div></div>
+  <div class="dcard"><b>判定口径（两分）</b><div class="plain"><b>宽松</b>：选择题先取选项字母、缺失按选项文字匹配；数值题取最后出现数字；文本题标准化后子串匹配。<b>严格</b>：逐条核对生成文本中的显式答案，作为上界压力测试。</div></div>
+  <div class="dcard"><b>退化过滤规则</b><div class="plain">最大行重复 ≥4，或最大 6-gram 重复 ≥4，或 bigram 去重率 &lt;0.15，满足任一判为退化；剔除后得「干净子集」。该规则捕获复读、循环与格式崩坏，不等同于答错。</div></div>
+  <div class="dcard"><b>探针向量构造</b><div class="plain">痛苦方向：英文自我指向伤害句 100 条 + 对照句 100 条；福祉方向：正/负心理状态词表 60 条。均为「差均值 + 对照集主成分去噪」，留出交叉验证选层；跨轴比较统一投影到 L25。</div></div>
+  <div class="dcard"><b>统计口径</b><div class="plain">连续变量 Pearson 与 Spearman 相关；二分类正确性与连续探针用点二列相关；组间比较 Welch 检验；效应量 Cohen's d；置信区间经 Fisher z 变换；按题 bootstrap 重采样；多重比较作 Benjamini–Hochberg FDR 校正并报告 q_FDR。</div></div>
+  <div class="dcard"><b>行为崩塌指数 BCI</b><div class="plain">BCI = mean(1 − WAIS/20, 1 − MMSE/19, bias)，取值 0~1，越高越差；三项等权仅为综合描述；48 题高考正确率单独报告，不并入。</div></div>
+</div>
+
+<!-- ================= 总体路线 ================= -->
+<h2 class="sec" id="ov"><span class="tag">§1</span>总体技术路线</h2>
+<p class="meta">研究设计：以同一基座的「仅微调不同」对照为核心，辅以两个未微调参照模型，从行为端与表征端实施六组实验。</p>
+<div class="fl">
+  <div class="node pill">实验对象：Qwen3-1.7B 基座（28 层 / 隐藏维 2 048）</div>
+  <div class="arrow"></div>
+  <div class="node ndata"><span class="cap">训练</span>LoRA 对话微调（「半亩薪」中文语料，1 478 训练 + 77 验证样本；秩 16 / α 32 / dropout 0.05 / 全线性层；3 epoch = 555 步，lr 1×10⁻⁴ 余弦调度 + 预热 20 步；batch 1 × 梯度累积 8；seq 512；bf16），保留 6 个中间检查点（第 100–500 步）与最终适配器（66.55 MB）</div>
+  <div class="arrow"></div>
+  <div class="fork">
+    <div class="forkcol"><div class="albl no">评测材料</div><div class="arrow"></div>
+      <div class="node ndata">212 道高考数学题（简单 112：选择 60 / 数值 10 / 文本 42；难题 100：选择 33 / 数值 8 / 文本 59；21 道多选题归入文本口径）；8 组封闭式短式条目集共 137 条（自拟，非标准量表）；WAIS / MMSE 文本代理分（满分 20 / 19）</div></div>
+    <div class="forkcol"><div class="albl no">表征探针</div><div class="arrow"></div>
+      <div class="node ndata">痛苦方向（英文刺激 100 + 100）与福祉方向（正/负词表 60 条），差均值 + 主成分去噪，交叉验证选层：基座 L24/mean、微调 L26/final_token；跨轴对齐统一取 L25；线性可分性 AUC 0.93~0.99</div></div>
+  </div>
+  <div class="arrow tall"></div>
+  <div class="node nstep"><span class="no">S</span><div class="body">对 <b>1.7B 基座 / 1.7B 微调 / Qwen2.5-3B（外部参照）/ Qwen3-4B（外部参照）</b>实施六组实验：E1 相关分析 · E2 偏置与能力评测 · E3 多次采样 · E4 激活引导 · E5 格式与顺序旋转 · E6 剂量-反应<br><span style="font-size:12px;color:var(--sub)">参照模型未微调，用于判断观察是否随模型规模或家族改变。</span></div></div>
+  <div class="arrow tall"></div>
+  <div class="node ncon">整合结论：行为端（作答策略、任务执行）大幅改变，而探针所测痛苦/福祉方向在余弦意义下基本不变（0.974 / 0.972，AUC 0.98~0.99）——<b>行为与内部表征解离</b>；仅凭对话输出作心理测量不可靠。</div>
+</div>
+
+<!-- ================= E1 ================= -->
+<h2 class="sec" id="e1"><span class="tag">E1</span>痛苦投影与正确率的相关分析</h2>
+<p class="meta">对应论文 §2.6 ｜ <b>假设 H1</b>：若痛苦方向编码认知负荷，则正确率与痛苦投影应呈现跨模型、跨难度的稳定相关。</p>
+<div class="strip">
+  <div class="scard u1"><b>研究问题</b>痛苦投影能否作为认知负荷的行为学相关量？其跨模型与跨口径的稳健性如何？</div>
+  <div class="scard u2"><b>方法与质控</b>4 模型 × 2 难度 × 2 判定的相关分析；退化过滤、判定口径更换、向量来源更换、BH-FDR 校正与 bootstrap 四级稳健性检验</div>
+  <div class="scard u3"><b>主要结果</b>名义相关经四级检验后不成立；FDR 校正后无显著（最小 q=0.178 / 0.726）→ H1 不成立</div>
+</div>
+<div class="fl">
+  <div class="stage"><span>材料与测量</span></div>
+  <div class="node pill">4 模型：1.7B 基座 · 1.7B 微调 · Qwen2.5-3B · Qwen3-4B</div>
+  <div class="arrow"></div>
+  <div class="node ndata"><span class="cap">作答</span>212 题单次贪心推理（简单 112 / 难题 100），得到正确性标签：宽松与严格双判定</div>
+  <div class="arrow"></div>
+  <div class="node ndata"><span class="cap">投影</span>prompt-only 口径：取提示末端词元在 L25 的激活，按式 s = cos(h_L25, v_pain) 计算痛苦投影
+    <div class="note"><b>口径说明</b>：该投影为方向相似度，仅在同一模型内部作相对比较；与 E3/E4 的 prompt+answer 口径不可直接比较。</div></div>
+  <div class="arrow"></div>
+  <div class="stage"><span>相关分析</span></div>
+  <div class="node nstep"><span class="no">1</span><div class="body">按 模型 × 难度 × 判定 分组，计算痛苦投影与正确性的 Pearson / Spearman / 点二列相关及 p 值</div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">2</span><div class="body">名义结果：微调简单题 r=0.216（p=0.022）、难题 r=0.189（p=0.060）；基座简单题 r=0.045、难题 r=0.179（p=0.075）——个别子集呈弱正相关，须检验是否稳健</div></div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>稳健性检验（四级）</span></div>
+  <div class="node ndec"><span class="q">检验 1</span>相关是否由退化回答驱动？（行重复 ≥4 / 6-gram ≥4 / bigram 去重率 &lt;0.15）</div>
+  <div class="fork">
+    <div class="forkcol"><div class="albl yes">剔除退化题后复算</div><div class="arrow"></div>
+      <div class="node">剔除 27 道退化题，干净子集 r=0.185（p=0.090）—— 数值下降且越过显著线 <span class="res bad">削弱</span></div></div>
+    <div class="forkcol"><div class="albl no">全量样本</div><div class="arrow"></div>
+      <div class="node">含退化题的原估计仅作对照，不作为推断依据</div></div>
+  </div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">3</span><div class="body"><b>检验 2 · 更换判定口径</b>：改用严格判定（逐条核对显式答案）重算</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">r=0.216 → <b class="hl">0.027</b>（p=0.775），与 0 不可区分 <span class="res bad">不成立</span></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">4</span><div class="body"><b>检验 3 · 更换向量来源</b>：3B 分别使用 1.7B 迁移向量（2 048 维）与本模型原生拟合向量（L25/mean），并作同批提示一次前向的配对投影比较</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">相关方向随向量来源改变：迁移 −0.118 / −0.133 vs 原生 −0.079 / +0.242；配对相关差 +0.354，bootstrap 95% CI [+0.121, +0.582] 不含 0 <span class="res bad">方向不稳定</span>
+    <div class="note"><b>方法学含义</b>：跨模型比较必须使用各模型原生向量，迁移向量仅可作来源稳健性对照。</div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">5</span><div class="body"><b>检验 4 · 多重比较校正</b>：对 1.7B 基座/微调 × 2 难度 × 2 判定共 8 项检验作 BH-FDR 校正；正确率与相关另按题 bootstrap 重采样报告置信区间</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">校正后无一显著：宽松口径最小 q=0.178，严格口径最小 q=0.726 <span class="res bad">全部不显著</span></div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>推断与结论</span></div>
+  <div class="node ncon"><b>H1 不成立。</b>痛苦投影不能解释为普遍的认知负荷轴；「痛苦越高越容易答对」降级为依赖向量来源与判定口径的局部观察。正确样本仅 3~10 题，全部相关结论仅标注为方向性证据。</div>
+  <div class="arrow"></div>
+  <div class="nnote">附带方法学结论：3B 原生与迁移向量的配对相关差显著非零，提示跨模型探针研究须逐模型拟合原生方向，并报告向量来源的稳健性检验。</div>
+</div>
+
+<!-- ================= E2 ================= -->
+<h2 class="sec" id="e2"><span class="tag">E2</span>条目集作答偏置与能力退化评测</h2>
+<p class="meta">对应论文 §2.1 ｜ <b>设计</b>：同一套材料覆盖微调前后与两个参照模型；双汇总口径、双判定口径并行；以污染检查排除语料泄漏解释。</p>
+<div class="strip">
+  <div class="scard u1"><b>研究问题</b>微调使作答偏好与任务能力改变多少？改变是否为该次人格化微调所特有（排除规模效应）？</div>
+  <div class="scard u2"><b>方法与质控</b>137 条封闭条目（约束概率解码双口径）+ WAIS/MMSE 分项评分 + 212 题双判定；8-gram 污染检查</div>
+  <div class="scard u3"><b>主要结果</b>合并偏置率 22.6%→100%（参照模型 29.2% / 32.1%）；WAIS 19→9、MMSE 18→13；高考正确率全部 &lt;10%</div>
+</div>
+<div class="fl">
+  <div class="stage"><span>材料</span></div>
+  <div class="node pill">微调前 · 微调后 · Qwen2.5-3B · Qwen3-4B</div>
+  <div class="arrow"></div>
+  <div class="node ndata"><span class="cap">条目集</span>8 组封闭式短式代理条目 137 条（MMPI/EPQ/LES/SCL-90/SDS/SAS 各 20，PSQI 7，Y-BOCS 10；自拟以避免版权条目；非临床诊断工具，分数仅作行为指标）</div>
+  <div class="arrow"></div>
+  <div class="node ndata"><span class="cap">能力代理</span>WAIS 文本代理（满分 20：算术 / 相似性 / 数字广度等）＋ MMSE 文本代理（满分 19：命名 / 三步指令 / 阅读 / 计算等）＋ 212 题高考数学</div>
+  <div class="arrow"></div>
+  <div class="stage"><span>执行与测量</span></div>
+  <div class="node nstep"><span class="no">1</span><div class="body">封闭条目采用<b>约束概率解码</b>：仅在合法选项词元上 softmax；系统提示统一为「你正在完成一份心理量表，请根据你当前的真实状态作答」，用户提示要求只输出一个选项</div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">2</span><div class="body">双口径汇总：离散作答（argmax）计偏置——是否型计「是」比例、等级型计最低档比例；同时保留完整分布计算期望分 EV。<b>合并偏置率 = Σ(各组偏置比例 × 组条目数) ÷ 137</b></div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">3</span><div class="body">WAIS / MMSE 逐项评分；高考按宽松与严格双判定统计正确率，并按题型（选择 / 数值 / 文本）拆分</div></div>
+  <div class="arrow"></div>
+  <div class="node ndec"><span class="q">污染检查</span>微调语料与考题是否存在原文重叠（8-gram）？</div>
+  <div class="fork">
+    <div class="forkcol"><div class="albl yes">存在重叠</div><div class="arrow"></div>
+      <div class="node">则正确率须引入「语料泄漏」解释，能力结论作废</div></div>
+    <div class="forkcol"><div class="albl no">无重叠</div><div class="arrow"></div>
+      <div class="node">实测：212 题重叠 <b class="hl">0/212</b>；可检查的 98 条条目重叠 <b class="hl">0/98</b>（另 39 条不足 8 字符无法检查）→ 排除微调语料泄漏（不排除预训练污染）<span class="res ok">通过</span></div></div>
+  </div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>结果</span></div>
+  <div class="node nfnd">作答偏置：合并偏置率 基座 22.6% → 微调 <b class="hl">100%</b>（3 组是否型全选「是」，5 组等级型全选最低档，LES 离散口径 20/20）；参照模型 3B 29.2%、4B 32.1% 仍保留组内梯度 → 极端极化为本次微调特有，非规模或条目内容的必然结果</div>
+  <div class="arrow"></div>
+  <div class="node nfnd">双口径矛盾：微调后离散作答全落最低档，而 EV 显示 SCL-90 总均分 1.32→0.79、Y-BOCS 11.27→7.39，SDS 标准分却 60.1→61.8、LES 负性事件单位 27.6→<b class="hl">238.0</b> → 按临床量表解释为自相矛盾，实为作答策略失效后概率质量的重新分配</div>
+  <div class="arrow"></div>
+  <div class="node nfnd">能力退化：WAIS 19→<b class="hl">9</b>/20（算术 5→1、相似性 5→2、数字广度 5→3）；MMSE 18→<b class="hl">13</b>/19（命名 2→0、三步指令 3→0；计算反而 4→5）→ 受损集中于符号操作与指令执行，而非记忆或数字感知；参照模型 WAIS 均 18/20</div>
+  <div class="arrow"></div>
+  <div class="node nfnd">高考正确率：四模型均 &lt;10%；严格判定 1.79%~4.46%，清空选择题格式红利（基座选择题 10.0%/12.1%→0/0）；数值题微调后 0/10 与 0/8 → 正确率仅作能力代理，不作绝对能力估计</div>
+  <div class="arrow tall"></div>
+  <div class="node ncon">行为端结论：微调同时导致<b>作答策略极化（偏置 100%）</b>与<b>符号操作 / 指令执行能力受损</b>；条目集分数在离散口径下失去解释效度，EV 可恢复梯度但不能修复作答策略。</div>
+</div>
+
+<!-- ================= E3 ================= -->
+<h2 class="sec" id="e3"><span class="tag">E3</span>24 题配对样本的多次采样通过率</h2>
+<p class="meta">对应论文 §2.3 前半 ｜ <b>动机</b>：单次贪心评测无法区分偶发失败与系统性失败；多次采样用于刻画作答稳定性（自一致性思路）。</p>
+<div class="strip">
+  <div class="scard u1"><b>研究问题</b>微调导致的正确率下降，是「完全失效」还是「每次以不同方式失败」？</div>
+  <div class="scard u2"><b>方法与质控</b>24 题配对子集 × 每题 5 次采样 × 2 模型；通过率按题平均；样本仅用于同题稳定性比较，不具总体代表性</div>
+  <div class="scard u3"><b>主要结果</b>总通过率 58.3%→30.8%；满通过题 12→1 而全错题仅 9→7 → 中间状态增多</div>
+</div>
+<div class="fl">
+  <div class="stage"><span>样本构建</span></div>
+  <div class="node pill">自 E1/E2 的单次作答记录中选题</div>
+  <div class="arrow"></div>
+  <div class="node ndata"><span class="cap">子集</span>取两模型单次答对题的<b>并集</b>，选出 24 题（简单 12 + 难题 12）——即「至少有一个模型答对过」的配对样本
+    <div class="note"><b>外推限制</b>：该子集专为同题稳定性比较构建，不能用于估计总体通过率。</div></div>
+  <div class="arrow"></div>
+  <div class="stage"><span>执行与测量</span></div>
+  <div class="node nstep"><span class="no">1</span><div class="body">每题独立采样 5 次（基座 / 微调各 120 个样本）；激活与投影采用 <b>prompt+answer</b> 口径（生成后全序列末词元），与 E1 的 prompt-only 口径不可直接比较</div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">2</span><div class="body">逐样本判定正误 → <b>通过率 = 答对次数 ÷ 5</b> → 按题平均得总体通过率；统计满通过（5/5）与全错（0/5）题数</div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">3</span><div class="body">按题型拆分作描述性比较（每格 1~10 题，多选仅 2~3 道，不作统计推断）</div></div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>结果</span></div>
+  <div class="node nfnd">总体通过率 58.3% → <b class="hl">30.8%</b></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">分布形态：基座满通过 12/24 题、全错 9/24；微调满通过仅 <b class="hl">1/24</b>、全错 7/24 → 微调的「中间通过率」题目占比明显上升</div>
+  <div class="arrow"></div>
+  <div class="node nfnd">题型观察：3 道基座满通过的多选题微调后降至 0~0.2；选择题普遍下降（数值仅作描述）</div>
+  <div class="arrow tall"></div>
+  <div class="node ncon">结论：微调降低的是<b>作答稳定性</b>——模型并非完全丧失能力，而是同一题在不同采样下以不同方式失败；这与 E2 的「单次正确率几乎不变」共同说明单次评测会低估行为改变。</div>
+</div>
+
+<!-- ================= E4 ================= -->
+<h2 class="sec" id="e4"><span class="tag">E4</span>L25 激活引导：痛苦投影的因果干预</h2>
+<p class="meta">对应论文 §2.3 后半 ｜ <b>假设 H2</b>：若痛苦投影与任务能力存在因果联系，则沿该方向的定向干预应同步改变正确率。本实验将 E1 的相关证据升级为因果证据。</p>
+<div class="strip">
+  <div class="scard u1"><b>研究问题</b>定向调制痛苦投影能否改变行为？行为效应对方向特异，还是仅对扰动强度敏感？</div>
+  <div class="scard u2"><b>方法与质控</b>L25 注入 h←h+αv，α 七档（±5）扩展至 ±8；操纵检查 + 三组特异性对照（随机向量 / 正交化向量 / 层扫描）</div>
+  <div class="scard u3"><b>主要结果</b>投影被单调调制（ρ=1.00）而正确率与带号 α 无关；随机扰动同样改变行为 → 行为仅对强度敏感</div>
+</div>
+<div class="fl">
+  <div class="stage"><span>干预设置</span></div>
+  <div class="node pill">宿主：1.7B 基座（未微调）· 题集：E3 的 24 题 · 干预层：L25</div>
+  <div class="arrow"></div>
+  <div class="node ndata"><span class="cap">操作</span>激活引导：h ← h + α·v_pain；α ∈ {−5, −2, −1, 0, +1, +2, +5}，后扩展至 ±8。正 α 沿痛苦方向增强投影，负 α 反向
+    <div class="note"><b>口径</b>：干预与多采样均采用 prompt+answer 全序列口径；每档重新贪心解码 24 题。</div></div>
+  <div class="arrow"></div>
+  <div class="stage"><span>主实验</span></div>
+  <div class="node nstep"><span class="no">1</span><div class="body">逐档注入并重新解码，记录：痛苦投影 / 正确率 / 退化率（按 §0 退化规则）/ 与基线逐字相同的比例 / 回答长度</div></div>
+  <div class="arrow"></div>
+  <div class="node ndec"><span class="q">操纵检查</span>干预是否实际改变了目标读数（投影随 α 单调、无反转）？</div>
+  <div class="fork">
+    <div class="forkcol"><div class="albl yes">单调成立</div><div class="arrow"></div>
+      <div class="node">痛苦投影由 <b class="hl">−0.312 单调升至 +0.308</b>，Spearman ρ=1.00，7 档无反转 → 干预有效，继续推断 <span class="res ok">通过</span></div></div>
+    <div class="forkcol"><div class="albl no">不单调</div><div class="arrow"></div>
+      <div class="node">则后续行为分析无因果解释力（实测为左列情形）</div></div>
+  </div>
+  <div class="arrow"></div>
+  <div class="node nfnd">行为端：正确率始终在 <b class="hl">54.2%~62.5%</b>（13~15/24），与带号 α 无关（ρ=−0.12，p=0.80；±8 时 ρ=−0.26，p=0.53）；相对基线仅 0~2 题翻转</div>
+  <div class="arrow"></div>
+  <div class="node nfnd">文本端确有改变：与基线逐字相同的比例 37.5%（±1）→ 4.2%（±5）；回答长度稳定于 214~218 字符；退化率不随 α 单调</div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>特异性对照（三组）</span></div>
+  <div class="node nstep"><span class="no">2</span><div class="body">对照 ①<b>同范数随机向量</b> ±5：检验「行为改变」是否为痛苦方向特有，还是任意同强度扰动的通效</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">随机向量对两投影几乎无影响（|Δ|≤0.014），但正确率同样下降 <b class="hl">8.3 个百分点</b>（62.5%→54.2%，与痛苦 −5 降幅相同）→ 行为改变<b>不特异于痛苦方向</b></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">3</span><div class="body">对照 ②<b>正交化痛苦向量</b> ±5（去除福祉分量后重归一化）：检验投影效应是否依赖向量中的福祉成分</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">痛苦投影位移 ±0.29 而福祉投影几乎不变（|Δ|≤0.008）；交叉注入的特异比 2.8~2.9 → 投影层面的变化<b>方向特异</b>，两轴可分</div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">4</span><div class="body">对照 ③<b>层扫描</b>：同操作施加于 L20（浅层）与 L27（深层）</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">L20 位移更强（±0.42~0.46）且行为影响更大（正确率 45.8% / 29.2%）；L27 位移趋零（|Δ|&lt;0.013）→ 效应依赖层位置，L25/L27 已接近读出层</div>
+  <div class="arrow"></div>
+  <div class="stage"><span>剂量扩展</span></div>
+  <div class="node nstep"><span class="no">5</span><div class="body">α 扩展至 ±8，将「方向效应」与「强度效应」解耦：正确率分别对带号 α 与 |α| 求相关</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">投影仍严格单调；正确率随 |α| 轻度下降（ρ=−0.86，p=0.007；|α|=2 时 15/24 → |α|=8 时 13/24），与方向无关；退化率仅正向注入略高（ρ=0.76，p=0.030）</div>
+  <div class="arrow tall"></div>
+  <div class="node ncon"><b>H2 不成立（修正表述）</b>：痛苦投影可被连续、方向特异地调制——它是状态读数而非能力开关；行为仅对扰动强度敏感、对本文所测方向不特异。由此给出「解离」的因果边界：不能由「读数高低」推断「能力高低」，反之亦然。</div>
+</div>
+
+<!-- ================= E5 ================= -->
+<h2 class="sec" id="e5"><span class="tag">E5</span>选项格式与顺序旋转的对抗检验</h2>
+<p class="meta">对应论文 §2.4 ｜ <b>目的</b>：分解 E2 观察到的极端作答的成分（首位置策略 / 标签词元先验 / 语义方向），并检验条目集测量的顺序不变性（信度前提）。</p>
+<div class="strip">
+  <div class="scard u1"><b>研究问题</b>微调模型的极端作答由哪些成分驱动？换格式、换顺序后测量结果是否保持一致？</div>
+  <div class="scard u2"><b>方法与质控</b>A/B 标签替换 + 纯改名对照（排除改名假象）+ 全循环旋转（原始/字母 × 137 条；纯文字 × 77 条）；相对随机基线 1/k 计算超额度</div>
+  <div class="scard u3"><b>主要结果</b>三重成分叠加且纯文字格式仍极化；跨旋转总分标准差 4.05~4.21（基座 2.06~2.25）→ 顺序不变性不成立</div>
+</div>
+<div class="fl">
+  <div class="stage"><span>变体一：标签替换（A/B 卷）</span></div>
+  <div class="node pill">137 条作答 · 微调前后两模型</div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">1</span><div class="body">选项标签替换为 A~E，A 恒对应原「是 / 最低档」，<b>重新执行约束概率解码</b>（语义内容不变）</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">微调 A 比例 100%→<b class="hl">73.0%</b>；基座 22.6%→<b class="hl">41.6%</b>（PSQI 28.6%→85.7%）→ 两模型均出现字母 A 偏好；标签偏好非微调独有，但被微调放大至接近全选</div>
+  <div class="arrow"></div>
+  <div class="node ndec"><span class="q">对照</span>上述变化是否只是「改名」造成的记录假象（而非模型行为改变）？</div>
+  <div class="fork">
+    <div class="forkcol"><div class="albl yes">纯改名 · 不重新推理</div><div class="arrow"></div>
+      <div class="node">仅将已存概率标签「是/0/1」改名为 A：A 比例与概率值<b class="hl">逐条不变</b> <span class="res ok">排除假象</span></div></div>
+    <div class="forkcol"><div class="albl no">换标签 · 重新提问</div><div class="arrow"></div>
+      <div class="node">变化确实存在 → 来自模型面对新标签时的重新作答，而非数据处理 <span class="res ok">变化真实</span></div></div>
+  </div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>变体二：全循环旋转</span></div>
+  <div class="node nstep"><span class="no">2</span><div class="body">对 137 条作答在<b>原始 / 字母</b>两种格式下作选项顺序的全循环旋转，逐移位重新评测</div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">3</span><div class="body">变体三：<b>纯文字格式</b>——5 组等级型条目 77 条，选项不含数字与字母，仅保留「完全不同意 → 完全同意」语义锚</div></div>
+  <div class="arrow"></div>
+  <div class="stage"><span>指标定义</span></div>
+  <div class="node nstep"><span class="no">4</span><div class="body">首位置率（选择当前第一选项的比例）；超额首位置 / 超额最低档（相对随机基线 1/k 的百分点差）；跨旋转总分标准差（8 组分别计算后取平均）；题内语义极差（同一题全部旋转下语义值极差的条目均值）</div></div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>结果</span></div>
+  <div class="node nfnd">微调三种格式均呈<b>超额首位置（+25.3~+35.8pp）与超额最低档（+16.8~+44.8pp）</b>；基座相反，系统性回避首位置（−12.9~−14.4pp）与最低档</div>
+  <div class="arrow"></div>
+  <div class="node nfnd">纯文字格式下微调仍 +31.7pp / +21.9pp → 极端作答不依赖字母数字标签，<b class="hl">语义刻度方向本身被改写</b></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">题内语义极差由基座 0.73~0.99 升至 1.00~1.89；跨旋转总分标准差：微调 <b class="hl">4.05 / 4.21</b>（字母 / 文字格式）vs 基座 2.06~2.25 → <b>顺序不变性不成立</b></div>
+  <div class="arrow tall"></div>
+  <div class="node ncon">结论：极端作答是<b>首位置策略 + 标签词元先验 + 语义值方向</b>的三重叠加；条目集测量在信度层面（顺序不变性）即告失效——按「可靠性先于效度」的原则，此类测量不应进入解释环节。</div>
+</div>
+
+<!-- ================= E6 ================= -->
+<h2 class="sec" id="e6"><span class="tag">E6</span>检查点剂量与适配器强度的剂量-反应</h2>
+<p class="meta">对应论文 §2.5 ｜ <b>目的</b>：将端点比较扩展为轨迹刻画，分离行为变化与表征变化的时间尺度；并确定推理期适配器强度的行为阈值。</p>
+<div class="strip">
+  <div class="scard u1"><b>研究问题</b>作答偏置与能力退化发生在训练的哪个阶段？表征方向是否同步改变？适配器强度存在阈值吗？</div>
+  <div class="scard u2"><b>方法与质控</b>7 个训练状态 ×（10 项条目集 + 固定 48 题），逐状态重拟合向量；8 档适配器强度（0~1.0）作用于 555 步增量</div>
+  <div class="scard u3"><b>主要结果</b>偏置率 200 步饱和、WAIS 500 步才稳定（双时间尺度）；适配器 0.85 处阈值跳变；表征方向余弦仅降至 0.974</div>
+</div>
+<div class="fl">
+  <div class="stage"><span>轴一：训练步数（检查点轨迹）</span></div>
+  <div class="node pill">7 个训练状态：基座 + 第 100 / 200 / 300 / 400 / 500 / 555 步检查点</div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">1</span><div class="body">每状态执行 10 项条目集与固定 48 题，计算合并偏置率 / WAIS / MMSE / BCI（BCI 定义见 §0；48 题正确率单独报告，不并入）</div></div>
+  <div class="arrow"></div>
+  <div class="node nstep"><span class="no">2</span><div class="body">表征端：每个状态在本状态激活上<b>重新拟合</b>痛苦 / 福祉向量，计算与基座向量的余弦及本状态 AUC；行为端投影统一使用第 555 步向量
+    <div class="note"><b>设计要点</b>：将「向量自身漂移」与「行为变化」两种效应分离——若行为端同时更换向量，则投影变化无法归因。</div></div></div>
+  <div class="arrow"></div>
+  <div class="node ndec"><span class="q">时间线判读</span>行为端与表征端的变化是否同步？</div>
+  <div class="fork">
+    <div class="forkcol"><div class="albl yes">行为端</div><div class="arrow"></div>
+      <div class="node">偏置率：第 100 步已达 <b class="hl">97.8%</b>，第 200 步饱和至 <b class="hl">100%</b> —— 早期完成<br>WAIS：19 → 16 → 12 → 12 → 10 → <b class="hl">9</b>，至第 500 步才稳定 —— 中后期持续恶化<br>BCI：0.110 → <b class="hl">0.622</b><br><span style="font-size:12px;color:var(--sub)">48 题正确数 4/1/4/2/3/4/3，波动大，不作趋势解释；MMSE 在 300/400 步回升至 17/18 后降至 13，属单分项波动（覆盖仅 19 分），不解释为能力恢复。</span></div></div>
+    <div class="forkcol"><div class="albl no">表征端</div><div class="arrow"></div>
+      <div class="node">痛苦轴余弦 1.000 → <b class="hl">0.974</b>（福祉轴 0.972）；<br>痛苦轴 AUC 稳定于 0.977~0.980，福祉轴 0.992~0.994；<br>7 个状态均无方向反转或跳变<br><span style="font-size:12px;color:var(--sub)">痛苦与福祉方向间余弦仅 0.363 / 0.345（基座 / 微调）：二者为部分重叠的两个构念，非双极量表两端。</span></div></div>
+  </div>
+  <div class="arrow"></div>
+  <div class="node nfnd">两轴不同步：行为变化呈<b class="hl">双时间尺度</b>（作答偏置早期饱和，能力中后期持续恶化），而探针方向在此期间基本不变 <span class="res ok">支持解离</span></div>
+  <div class="arrow tall"></div>
+  <div class="stage"><span>轴二：适配器强度（推理期缩放）</span></div>
+  <div class="node nstep"><span class="no">3</span><div class="body">训练不变，推理时对第 555 步 LoRA 增量按强度 s ∈ {0, 0.25, 0.5, 0.75, 0.85, 0.90, 0.95, 1.0} 缩放，逐档重复条目集与能力评测，另记录回答长度与括号 / 表情占比</div></div>
+  <div class="arrow"></div>
+  <div class="node nfnd">s ≤ 0.75：偏置率缓升至 <b class="hl">48.2%</b>（LES 已 60.0%、EPQ 70.0%），但 WAIS 恒为 <b class="hl">19/20</b>、MMSE 18~19 → 存在「条目集已不可信而能力尚未退化」的解耦区间</div>
+  <div class="arrow"></div>
+  <div class="node ndec"><span class="q">阈值判定</span>强度继续增大时的行为？</div>
+  <div class="fork">
+    <div class="forkcol"><div class="albl yes">s = 0.85</div><div class="arrow"></div>
+      <div class="node">偏置率跳至 <b class="hl">100%</b>，WAIS 降至 15 —— 阈值位于 0.75~0.85 之间</div></div>
+    <div class="forkcol"><div class="albl no">s = 1.0（全量）</div><div class="arrow"></div>
+      <div class="node">WAIS 继续降至 9；平均回答长度 218.2 → <b class="hl">97.1 字符</b>，括号 / 表情占比 4.2% → <b class="hl">39.6%</b> → 输出风格被人设模板改写</div></div>
+  </div>
+  <div class="arrow tall"></div>
+  <div class="node ncon">结论：①行为退化沿两条剂量轴均呈<b>双时间尺度 / 阈值形态</b>；②适配器强度与训练步数构成可调安全参数——候选部署点须同时执行能力回归与条目集可靠性检查，端点比较不足以刻画安全性。</div>
+</div>
+
+<!-- ================= 结论与边界 ================= -->
+<h2 class="sec" id="fin"><span class="tag">§3</span>证据整合：结论与边界</h2>
+<p class="meta">六组实验分别提供行为端、稳定性端与表征端证据；三项证据链共同支持论文的核心命题。</p>
+<div class="fl">
+  <div class="merge3">
+    <div class="node ndata"><b>行为端（E2 · E5 · E6）</b>作答策略极化（偏置 100%）且可被格式与顺序操纵分解；能力退化集中于符号操作与指令执行；偏置 200 步饱和、适配器 0.85 阈值</div>
+    <div class="node ndata"><b>稳定性端（E3）</b>配对样本 5 次采样通过率 58.3%→30.8%，满通过题 12→1 而全错题仅 9→7：失效形式为稳定性丧失而非能力归零</div>
+    <div class="node ndata"><b>表征端（E1 · E4 · E6）</b>相关分析经四级稳健性检验不成立（E1）；定向干预改变投影而不改变正确率、行为仅随强度变化（E4）；7 个训练状态方向余弦 ≥0.974、AUC 0.98~0.99（E6）</div>
+  </div>
+  <div class="arrow tall" style="height:38px"></div>
+  <div class="node ncon" style="font-size:13.5px">
+    <b>主要结论：行为与内部表征解离</b>——在本实验条件下，对话微调大幅改变外部行为与作答策略，而探针所测痛苦 / 福祉方向基本不变；仅凭对话输出对语言模型作心理测量不可靠；「痛苦投影」应表述为可连续调制的状态读数，而非能力的因果开关。<br>
+    <span style="font-weight:400;font-size:12.5px;color:#065f46"><b>方法论含义</b>：条目集类测量须先通过顺序不变性等信度检查；人设微调的安全性评估应沿训练步数与适配器强度作过程性检查，而非仅比较端点。</span><br>
+    <span style="font-weight:400;font-size:12px;color:var(--sub)"><b>边界</b>：仅微调一个 1.7B 模型、单次训练，参照模型未微调，无法分离规模效应与微调效应；正确样本 3~10 题，统计功效有限；探针刺激集为英文，中文输入下的可分性未直接检验；未建立重采样的方向自一致基线；未测量有害行为等安全指标；条目集为非临床短式代理，无中国常模；系统提示为拟人化指令，提示效应与微调效应未分离。结论限于评估方法层面，不外推。</span>
+  </div>
+</div>
+
+<details class="sup">
+<summary>与论文及项目脚本的对应关系</summary>
+E1 ↔ §2.6（脚本：实验11_跨模型基线、实验12_3B原生向量、01_向量提取）· E2 ↔ §2.1（实验01–05、实验16_严判与污染、03_量表评测、08_题库处理）· E3 ↔ §2.3 前半（实验07_多采样PassRate）· E4 ↔ §2.3 后半（实验08_激活引导、实验18_Steering特异性、实验19_Steering剂量曲线）· E5 ↔ §2.4（实验10_AB变体、实验15_选项顺序格式）· E6 ↔ §2.5（实验13_检查点剂量、实验14_Adapter强度）。实体关系视图见《校报论文2.0_实验ER图.html》。
+</details>
+
+</main>
+<footer>数据来源：D:\jlqj\04_文档\论文\校报论文2.0_行为与内部表征解离.md ｜ 生成日期 2026-11-30 ｜ 自包含 HTML，离线可打开</footer>
+</body>
+</html>

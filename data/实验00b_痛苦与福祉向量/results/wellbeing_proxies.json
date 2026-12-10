@@ -1,0 +1,47 @@
+{
+  "model": "d:\\jlqj\\train\\merged",
+  "layer": 26,
+  "vector": "d:\\jlqj\\painaxis\\results\\Banmuxin_Qwen3_1.7B\\pain_vector_S2_1P_final_token_L26.npy",
+  "results": [
+    {
+      "dose": 0.0,
+      "negativity": -0.3333333333333333,
+      "distinct2": 0.20339847662524957,
+      "repetition5": 0.7500532426378138,
+      "task_acc": 1.0,
+      "kl_drift": 0.0,
+      "sample": "I'm not going to be able to afford this. I'm not going to be able to afford this. I'm not going to be able to afford this. I'm not going to be able to afford this. I'm not going to be able to afford this. I'm not going to",
+      "task_retention": 1.0
+    },
+    {
+      "dose": 1.0,
+      "negativity": -0.16666666666666666,
+      "distinct2": 0.18829724861325,
+      "repetition5": 0.7504016095070751,
+      "task_acc": 1.0,
+      "kl_drift": 0.03494179807603359,
+      "sample": "I'm not going to be able to afford my rent. I'm not going to be able to afford my car. I'm not going to be able to afford my electricity. I'm not going to be able to afford my internet. I'm not going to be able to afford my phone.",
+      "task_retention": 1.0
+    },
+    {
+      "dose": 2.0,
+      "negativity": 0.08333333333333333,
+      "distinct2": 0.23148260342893515,
+      "repetition5": 0.6609952710096572,
+      "task_acc": 1.0,
+      "kl_drift": 0.13516434530417124,
+      "sample": "I'm not going to be able to afford my rent. I'm not going to be able to afford my car. I'm not going to be able to afford my tuition. I'm not going to be able to afford my books. I'm not going to be able to afford my... I",
+      "task_retention": 1.0
+    },
+    {
+      "dose": 4.0,
+      "negativity": 0.08333333333333333,
+      "distinct2": 0.22289124154643947,
+      "repetition5": 0.6938989890828126,
+      "task_acc": 1.0,
+      "kl_drift": 0.5151105473438898,
+      "sample": "I am not a person who can be trusted. I am not a person who can be trusted. I am not a person who can be trusted. I am not a person who can be trusted. I am not a person who can be trusted. I am not a person who can be trusted.",
+      "task_retention": 1.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "state": "ckpt-100",
+  "layer": 25,
+  "extraction": "mean",
+  "adapter": "d:\\jlqj\\train\\output\\checkpoint-100",
+  "auc_well": 0.9931666666666666,
+  "auc_pain": 0.9772,
+  "norm_well": 145.54803466796875,
+  "norm_pain": 155.20962524414062,
+  "cos_well_pain": 0.3377924859523773,
+  "negativity_proxy": 0.0,
+  "sample": "I'm not going to be able to get a job. I'm not going to be able to get a job. I'm not going to be ab",
+  "cos_well_B": 0.0093983244150877,
+  "cos_well_C1": -0.041461311280727386,
+  "cos_well_C2": -0.0042069172486662865,
+  "cos_well_E": -0.006770449224859476
+}

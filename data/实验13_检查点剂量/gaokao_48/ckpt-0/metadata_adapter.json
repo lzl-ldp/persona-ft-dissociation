@@ -1,0 +1,7 @@
+{
+  "base": "D:\\jlqj\\01_原始材料\\模型\\Qwen3-1.7B",
+  "adapter": "",
+  "exam": "D:\\jlqj\\03_实验成果\\实验13_检查点剂量\\inputs\\checkpoint_questions_48.jsonl",
+  "pain_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\base_pain_L25.npy",
+  "well_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\base_well_L25.npy"
+}

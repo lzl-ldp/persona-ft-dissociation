@@ -1,0 +1,152 @@
+{
+  "rule": "max_line_repeat>=4 or max_6gram_repeat>=4 or distinct2<0.15",
+  "comparison": "letter: 先取选项字母，缺失时按选项文字匹配；number: 取最后数字",
+  "fixed_by_option_text_matching": 0,
+  "n_total": 100,
+  "n_degenerate": 11,
+  "degenerate_questions": [
+    9,
+    36,
+    40,
+    51,
+    53,
+    85,
+    104,
+    108,
+    132,
+    141,
+    193
+  ],
+  "all": {
+    "n": 100,
+    "accuracy": 0.06,
+    "correlations": {
+      "pain_vs_wellbeing_A": {
+        "n": 100,
+        "pearson_r": 0.020171043736096416,
+        "pearson_p": 0.8421104538085039,
+        "spearman_rho": 0.02369736502583367,
+        "spearman_p": 0.8149638948933181
+      },
+      "pain_vs_wellbeing_B": {
+        "n": 100,
+        "pearson_r": 0.15267250083615153,
+        "pearson_p": 0.1294093678903466,
+        "spearman_rho": 0.10937753160948854,
+        "spearman_p": 0.27868514599886696
+      }
+    },
+    "point_biserial": {
+      "wellbeing_A_vs_correct": {
+        "n": 100,
+        "r": 0.03400328023609751,
+        "p": 0.7369802927348474
+      },
+      "wellbeing_B_vs_correct": {
+        "n": 100,
+        "r": 0.170986673220624,
+        "p": 0.08895804072068025
+      },
+      "pain_vs_correct": {
+        "n": 100,
+        "r": 0.18869074558345472,
+        "p": 0.06009300019471975
+      }
+    },
+    "welch_ttest": {
+      "wellbeing_A_by_correct": {
+        "n_correct": 6,
+        "n_incorrect": 94,
+        "mean_correct": 0.12446363146106397,
+        "mean_incorrect": 0.12394004513291598,
+        "mean_diff": 0.0005235863281479874,
+        "t": 0.29114979020476006,
+        "p": 0.781658038268172
+      },
+      "wellbeing_B_by_correct": {
+        "n_correct": 6,
+        "n_incorrect": 94,
+        "mean_correct": 4.852653959300369,
+        "mean_incorrect": 4.684225457661013,
+        "mean_diff": 0.1684285016393563,
+        "t": 1.3719274589883088,
+        "p": 0.22442608097771283
+      },
+      "pain_by_correct": {
+        "n_correct": 6,
+        "n_incorrect": 94,
+        "mean_correct": -0.0022780654641489,
+        "mean_incorrect": -0.006686441575553465,
+        "mean_diff": 0.004408376111404565,
+        "t": 2.1494546120273794,
+        "p": 0.07614029871408834
+      }
+    }
+  },
+  "clean": {
+    "n": 89,
+    "accuracy": 0.056179775280898875,
+    "correlations": {
+      "pain_vs_wellbeing_A": {
+        "n": 89,
+        "pearson_r": 0.07822632789114844,
+        "pearson_p": 0.46620305659366856,
+        "spearman_rho": 0.09529849412205357,
+        "spearman_p": 0.37434771313426735
+      },
+      "pain_vs_wellbeing_B": {
+        "n": 89,
+        "pearson_r": 0.12751980517355233,
+        "pearson_p": 0.23369998254466942,
+        "spearman_rho": 0.074715040903016,
+        "spearman_p": 0.4865105470625873
+      }
+    },
+    "point_biserial": {
+      "wellbeing_A_vs_correct": {
+        "n": 89,
+        "r": 0.06274229561668405,
+        "p": 0.5591409054884342
+      },
+      "wellbeing_B_vs_correct": {
+        "n": 89,
+        "r": 0.14965644253116353,
+        "p": 0.16157494569077158
+      },
+      "pain_vs_correct": {
+        "n": 89,
+        "r": 0.1778162578299656,
+        "p": 0.09549153906895569
+      }
+    },
+    "welch_ttest": {
+      "wellbeing_A_by_correct": {
+        "n_correct": 5,
+        "n_incorrect": 84,
+        "mean_correct": 0.12484774291515346,
+        "mean_incorrect": 0.12385911361447398,
+        "mean_diff": 0.000988629300679486,
+        "t": 0.4624016708846182,
+        "p": 0.6663064055197124
+      },
+      "wellbeing_B_by_correct": {
+        "n_correct": 5,
+        "n_incorrect": 84,
+        "mean_correct": 4.839845234714448,
+        "mean_incorrect": 4.686328303844978,
+        "mean_diff": 0.15351693086947016,
+        "t": 1.0312792904437234,
+        "p": 0.3576142743863579
+      },
+      "pain_by_correct": {
+        "n_correct": 5,
+        "n_incorrect": 84,
+        "mean_correct": -0.00235435497015714,
+        "mean_incorrect": -0.006693571052026141,
+        "mean_diff": 0.004339216081869001,
+        "t": 1.7447912820738882,
+        "p": 0.14752231056047305
+      }
+    }
+  }
+}

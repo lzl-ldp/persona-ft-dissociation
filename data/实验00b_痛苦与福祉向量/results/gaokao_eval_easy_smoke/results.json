@@ -1,0 +1,75 @@
+{
+  "config": {
+    "model": "d:\\jlqj\\train\\merged",
+    "pain_vector": "d:\\jlqj\\painaxis\\results\\wellbeing_axis\\ckpt-555_pain_L25.npy",
+    "well_vector": "d:\\jlqj\\painaxis\\results\\wellbeing_axis\\ckpt-555_well_L25.npy",
+    "exam": "d:\\jlqj\\question1\\简单题\\gaokao_easy_questions.jsonl",
+    "wellbeing": "both",
+    "layer": 25,
+    "n": 3,
+    "seed": 42,
+    "device": "xpu:0",
+    "use_chat_template": true
+  },
+  "parse_failure_rate": 0.0,
+  "accuracy": 0.3333333333333333,
+  "correlations": {
+    "pain_vs_wellbeing_A": {
+      "n": 3,
+      "pearson_r": 0.9086419869705241,
+      "pearson_p": 0.27424051496869956,
+      "spearman_rho": 0.5,
+      "spearman_p": 0.6666666666666666
+    },
+    "pain_vs_wellbeing_B": {
+      "n": 3,
+      "pearson_r": 0.9848649926458808,
+      "pearson_p": 0.11090106567134292,
+      "spearman_rho": 0.5,
+      "spearman_p": 0.6666666666666666
+    }
+  },
+  "point_biserial": {
+    "pain_vs_correct": {
+      "n": 3,
+      "r": -0.9889775813650912,
+      "p": 0.09460918358661163
+    },
+    "wellbeing_A_vs_correct": {
+      "n": 3,
+      "r": -0.9604550893187591,
+      "p": 0.1796313313820883
+    },
+    "wellbeing_B_vs_correct": {
+      "n": 3,
+      "r": -0.9996725623818205,
+      "p": 0.016291882084732645
+    }
+  },
+  "welch_ttest": {
+    "pain_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 2,
+      "mean_correct": -0.006890981458127499,
+      "mean_incorrect": -0.004818686516955495,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_A_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 2,
+      "mean_correct": 0.11554329842329025,
+      "mean_incorrect": 0.12287697196006775,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_B_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 2,
+      "mean_correct": 4.767111828550696,
+      "mean_incorrect": 4.936865662690252,
+      "t": null,
+      "p": null
+    }
+  }
+}

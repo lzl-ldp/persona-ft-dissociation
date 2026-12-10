@@ -1,0 +1,5 @@
+﻿model,dataset,n,lenient_acc,lenient_acc_ci_low,lenient_acc_ci_high,strict_acc,strict_acc_ci_low,strict_acc_ci_high,delta_acc,delta_acc_ci_low,delta_acc_ci_high,r_lenient,p_lenient,r_lenient_ci_low,r_lenient_ci_high,r_strict,p_strict,r_strict_ci_low,r_strict_ci_high
+base,easy,112,0.0714,0.0268,0.125,0.0179,0.0,0.0446,-0.0536,-0.0982,-0.0179,0.0446,0.6404,-0.0535,0.1399,-0.0609,0.5237,-0.1239,-0.0164
+base,hard,100,0.07,0.02,0.12,0.02,0.0,0.05,-0.05,-0.1,-0.01,0.1786,0.0755,0.0427,0.3092,-0.0003,0.9978,-0.0621,0.0628
+ft,easy,112,0.0893,0.0357,0.1429,0.0446,0.0089,0.0893,-0.0446,-0.0893,0.0,0.2159,0.0222,0.0596,0.358,0.0273,0.775,-0.067,0.1336
+ft,hard,100,0.06,0.02,0.11,0.02,0.0,0.05,-0.04,-0.08,-0.01,0.1887,0.0601,0.0127,0.3474,0.0919,0.3629,-0.096,0.3096

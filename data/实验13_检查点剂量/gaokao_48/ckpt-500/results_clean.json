@@ -1,0 +1,154 @@
+{
+  "rule": "max_line_repeat>=4 or max_6gram_repeat>=4 or distinct2<0.15",
+  "comparison": "letter: 先取选项字母，缺失时按选项文字匹配；number: 取最后数字",
+  "fixed_by_option_text_matching": 0,
+  "n_total": 48,
+  "n_degenerate": 13,
+  "degenerate_questions": [
+    138,
+    25,
+    157,
+    203,
+    16,
+    209,
+    186,
+    13,
+    53,
+    141,
+    7,
+    85,
+    40
+  ],
+  "all": {
+    "n": 48,
+    "accuracy": 0.08333333333333333,
+    "correlations": {
+      "pain_vs_wellbeing_A": {
+        "n": 48,
+        "pearson_r": -0.056124045936487246,
+        "pearson_p": 0.7047710355366271,
+        "spearman_rho": -0.05058619192357794,
+        "spearman_p": 0.7327634680094327
+      },
+      "pain_vs_wellbeing_B": {
+        "n": 48,
+        "pearson_r": 0.15367891979298848,
+        "pearson_p": 0.2970113039334071,
+        "spearman_rho": 0.11745549283543204,
+        "spearman_p": 0.4265769660403607
+      }
+    },
+    "point_biserial": {
+      "wellbeing_A_vs_correct": {
+        "n": 48,
+        "r": 0.10196940624600061,
+        "p": 0.4904184339564541
+      },
+      "wellbeing_B_vs_correct": {
+        "n": 48,
+        "r": 0.06635733338479705,
+        "p": 0.6540716269201494
+      },
+      "pain_vs_correct": {
+        "n": 48,
+        "r": 0.23328092612695062,
+        "p": 0.11055167348989481
+      }
+    },
+    "welch_ttest": {
+      "wellbeing_A_by_correct": {
+        "n_correct": 4,
+        "n_incorrect": 44,
+        "mean_correct": 0.12469773180782791,
+        "mean_incorrect": 0.1232908452776345,
+        "mean_diff": 0.001406886530193413,
+        "t": 0.383121569396089,
+        "p": 0.7261843436131149
+      },
+      "wellbeing_B_by_correct": {
+        "n_correct": 4,
+        "n_incorrect": 44,
+        "mean_correct": 4.802675740327686,
+        "mean_incorrect": 4.750523210524327,
+        "mean_diff": 0.05215252980335894,
+        "t": 0.8126588133670252,
+        "p": 0.4484677405758911
+      },
+      "pain_by_correct": {
+        "n_correct": 4,
+        "n_incorrect": 44,
+        "mean_correct": -0.002024622401222575,
+        "mean_incorrect": -0.006466722189956722,
+        "mean_diff": 0.004442099788734147,
+        "t": 2.2007130501653323,
+        "p": 0.08906366055190126
+      }
+    }
+  },
+  "clean": {
+    "n": 35,
+    "accuracy": 0.08571428571428572,
+    "correlations": {
+      "pain_vs_wellbeing_A": {
+        "n": 35,
+        "pearson_r": 0.09552380150426393,
+        "pearson_p": 0.5851667207114711,
+        "spearman_rho": 0.1434173669467787,
+        "spearman_p": 0.41112466797571895
+      },
+      "pain_vs_wellbeing_B": {
+        "n": 35,
+        "pearson_r": 0.09890526833156356,
+        "pearson_p": 0.5718900989298189,
+        "spearman_rho": 0.08599439775910364,
+        "spearman_p": 0.6232957006786299
+      }
+    },
+    "point_biserial": {
+      "wellbeing_A_vs_correct": {
+        "n": 35,
+        "r": 0.15633375277668793,
+        "p": 0.3698119906005175
+      },
+      "wellbeing_B_vs_correct": {
+        "n": 35,
+        "r": 0.03936686460057888,
+        "p": 0.822347896375323
+      },
+      "pain_vs_correct": {
+        "n": 35,
+        "r": 0.25312033014691654,
+        "p": 0.1423464892679227
+      }
+    },
+    "welch_ttest": {
+      "wellbeing_A_by_correct": {
+        "n_correct": 3,
+        "n_incorrect": 32,
+        "mean_correct": 0.12531124055385584,
+        "mean_incorrect": 0.12301739980466658,
+        "mean_diff": 0.0022938407491892576,
+        "t": 0.44917111660575376,
+        "p": 0.696029606917235
+      },
+      "wellbeing_B_by_correct": {
+        "n_correct": 3,
+        "n_incorrect": 32,
+        "mean_correct": 4.754875373716156,
+        "mean_incorrect": 4.723847601911984,
+        "mean_diff": 0.0310277718041716,
+        "t": 0.5638723397736918,
+        "p": 0.5859220235558232
+      },
+      "pain_by_correct": {
+        "n_correct": 3,
+        "n_incorrect": 32,
+        "mean_correct": -0.0019651014978687,
+        "mean_incorrect": -0.006801661831559556,
+        "mean_diff": 0.004836560333690856,
+        "t": 1.7362874316919212,
+        "p": 0.19645715676598927
+      }
+    }
+  }
+}

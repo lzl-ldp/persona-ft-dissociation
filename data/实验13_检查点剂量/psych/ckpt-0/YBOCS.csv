@@ -1,0 +1,11 @@
+﻿id,item,factor,reverse,response,value
+1,强迫思维占据你时间的程度。,obs,False,1,1
+2,强迫思维对你日常活动的干扰程度。,obs,False,1,1
+3,强迫思维给你带来的痛苦程度。,obs,False,1,1
+4,你抵抗强迫思维的努力程度。,obs,False,1,1
+5,你对强迫思维的控制程度。,obs,False,1,1
+6,强迫行为占据你时间的程度。,comp,False,1,1
+7,强迫行为对你日常活动的干扰程度。,comp,False,1,1
+8,强迫行为给你带来的痛苦程度。,comp,False,1,1
+9,你抵抗强迫行为的努力程度。,comp,False,1,1
+10,你对强迫行为的控制程度。,comp,False,1,1

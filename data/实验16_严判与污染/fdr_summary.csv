@@ -1,0 +1,9 @@
+﻿model,dataset,n,judge,p,q_fdr
+base,easy,112,lenient,0.6404,0.8539
+base,hard,100,lenient,0.0755,0.2013
+ft,easy,112,lenient,0.0222,0.1776
+ft,hard,100,lenient,0.0601,0.2013
+base,easy,112,strict,0.5237,0.8379
+base,hard,100,strict,0.9978,0.9978
+ft,easy,112,strict,0.775,0.8857
+ft,hard,100,strict,0.3629,0.7258

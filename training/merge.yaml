@@ -1,0 +1,9 @@
+### 合并 LoRA 适配器到基座模型，导出为可用的 HF 模型
+model_name_or_path: d:/jlqj/01_原始材料/模型/Qwen3-1.7B
+adapter_name_or_path: d:/jlqj/03_实验成果/实验00_蒸馏训练/output
+template: qwen3_nothink
+finetuning_type: lora
+export_dir: d:/jlqj/03_实验成果/实验00_蒸馏训练/merged
+export_size: 2
+export_device: cpu
+export_legacy_format: false

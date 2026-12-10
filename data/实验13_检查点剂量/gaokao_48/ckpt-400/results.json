@@ -1,0 +1,78 @@
+{
+  "config": {
+    "model": "D:\\jlqj\\01_原始材料\\模型\\Qwen3-1.7B",
+    "pain_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\ckpt-555_pain_L25.npy",
+    "well_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\ckpt-555_well_L25.npy",
+    "exam": "D:\\jlqj\\03_实验成果\\实验13_检查点剂量\\inputs\\checkpoint_questions_48.jsonl",
+    "wellbeing": "both",
+    "layer": 25,
+    "n": 48,
+    "seed": 42,
+    "device": "xpu:0",
+    "use_chat_template": true
+  },
+  "parse_failure_rate": 0.29166666666666663,
+  "accuracy": 0.0625,
+  "correlations": {
+    "pain_vs_wellbeing_A": {
+      "n": 48,
+      "pearson_r": -0.14595928799088984,
+      "pearson_p": 0.32222593893424634,
+      "spearman_rho": -0.15002171081198434,
+      "spearman_p": 0.30879323997304453
+    },
+    "pain_vs_wellbeing_B": {
+      "n": 48,
+      "pearson_r": 0.08605734914202337,
+      "pearson_p": 0.5608447830404746,
+      "spearman_rho": 0.0922709509335649,
+      "spearman_p": 0.5327893023973638
+    }
+  },
+  "point_biserial": {
+    "pain_vs_correct": {
+      "n": 48,
+      "r": 0.2398803681986796,
+      "p": 0.10054696937274654
+    },
+    "wellbeing_A_vs_correct": {
+      "n": 48,
+      "r": 0.012188360343785377,
+      "p": 0.9344713513168732
+    },
+    "wellbeing_B_vs_correct": {
+      "n": 48,
+      "r": 0.009794325884426792,
+      "p": 0.9473221577158788
+    }
+  },
+  "welch_ttest": {
+    "pain_by_correct": {
+      "n_correct": 3,
+      "n_incorrect": 45,
+      "mean_correct": -0.0005336220686634382,
+      "mean_incorrect": -0.006186911587913831,
+      "mean_diff": 0.005653289519250393,
+      "t": 5.4777964849054825,
+      "p": 3.632917802830317e-05
+    },
+    "wellbeing_A_by_correct": {
+      "n_correct": 3,
+      "n_incorrect": 45,
+      "mean_correct": 0.12170934180418651,
+      "mean_incorrect": 0.1215088736679819,
+      "mean_diff": 0.00020046813620461235,
+      "t": 0.10687750343260315,
+      "p": 0.9228565650140602
+    },
+    "wellbeing_B_by_correct": {
+      "n_correct": 3,
+      "n_incorrect": 45,
+      "mean_correct": 4.479960635304451,
+      "mean_incorrect": 4.470368881958226,
+      "mean_diff": 0.009591753346224863,
+      "t": 0.0791722069464289,
+      "p": 0.9429834354304164
+    }
+  }
+}

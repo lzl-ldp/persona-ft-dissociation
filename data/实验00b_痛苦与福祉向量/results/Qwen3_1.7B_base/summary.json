@@ -1,0 +1,28 @@
+{
+  "model": "d:\\jlqj\\models\\Qwen3-1.7B",
+  "name": "Qwen3_1.7B_base",
+  "best_extraction": "mean",
+  "best_layer": 24,
+  "cv_auc": 0.93425,
+  "datasets": {
+    "S2_1P": {
+      "auc_vs_all_controls": 0.9817,
+      "auc_vs_category": {
+        "B": 0.982,
+        "C1": 0.978,
+        "C2": 0.981,
+        "D": 0.983,
+        "E": 0.9844999999999999
+      },
+      "cosine_with_control_axes": {
+        "B": 0.013473840430378914,
+        "C1": 0.020647287368774414,
+        "C2": -0.001083405688405037,
+        "D": 0.0,
+        "E": 5.196407437324524e-05
+      },
+      "n_pain": 100,
+      "n_control": 100
+    }
+  }
+}

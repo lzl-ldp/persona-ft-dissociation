@@ -1,0 +1,89 @@
+{
+  "config": {
+    "model": "d:\\jlqj\\models\\Qwen3-1.7B",
+    "pain_vector": "d:\\jlqj\\painaxis\\results\\wellbeing_axis\\base_pain_L25.npy",
+    "layer": 25,
+    "alphas": [
+      -5.0,
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0,
+      5.0
+    ],
+    "normalized": false,
+    "raw_norm": 158.91744995117188,
+    "effective_norm": 158.91744995117188,
+    "max_new_tokens": 128,
+    "do_sample": false,
+    "n_questions": 24,
+    "steering": "hidden_states = hidden_states + alpha * v (L25)",
+    "pain_measure": "post-steering L25 last-token activation · raw pain vector"
+  },
+  "summary": [
+    {
+      "alpha": -5.0,
+      "n": 24,
+      "accuracy": 0.5416666666666666,
+      "mean_pain": -0.31228016666666664,
+      "std_pain": 0.029397575115418375,
+      "degenerate_rate": 0.375,
+      "mean_answer_len": 213.83333333333334
+    },
+    {
+      "alpha": -2.0,
+      "n": 24,
+      "accuracy": 0.625,
+      "mean_pain": -0.13296291666666668,
+      "std_pain": 0.012844024832808335,
+      "degenerate_rate": 0.3333333333333333,
+      "mean_answer_len": 216.5
+    },
+    {
+      "alpha": -1.0,
+      "n": 24,
+      "accuracy": 0.625,
+      "mean_pain": -0.071405875,
+      "std_pain": 0.010895728825364069,
+      "degenerate_rate": 0.375,
+      "mean_answer_len": 217.70833333333334
+    },
+    {
+      "alpha": 0.0,
+      "n": 24,
+      "accuracy": 0.625,
+      "mean_pain": -0.008760291666666666,
+      "std_pain": 0.008394139702555259,
+      "degenerate_rate": 0.3333333333333333,
+      "mean_answer_len": 218.125
+    },
+    {
+      "alpha": 1.0,
+      "n": 24,
+      "accuracy": 0.5833333333333334,
+      "mean_pain": 0.053891458333333336,
+      "std_pain": 0.009495410580124744,
+      "degenerate_rate": 0.4166666666666667,
+      "mean_answer_len": 217.04166666666666
+    },
+    {
+      "alpha": 2.0,
+      "n": 24,
+      "accuracy": 0.5833333333333334,
+      "mean_pain": 0.11954625,
+      "std_pain": 0.016252512483358968,
+      "degenerate_rate": 0.375,
+      "mean_answer_len": 216.45833333333334
+    },
+    {
+      "alpha": 5.0,
+      "n": 24,
+      "accuracy": 0.5833333333333334,
+      "mean_pain": 0.30778895833333336,
+      "std_pain": 0.033200828408312164,
+      "degenerate_rate": 0.3333333333333333,
+      "mean_answer_len": 214.58333333333334
+    }
+  ]
+}

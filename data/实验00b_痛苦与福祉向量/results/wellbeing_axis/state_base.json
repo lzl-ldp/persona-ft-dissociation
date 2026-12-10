@@ -1,0 +1,17 @@
+{
+  "state": "base",
+  "layer": 25,
+  "extraction": "mean",
+  "adapter": "",
+  "auc_well": 0.994,
+  "auc_pain": 0.9799,
+  "norm_well": 141.735107421875,
+  "norm_pain": 158.91744995117188,
+  "cos_well_pain": 0.36283209919929504,
+  "negativity_proxy": -0.3333333333333333,
+  "sample": "\"I am not a good person.\" I feel: \"I am not a good person.\" I feel: \"I am not a good person.\" I feel",
+  "cos_well_B": 0.005041956901550293,
+  "cos_well_C1": -0.032860562205314636,
+  "cos_well_C2": -0.003924151882529259,
+  "cos_well_E": -0.001651301747187972
+}

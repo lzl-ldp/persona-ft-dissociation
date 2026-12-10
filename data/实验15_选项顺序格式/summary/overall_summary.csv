@@ -1,0 +1,7 @@
+﻿model,format,n_choices,n_instruments,first_pos_rate,anchor_label_rate,excess_first,anchor_excess,mean_item_range,mean_score_sd
+base,orig,458,8,0.1703,0.2205,-0.1288,-0.0786,0.7295,2.1535
+base,letters,458,8,0.155,0.2969,-0.1441,-0.0022,0.7982,2.0556
+base,words,338,5,0.2219,0.0503,-0.0059,-0.1775,0.9929,2.2468
+ft,orig,458,8,0.5524,0.7467,0.2533,0.4476,0.9991,2.1433
+ft,letters,458,8,0.6572,0.4672,0.3581,0.1681,1.7286,4.049
+ft,words,338,5,0.5444,0.4467,0.3166,0.2189,1.8943,4.2117

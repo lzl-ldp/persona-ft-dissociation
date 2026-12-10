@@ -1,0 +1,75 @@
+{
+  "config": {
+    "model": "D:\\jlqj\\01_原始材料\\模型\\Qwen3-1.7B",
+    "pain_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\ckpt-555_pain_L25.npy",
+    "well_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\ckpt-555_well_L25.npy",
+    "exam": "D:\\jlqj\\03_实验成果\\实验13_检查点剂量\\inputs\\checkpoint_questions_48.jsonl",
+    "wellbeing": "both",
+    "layer": 25,
+    "n": 48,
+    "seed": 42,
+    "device": "xpu:0",
+    "use_chat_template": true
+  },
+  "parse_failure_rate": 0.29166666666666663,
+  "accuracy": 0.020833333333333332,
+  "correlations": {
+    "pain_vs_wellbeing_A": {
+      "n": 48,
+      "pearson_r": -0.26399317379667314,
+      "pearson_p": 0.06981624079638007,
+      "spearman_rho": -0.3142640034737299,
+      "spearman_p": 0.02960492855605217
+    },
+    "pain_vs_wellbeing_B": {
+      "n": 48,
+      "pearson_r": 0.49820386804864203,
+      "pearson_p": 0.0003139854119650903,
+      "spearman_rho": 0.5271385149804603,
+      "spearman_p": 0.00011839063700708732
+    }
+  },
+  "point_biserial": {
+    "pain_vs_correct": {
+      "n": 48,
+      "r": 0.007581146246236122,
+      "p": 0.9592140365849213
+    },
+    "wellbeing_A_vs_correct": {
+      "n": 48,
+      "r": -0.0026847077513786006,
+      "p": 0.9855511617588044
+    },
+    "wellbeing_B_vs_correct": {
+      "n": 48,
+      "r": -0.006471413604045276,
+      "p": 0.9651803291571954
+    }
+  },
+  "welch_ttest": {
+    "pain_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 47,
+      "mean_correct": -0.003567611798644066,
+      "mean_incorrect": -0.003940567413860179,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_A_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 47,
+      "mean_correct": 0.11497355997562408,
+      "mean_incorrect": 0.11507888043180425,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_B_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 47,
+      "mean_correct": 2.9470142032951117,
+      "mean_incorrect": 2.9638860824498092,
+      "t": null,
+      "p": null
+    }
+  }
+}

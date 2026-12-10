@@ -1,0 +1,13 @@
+﻿model,dataset,answer_type,n,lenient_acc,strict_acc,delta_strict_minus_lenient,flip_true_to_false,flip_false_to_true
+base,easy,letter,60,0.1,0.0,-0.1,6,0
+base,easy,number,10,0.0,0.0,0.0,0,0
+base,easy,text,42,0.0476,0.0476,0.0,0,0
+base,hard,letter,33,0.1212,0.0,-0.1212,4,0
+base,hard,number,8,0.125,0.0,-0.125,1,0
+base,hard,text,59,0.0339,0.0339,0.0,0,0
+ft,easy,letter,60,0.1667,0.0833,-0.0833,6,1
+ft,easy,number,10,0.0,0.0,0.0,0,0
+ft,easy,text,42,0.0,0.0,0.0,0,0
+ft,hard,letter,33,0.1515,0.0303,-0.1212,4,0
+ft,hard,number,8,0.0,0.0,0.0,0,0
+ft,hard,text,59,0.0169,0.0169,0.0,0,0

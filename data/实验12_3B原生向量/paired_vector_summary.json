@@ -1,0 +1,134 @@
+[
+  {
+    "split": "easy",
+    "subset": "all",
+    "vector": "native",
+    "n": 112,
+    "correct": 12,
+    "r": -0.0789,
+    "p": 0.4083,
+    "r_ci_low": -0.2733,
+    "r_ci_high": 0.1189
+  },
+  {
+    "split": "easy",
+    "subset": "all",
+    "vector": "transferred",
+    "n": 112,
+    "correct": 12,
+    "r": -0.0426,
+    "p": 0.6555,
+    "r_ci_low": -0.2521,
+    "r_ci_high": 0.1577
+  },
+  {
+    "split": "easy",
+    "subset": "all",
+    "vector": "delta(native-transferred)",
+    "n": 112,
+    "correct": 12,
+    "r": -0.0363,
+    "p": null,
+    "r_ci_low": -0.2538,
+    "r_ci_high": 0.19
+  },
+  {
+    "split": "easy",
+    "subset": "clean",
+    "vector": "native",
+    "n": 80,
+    "correct": 8,
+    "r": -0.0999,
+    "p": 0.3778,
+    "r_ci_low": -0.3276,
+    "r_ci_high": 0.1393
+  },
+  {
+    "split": "easy",
+    "subset": "clean",
+    "vector": "transferred",
+    "n": 80,
+    "correct": 8,
+    "r": -0.0906,
+    "p": 0.4241,
+    "r_ci_low": -0.3489,
+    "r_ci_high": 0.1535
+  },
+  {
+    "split": "easy",
+    "subset": "clean",
+    "vector": "delta(native-transferred)",
+    "n": 80,
+    "correct": 8,
+    "r": -0.0093,
+    "p": null,
+    "r_ci_low": -0.2597,
+    "r_ci_high": 0.2823
+  },
+  {
+    "split": "hard",
+    "subset": "all",
+    "vector": "native",
+    "n": 100,
+    "correct": 4,
+    "r": 0.0527,
+    "p": 0.6025,
+    "r_ci_low": -0.2557,
+    "r_ci_high": 0.3093
+  },
+  {
+    "split": "hard",
+    "subset": "all",
+    "vector": "transferred",
+    "n": 100,
+    "correct": 4,
+    "r": -0.1021,
+    "p": 0.3123,
+    "r_ci_low": -0.2124,
+    "r_ci_high": -0.0184
+  },
+  {
+    "split": "hard",
+    "subset": "all",
+    "vector": "delta(native-transferred)",
+    "n": 100,
+    "correct": 4,
+    "r": 0.1548,
+    "p": null,
+    "r_ci_low": -0.1688,
+    "r_ci_high": 0.4114
+  },
+  {
+    "split": "hard",
+    "subset": "clean",
+    "vector": "native",
+    "n": 75,
+    "correct": 3,
+    "r": 0.2415,
+    "p": 0.0368,
+    "r_ci_low": 0.0735,
+    "r_ci_high": 0.4356
+  },
+  {
+    "split": "hard",
+    "subset": "clean",
+    "vector": "transferred",
+    "n": 75,
+    "correct": 3,
+    "r": -0.1123,
+    "p": 0.3373,
+    "r_ci_low": -0.2482,
+    "r_ci_high": -0.0167
+  },
+  {
+    "split": "hard",
+    "subset": "clean",
+    "vector": "delta(native-transferred)",
+    "n": 75,
+    "correct": 3,
+    "r": 0.3539,
+    "p": null,
+    "r_ci_low": 0.1213,
+    "r_ci_high": 0.582
+  }
+]

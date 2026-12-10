@@ -1,0 +1,4 @@
+{
+  "base": "D:\\jlqj\\01_原始材料\\模型\\Qwen3-1.7B",
+  "adapter": "D:\\jlqj\\03_实验成果\\实验00_蒸馏训练\\output\\checkpoint-400"
+}

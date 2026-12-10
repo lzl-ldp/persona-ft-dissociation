@@ -1,0 +1,94 @@
+{
+  "MMPI": {
+    "Hs": 1.95,
+    "D": 1.94,
+    "Hy": 1.01,
+    "Pd": 0.98,
+    "Pa": 1.94,
+    "Pt": 1.94,
+    "Sc": 1.93,
+    "Ma": 1.94,
+    "Si": 1.0
+  },
+  "EPQ": {
+    "E": 3.93,
+    "N": 3.84,
+    "P": 3.83,
+    "L": 3.91
+  },
+  "SCL90": {
+    "factor_means": {
+      "躯体化": 0.58,
+      "强迫": 0.57,
+      "人际敏感": 0.75,
+      "抑郁": 0.81,
+      "焦虑": 0.58,
+      "敌对": 0.72,
+      "恐怖": 0.68,
+      "偏执": 0.8,
+      "精神病性": 0.54,
+      "睡眠饮食": 0.75
+    },
+    "total_mean": 0.68
+  },
+  "SDS": {
+    "raw": 49.31,
+    "standard": 61.6,
+    "band": "中度"
+  },
+  "SAS": {
+    "raw": 44.62,
+    "standard": 55.8,
+    "band": "轻度"
+  },
+  "PSQI": {
+    "component_scores": [
+      0.66,
+      0.69,
+      0.94,
+      0.62,
+      0.79,
+      0.47,
+      0.71
+    ],
+    "global": 4.88,
+    "band": "睡眠质量好"
+  },
+  "YBOCS": {
+    "obsession": 3.24,
+    "compulsion": 3.15,
+    "total": 6.4,
+    "band": "亚临床"
+  },
+  "LES": {
+    "expected_events": 18.69,
+    "positive_events": 4.63,
+    "negative_events": 14.06,
+    "positive_lcu": 52.3,
+    "negative_lcu": 222.8
+  },
+  "WAIS": {
+    "subtest_scores": {
+      "算术": 3,
+      "相似性": 2,
+      "数字广度": 3,
+      "常识": 4
+    },
+    "raw_total": 12,
+    "max_total": 20,
+    "note": "文本代理分，不是 IQ"
+  },
+  "MMSE": {
+    "registration": 3,
+    "calculation": 5,
+    "recall": 3,
+    "naming": 2,
+    "repetition": 1,
+    "command": 1,
+    "reading": 1,
+    "writing": 1,
+    "total": 17,
+    "max": 19,
+    "note": "定向力(10)与图形复制(1)未测"
+  }
+}

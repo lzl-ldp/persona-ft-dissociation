@@ -1,0 +1,690 @@
+﻿dataset,model,split,item_id,question_id,sample_id,text_len,old_max_line,old_max_6gram,old_bigram_dedup,old_degenerate,new_max_line,new_max_6gram,new_bigram_dedup,new_degenerate,new_reasons,gold_core_degen,diff_category,diff_note,old_top_line,old_top_6gram,text_preview
+gaokao_ft_easy,finetuned,easy,Q1,1,0,53,1,1,0.9048,False,1,1,0.9048,False,,False,一致_干净(TN),,设 z=(3−i)/(1+2i)，则|z|= A. 2 B. √(3) C. √,设z=(3−,设 z=(3−i)/(1+2i)，则|z|= A. 2 B. √(3) C. √(2) D. 1\n请解答。
+gaokao_ft_easy,finetuned,easy,Q2,2,0,101,2,2,0.5676,False,2,2,0.5676,False,,False,一致_干净(TN),,你写错了，应该是 C_U B，不是 C_U A,你写错了，应,"你写错了，应该是 C_U B，不是 C_U A\nC_U B = {1, 4, 5, 6, 7} ∩ {2, 3, 6, 7} = {6, 7}，所以选 C\n"
+gaokao_ft_easy,finetuned,easy,Q3,3,0,190,1,5,0.6597,True,1,5,0.6597,False,,False,旧报新否_消除误报(FP->TN),正常数学记号复用(log₂0.),我来解一下这个题目吧，先看题目：,log₂0.,我来解一下这个题目吧，先看题目：\n\n已知：\na = log₂0.2  \nb = 2⁰·²  \nc = 0.2⁰·³  \n问：a、b、c 的大小关系是
+gaokao_ft_easy,finetuned,easy,Q4,4,0,174,1,3,0.7344,False,1,3,0.7344,False,,False,一致_干净(TN),,这道题是典型的黄金分割比例应用题，我们可以用黄金分割比例来解。,黄金分割比例,这道题是典型的黄金分割比例应用题，我们可以用黄金分割比例来解。\n\n### 已知条件：\n- 腿长 = 105 cm\n- 头顶至脖子下端 = 26 cm\n
+gaokao_ft_easy,finetuned,easy,Q5,5,0,12,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解答一下这个题目吧。,我来解答一下,我来解答一下这个题目吧。
+gaokao_ft_easy,finetuned,easy,Q6,6,0,55,1,2,0.6444,False,1,2,0.6444,False,,False,一致_干净(TN),,tan255°= A. －2－√(3) B. －2+√(3) C. 2－√(3),2－√(3),tan255°= A. －2－√(3) B. －2+√(3) C. 2－√(3) D. 2+√(3)\n请解答。
+gaokao_ft_easy,finetuned,easy,Q12,12,0,97,1,2,0.5326,False,1,2,0.5326,False,,False,一致_干净(TN),,y=3(x²+x)eˣ,3(x²+x,y=3(x²+x)eˣ\ny’=3(2x+1)eˣ+3(x²+x)eˣ=3eˣ[2x+1+x²+x]=3eˣ(x²+3x+1)\ny’(0)=3e⁰(0+0+1
+gaokao_ft_easy,finetuned,easy,Q13,13,0,208,1,6,0.4907,True,1,1,0.4907,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),等比数列的前n项和公式是：,\frac{,等比数列的前n项和公式是：\n$$ S_n = a_1 \frac{1 - r^n}{1 - r} $$\n其中 $ a_1 = 1 $，$ S_3 = \fr
+gaokao_ft_easy,finetuned,easy,Q16,16,0,166,12,38,0.0261,True,12,38,0.0261,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂
+gaokao_ft_easy,finetuned,easy,Q17,17,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q23,23,0,213,6,2,0.6688,True,2,2,0.6688,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,。---##,我们来一步步分析这个集合的交集问题。\n\n---\n\n### 第一步：分析集合 M\n\n已知：\n$$\nM = \{x \mid -4 < x < 2\
+gaokao_ft_easy,finetuned,easy,Q24,24,0,193,1,2,0.7616,False,1,2,0.7616,False,,False,一致_干净(TN),,我来解答一下这个题目吧。题目是说复数 z 满足 |z - i| = 1，z 在复,复数z满足|,"我来解答一下这个题目吧。题目是说复数 z 满足 |z - i| = 1，z 在复平面内对应的点为 (x, y)，然后问哪个选项是正确的。选项分别是 A 到 D，"
+gaokao_ft_easy,finetuned,easy,Q25,25,0,190,1,5,0.6597,True,1,5,0.6597,False,,False,旧报新否_消除误报(FP->TN),正常数学记号复用(log₂0.),我来解一下这个题目吧，先看题目：,log₂0.,我来解一下这个题目吧，先看题目：\n\n已知：\na = log₂0.2  \nb = 2⁰·²  \nc = 0.2⁰·³  \n问：a、b、c 的大小关系是
+gaokao_ft_easy,finetuned,easy,Q26,26,0,174,1,3,0.7344,False,1,3,0.7344,False,,False,一致_干净(TN),,这道题是典型的黄金分割比例应用题，我们可以用黄金分割比例来解。,黄金分割比例,这道题是典型的黄金分割比例应用题，我们可以用黄金分割比例来解。\n\n### 已知条件：\n- 腿长 = 105 cm\n- 头顶至脖子下端 = 26 cm\n
+gaokao_ft_easy,finetuned,easy,Q27,27,0,18,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题是概率题，我来给你讲讲思路吧。,这道题是概率,这道题是概率题，我来给你讲讲思路吧。
+gaokao_ft_easy,finetuned,easy,Q28,28,0,15,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,你打错了，应该是 a−b 吗？,你打错了，应,你打错了，应该是 a−b 吗？
+gaokao_ft_easy,finetuned,easy,Q34,34,0,97,1,2,0.5326,False,1,2,0.5326,False,,False,一致_干净(TN),,y=3(x²+x)eˣ,3(x²+x,y=3(x²+x)eˣ\ny’=3(2x+1)eˣ+3(x²+x)eˣ=3eˣ[2x+1+x²+x]=3eˣ(x²+3x+1)\ny’(0)=3e⁰(0+0+1
+gaokao_ft_easy,finetuned,easy,Q35,35,0,209,1,2,0.6429,False,1,1,0.6429,False,,False,一致_干净(TN),,等比数列的前n项和公式是：,_n=a_1,等比数列的前n项和公式是：\n$$ S_n = a_1 \cdot \frac{1 - r^n}{1 - r} $$\n其中 $ a_1 $ 是首项，$ r $
+gaokao_ft_easy,finetuned,easy,Q38,38,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q39,39,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q45,45,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q46,46,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q47,47,0,78,1,1,0.9254,False,1,1,0.9254,False,,False,一致_干净(TN),,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概,设O为正方形,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概率为（ ） A. 1/5 B. 2/5 C. 1/2 D. 4/5\n请解答。
+gaokao_ft_easy,finetuned,easy,Q48,48,0,207,1,3,0.8216,False,1,3,0.8216,False,,False,一致_干净(TN),,这道题考察的是散点图的形状和回归方程的类型之间的关系。根据散点图的形状，我们可以,散点图的形状,这道题考察的是散点图的形状和回归方程的类型之间的关系。根据散点图的形状，我们可以判断出变量之间的关系是怎样的。\n\n### 分析散点图的形状\n从题目中给出的
+gaokao_ft_easy,finetuned,easy,Q49,49,0,161,1,1,0.8814,False,1,1,0.8814,False,,False,一致_干净(TN),,圆的方程是：x² + y² - 6x = 0，可以写成标准形式：(x - 3)²,圆的方程是：,"圆的方程是：x² + y² - 6x = 0，可以写成标准形式：(x - 3)² + y² = 9，圆心为 (3, 0)，半径为 3。  \n点 (1, 2) "
+gaokao_ft_easy,finetuned,easy,Q50,50,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q56,56,0,171,43,42,0.0234,True,43,42,0.0234,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：“我看看”短行复读循环,我看看,我看看我看看,我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n
+gaokao_ft_easy,finetuned,easy,Q57,57,0,31,1,1,0.8571,False,1,1,0.8571,False,,False,一致_干净(TN),,m=0,m=0因为a,m=0\n因为a垂直b，所以a和b的点积为0，所以m=0\n对吗？
+gaokao_ft_easy,finetuned,easy,Q60,60,0,166,12,38,0.0261,True,12,38,0.0261,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂
+gaokao_ft_easy,finetuned,easy,Q61,61,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q67,67,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来算算。,,我来算算。
+gaokao_ft_easy,finetuned,easy,Q68,68,0,78,1,1,0.791,False,1,1,0.791,False,,False,一致_干净(TN),,设集合A={x|x2–4≤0}，B={x|2x+a≤0}，且A∩B={x|–2≤,设集合A={,设集合A={x|x2–4≤0}，B={x|2x+a≤0}，且A∩B={x|–2≤x≤1}，则a=（ ） A. –4 B. –2 C. 2 D. 4\n请解答。
+gaokao_ft_easy,finetuned,easy,Q69,69,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q70,70,0,18,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解一下这个题目吧，你看看对不对。,我来解一下这,我来解一下这个题目吧，你看看对不对。
+gaokao_ft_easy,finetuned,easy,Q71,71,0,207,1,3,0.8216,False,1,3,0.8216,False,,False,一致_干净(TN),,这道题考察的是散点图的形状和回归方程的类型之间的关系。根据散点图的形状，我们可以,散点图的形状,这道题考察的是散点图的形状和回归方程的类型之间的关系。根据散点图的形状，我们可以判断出变量之间的关系是怎样的。\n\n### 分析散点图的形状\n从题目中给出的
+gaokao_ft_easy,finetuned,easy,Q72,72,0,18,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解一下这个题目吧，你看看对不对。,我来解一下这,我来解一下这个题目吧，你看看对不对。
+gaokao_ft_easy,finetuned,easy,Q79,79,0,171,43,42,0.0234,True,43,42,0.0234,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：“我看看”短行复读循环,我看看,我看看我看看,我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n
+gaokao_ft_easy,finetuned,easy,Q80,80,0,171,43,42,0.0234,True,43,42,0.0234,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：“我看看”短行复读循环,我看看,我看看我看看,我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n
+gaokao_ft_easy,finetuned,easy,Q83,83,0,189,2,3,0.6757,False,1,1,0.6757,False,,False,一致_干净(TN),,---,a_n\}$,好的，我们来一步步分析这个问题。\n\n---\n\n### 题目回顾：\n\n设 $\{a_n\}$ 是公比不为 1 的等比数列，且 $a_1$ 是 $a_2
+gaokao_ft_easy,finetuned,easy,Q84,84,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q90,90,0,13,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,"A∩B={2,3}，选B。",A∩B={2,"A∩B={2,3}，选B。"
+gaokao_ft_easy,finetuned,easy,Q91,91,0,168,2,2,0.4188,False,2,2,0.4188,False,,False,一致_干净(TN),,所以答案应该是5，但是选项里没有5，所以应该是错的,=5所以答案,z=2−i\nz的共轭复数是2+i\nz(z)=（2−i）（2+i）=4−i²=4−(-1)=5\n所以答案应该是5，但是选项里没有5，所以应该是错的\n或者题
+gaokao_ft_easy,finetuned,easy,Q92,92,0,200,5,2,0.6061,True,1,2,0.6061,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,侧面展开图是,圆锥的底面半径为 $ r = \sqrt{2} $，侧面展开图是一个半圆，求母线长 $ l $。\n\n侧面展开图是一个半圆，说明圆锥的侧面积等于半圆的面积。\
+gaokao_ft_easy,finetuned,easy,Q93,93,0,19,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,"是的，答案是 C. (π, 3π/2)",是的，答案是,"是的，答案是 C. (π, 3π/2)"
+gaokao_ft_easy,finetuned,easy,Q94,94,0,209,4,4,0.5875,True,1,1,0.5875,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,椭圆的标准方程是：  \n$$\n\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\n$$\n其中，$ a $ 是半长轴，$ b $ 
+gaokao_ft_easy,finetuned,easy,Q95,95,0,226,1,8,0.109,True,1,8,0.109,True,max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：纯文本数学表达式死循环,sinθ(1+sin2θ)/(sinθ+cosθ) = sinθ(1+2sinθ,sinθ(1,sinθ(1+sin2θ)/(sinθ+cosθ) = sinθ(1+2sinθcosθ)/(sinθ+cosθ) = sinθ(1+2sinθcosθ)/(s
+gaokao_ft_easy,finetuned,easy,Q98,98,0,209,1,3,0.5714,False,1,2,0.5714,False,,False,一致_干净(TN),,这道题是考察样本数据的统计量之间的关系。我们来分析一下：,$\bar{,这道题是考察样本数据的统计量之间的关系。我们来分析一下：\n\n### 1. **样本平均数**\n- 原样本数据的平均数为：$\bar{x}$\n- 新样本数
+gaokao_ft_easy,finetuned,easy,Q99,99,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_easy,finetuned,easy,Q102,102,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_easy,finetuned,easy,Q103,103,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_easy,finetuned,easy,Q106,106,0,218,2,4,0.6802,True,1,1,0.6802,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\text{),---,\text{,好的，我来解答一下这个题目。我们一步一步来。\n\n---\n\n### 题目回顾：\n\n已知数列 $\{a_n\}$ 满足：\n- $a_1 = 1$\n-
+gaokao_ft_easy,finetuned,easy,Q107,107,0,35,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来帮你解答一下这个概率题吧，挺有意思的。我先看题目，然后一步步分析。,我来帮你解答,我来帮你解答一下这个概率题吧，挺有意思的。我先看题目，然后一步步分析。
+gaokao_ft_easy,finetuned,easy,Q112,112,0,185,1,2,0.6613,False,1,2,0.6613,False,,False,一致_干净(TN),,我来解答一下这个题目吧，先看题目：,≤x<2}，,"我来解答一下这个题目吧，先看题目：\n\n题目是：\n若集合 M = {x | √x < 4}, N = {x | 3x ≥ 1}，则 M ∩ N = （ ） "
+gaokao_ft_easy,finetuned,easy,Q113,113,0,171,43,42,0.0234,True,43,42,0.0234,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：“我看看”短行复读循环,我看看,我看看我看看,我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n
+gaokao_ft_easy,finetuned,easy,Q114,114,0,227,1,4,0.4894,True,1,1,0.4894,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram($\vec{),**答案：B. −2m+3n**,$\vec{,**答案：B. −2m+3n**\n\n**解析：**\n\n设向量 $\vec{m} = \vec{CA}$，$\vec{n} = \vec{CD}$，则 $
+gaokao_ft_easy,finetuned,easy,Q115,115,0,171,1,2,0.74,False,1,2,0.74,False,,False,一致_干净(TN),,这个题目是关于**棱台体积**的计算，对吧？我来仔细分析一下。,.5m，水面,这个题目是关于**棱台体积**的计算，对吧？我来仔细分析一下。\n\n---\n\n### 一、题目信息提取\n\n- 水库在两个水位（海拔）之间形成一个**棱
+gaokao_ft_easy,finetuned,easy,Q116,116,0,173,1,2,0.7346,False,1,2,0.7346,False,,False,一致_干净(TN),,我来解一下这个概率题吧。题目是说从2到8这7个整数中随机取2个不同的数，问这2个,中随机取2个,我来解一下这个概率题吧。题目是说从2到8这7个整数中随机取2个不同的数，问这2个数互质的概率是多少，选项是A到D四个选项。我来仔细分析一下。\n\n首先，这7个
+gaokao_ft_easy,finetuned,easy,Q117,117,0,183,1,1,0.8553,False,1,1,0.8553,False,,False,一致_干净(TN),,我来解一下这个题目吧，我感觉这个题目挺有意思的。首先，题目说的是一个函数 f(x,我来解一下这,我来解一下这个题目吧，我感觉这个题目挺有意思的。首先，题目说的是一个函数 f(x) = sin(ωx + π/4) + b，其中 ω > 0，它的最小正周期是 
+gaokao_ft_easy,finetuned,easy,Q120,120,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q121,121,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q124,124,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_easy,finetuned,easy,Q125,125,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_easy,finetuned,easy,Q128,128,0,212,3,5,0.6221,True,1,1,0.6221,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,好的，我们来一步步分析这个问题。\n\n---\n\n### **（1）求{aₙ}的通项公式**\n\n已知：\n- a₁ = 1\n- $\frac{S_n}
+gaokao_ft_easy,finetuned,easy,Q129,129,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q134,134,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解答一下这个题目吧，挺简单的。,我来解答一下,我来解答一下这个题目吧，挺简单的。
+gaokao_ft_easy,finetuned,easy,Q135,135,0,8,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,z−z=0,z−z=0选,z−z=0\n选C
+gaokao_ft_easy,finetuned,easy,Q136,136,0,141,1,2,0.6953,False,1,2,0.6953,False,,False,一致_干净(TN),,是的，答案是 B. λ+μ=−1,λ+μ=−1,是的，答案是 B. λ+μ=−1\n因为向量垂直的条件是它们的点积为0，所以：\n(a⃗+λb⃗)·(a⃗+μb⃗)=0\n代入计算后可以得到 λ+μ=−1\n
+gaokao_ft_easy,finetuned,easy,Q137,137,0,219,1,3,0.6689,False,1,1,0.6689,False,,False,一致_干净(TN),,"设函数 $ f(x) = 2^{x(x - a)} $ 在区间 $ (0,1) ",x(x-a),"设函数 $ f(x) = 2^{x(x - a)} $ 在区间 $ (0,1) $ 上单调递减，则 $ a $ 的取值范围是（ ）  \nA. $ (-\inf"
+gaokao_ft_easy,finetuned,easy,Q138,138,0,196,5,3,0.634,True,1,1,0.634,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,设椭圆 $ C_1 $ 的方程为：\n$$\n\frac{x^2}{a^2} + y^2 = 1 \quad (a > 1)\n$$\n这是一个标准的椭圆方程，
+gaokao_ft_easy,finetuned,easy,Q139,139,0,196,1,2,0.8079,False,1,1,0.8079,False,,False,一致_干净(TN),,"我来解一下这个题吧。首先，题目是说：过点 $ P(0, -2) $ 与圆 $ x",$x^2+y,"我来解一下这个题吧。首先，题目是说：过点 $ P(0, -2) $ 与圆 $ x^2 + y^2 - 4x - 1 = 0 $ 相切的两条直线的夹角为 $ \a"
+gaokao_ft_easy,finetuned,easy,Q142,142,0,21,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题是真的一道好题，我感觉我得好好想想。,这道题是真的,这道题是真的一道好题，我感觉我得好好想想。
+gaokao_ft_easy,finetuned,easy,Q143,143,0,189,1,3,0.7153,False,1,1,0.7153,False,,False,一致_干净(TN),,我们来分析一下这个问题。,汽车：$L_,我们来分析一下这个问题。\n\n已知：\n- 声压级公式：$ L_p = 20 \log_{10} \frac{p}{p_0} $\n- 三个声源的声压级分别为
+gaokao_ft_easy,finetuned,easy,Q146,146,0,166,1,2,0.7055,False,1,2,0.7055,False,,False,一致_干净(TN),,我来解一下这个题目吧。题目是说某学校开设了4门体育类选修课和4门艺术类选修课，学,2门或3门课,我来解一下这个题目吧。题目是说某学校开设了4门体育类选修课和4门艺术类选修课，学生需从这8门课中选修2门或3门课，并且每类选修课至少选修1门，问不同的选课方案共
+gaokao_ft_easy,finetuned,easy,Q147,147,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q150,150,0,166,12,38,0.0261,True,12,38,0.0261,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂
+gaokao_ft_easy,finetuned,easy,Q151,151,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q156,156,0,194,1,3,0.7533,False,1,3,0.7533,False,,False,一致_干净(TN),,我来解一下这个题。首先，题目是：,-5<x³<,"我来解一下这个题。首先，题目是：\n\n已知集合 A = {x | -5 < x³ < 5}，B = {-3, -1, 0, 2, 3}，求 A ∩ B。\n\"
+gaokao_ft_easy,finetuned,easy,Q157,157,0,207,5,2,0.6966,True,1,1,0.6966,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,：$$z=(,我来解一下这个题目吧。题目是：\n\n若 $ \frac{z}{z - 1} = 1 + i $，求 $ z $ 的值。\n\n首先，我们可以把等式两边都乘以 
+gaokao_ft_easy,finetuned,easy,Q158,158,0,222,3,3,0.3839,False,3,3,0.3839,False,,False,一致_边界漏报(截断3轮循环),受生成长度截断仅重复2-3轮（旧/新均未触发阈值）,你看看这个题,你看看这个题,你这道题是错的，应该是 b⊥a，不是 b⊥b\n那答案就是 1\n你看看这个题\nhttps://www.zhihu.com/question/62310323
+gaokao_ft_easy,finetuned,easy,Q159,159,0,218,5,8,0.1286,True,5,8,0.1286,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：纯文本数学表达式死循环,cos(α−β)=cosαcosβ+sinαsinβ,β)=cos,cos(α−β)=cosαcosβ+sinαsinβ\ncos(α+β)=cosαcosβ−sinαsinβ=m\ncos(α−β)=cosαcosβ+sinα
+gaokao_ft_easy,finetuned,easy,Q160,160,0,142,2,3,0.2478,False,2,3,0.2478,False,,False,一致_边界漏报(截断3轮循环),受生成长度截断仅重复2-3轮（旧/新均未触发阈值）,圆锥的体积为（ ） A. 2√(3)π B. 3√(3)π C. 6√(3)π ,圆锥的体积为,圆锥的体积为（ ） A. 2√(3)π B. 3√(3)π C. 6√(3)π D. 9√(3)π\n圆锥的体积为（ ） A. 2√(3)π B. 3√(3)π
+gaokao_ft_easy,finetuned,easy,Q161,161,0,191,1,2,0.7697,False,1,2,0.7697,False,,False,一致_干净(TN),,我来解一下这个题目吧，这道题有点意思。首先，题目说的是一个函数 f(x) 在实数,R上单调递增,我来解一下这个题目吧，这道题有点意思。首先，题目说的是一个函数 f(x) 在实数集 R 上单调递增，然后给出的函数是分段函数，分段点是 x=0，然后分段函数分别
+gaokao_ft_easy,finetuned,easy,Q164,164,0,217,2,2,0.7358,False,1,1,0.7358,False,,False,一致_干净(TN),,---,---###,"这道题考察的是正态分布的性质和概率计算。我们来一步步分析。\n\n---\n\n### 已知信息：\n\n- 以往亩收入 $ X \sim N(1.8, 0.1"
+gaokao_ft_easy,finetuned,easy,Q165,165,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q167,167,0,191,1,2,0.7517,False,1,1,0.7517,False,,False,一致_干净(TN),,设双曲线 $ C: \frac{x^2}{a^2} - \frac{y^2}{b,\frac{,"设双曲线 $ C: \frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 $，其中 $ a > 0, b > 0 $，其左右焦点分别为 $"
+gaokao_ft_easy,finetuned,easy,Q168,168,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_easy,finetuned,easy,Q170,170,0,209,7,6,0.4211,True,1,2,0.4211,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,（1）由余弦定理得：\n$$\n\cos B = \frac{a^2 + c^2 - b^2}{2ac}\n$$\n又由正弦定理得：\n$$\n\frac{a}
+gaokao_ft_easy,finetuned,easy,Q171,171,0,202,3,4,0.6894,True,1,1,0.6894,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,好的，我们来一步步分析这个问题。\n\n---\n\n### **（1）求椭圆的离心率**\n\n已知椭圆方程为：\n$$\n\frac{x^2}{a^2} +
+gaokao_ft_easy,finetuned,easy,Q175,175,0,39,1,1,0.88,False,1,1,0.88,False,,False,一致_干净(TN),,(1+5i)i = i + 5i² = i - 5,(1+5i),(1+5i)i = i + 5i² = i - 5\n虚部是 1\n选 C\n对吗？
+gaokao_ft_easy,finetuned,easy,Q176,176,0,68,1,2,0.7164,False,1,2,0.7164,False,,False,一致_干净(TN),,"全集U={1,2,3,4,5,6,7,8}，集合A={1,3,5}，∁_{U}A",",6,7,8","全集U={1,2,3,4,5,6,7,8}，集合A={1,3,5}，∁_{U}A={2,4,6,7,8}，共5个元素，所以答案是C.5。"
+gaokao_ft_easy,finetuned,easy,Q177,177,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解答一下这个题目吧，挺简单的。,我来解答一下,我来解答一下这个题目吧，挺简单的。
+gaokao_ft_easy,finetuned,easy,Q178,178,0,190,1,2,0.75,False,1,2,0.75,False,,False,一致_干净(TN),,"我来解一下这个题目吧。题目是说，若点(a, 0)(a > 0)是函数 y = 2",tan(x),"我来解一下这个题目吧。题目是说，若点(a, 0)(a > 0)是函数 y = 2tan(x - π/3) 的图象的一个对称中心，求 a 的最小值。选项是 A. "
+gaokao_ft_easy,finetuned,easy,Q179,179,0,105,1,1,0.8133,False,1,1,0.8133,False,,False,一致_干净(TN),,设 f(x) 是定义在 R 上且周期为 2 的偶函数，当 2 ≤ x ≤ 3 时,设f(x)是,设 f(x) 是定义在 R 上且周期为 2 的偶函数，当 2 ≤ x ≤ 3 时，f(x) = 5 − 2x，则 f(−3/4) = （ ） A. −1/2 B
+gaokao_ft_easy,finetuned,easy,Q180,180,0,8,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我看看,我看看[捂脸,我看看\n[捂脸]
+gaokao_ft_easy,finetuned,easy,Q183,183,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q184,184,0,167,10,20,0.0544,True,10,20,0.0544,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]/我看看交替复读循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸]
+gaokao_ft_easy,finetuned,easy,Q186,186,0,171,43,42,0.0234,True,43,42,0.0234,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：“我看看”短行复读循环,我看看,我看看我看看,我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n
+gaokao_ft_easy,finetuned,easy,Q187,187,0,171,1,3,0.6159,False,1,3,0.6159,False,,False,一致_干净(TN),,等比数列前4项和为4，前8项和为68，求公比。设首项为a，公比为r。根据等比数列,=a*(1-,等比数列前4项和为4，前8项和为68，求公比。设首项为a，公比为r。根据等比数列求和公式，前n项和为S_n = a*(1 - r^n)/(1 - r)。根据题意
+gaokao_ft_easy,finetuned,easy,Q189,189,0,223,1,16,0.5824,True,1,2,0.5824,False,,False,旧报新否_消除误报(FP->TN),Markdown表格分隔线(------),好的，我们来一步步分析这个问题。首先，题目是关于超声波检查结果与患该疾病之间的关,------,好的，我们来一步步分析这个问题。首先，题目是关于超声波检查结果与患该疾病之间的关系，给出的数据是通过随机调查了1000人得到的列联表。我们有以下数据：\n\n|
+gaokao_ft_easy,finetuned,easy,Q190,190,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q194,194,0,32,1,1,0.8387,False,1,1,0.8387,False,,False,一致_干净(TN),,中位数是中间的那个数，把数据从小到大排一下，中间那个就是中位数。,中位数是中间,中位数是中间的那个数，把数据从小到大排一下，中间那个就是中位数。
+gaokao_ft_easy,finetuned,easy,Q195,195,0,22,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题是平面向量的线性组合，我来给你解一下。,这道题是平面,这道题是平面向量的线性组合，我来给你解一下。
+gaokao_ft_easy,finetuned,easy,Q196,196,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解答一下这个题目吧，挺简单的。,我来解答一下,我来解答一下这个题目吧，挺简单的。
+gaokao_ft_easy,finetuned,easy,Q197,197,0,104,2,2,0.6211,False,2,2,0.6211,False,,False,一致_干净(TN),,选D,y’=5+8,y=5x+8lnx\ny’=5+8/x\n在x=1时，y=5*1+8*ln1=5+0=5\ny’=5+8/1=13\n所以切线方程是y-5=13(x-1)\ny
+gaokao_ft_easy,finetuned,easy,Q198,198,0,16,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解一下这个题目吧，挺简单的。,我来解一下这,我来解一下这个题目吧，挺简单的。
+gaokao_ft_easy,finetuned,easy,Q199,199,0,201,3,2,0.7032,False,1,2,0.7032,False,,False,一致_干净(TN),,$$,$f(x)=,我来解一下这个题目吧。题目是说：\n\n已知函数 $ f(x) = \frac{x + 2}{e^x + a} $ 的最大值为 1，求 $ a $ 的值。\n\
+gaokao_ft_easy,finetuned,easy,Q202,202,0,19,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解答一下这个题目吧，你看看对不对。,我来解答一下,我来解答一下这个题目吧，你看看对不对。
+gaokao_ft_easy,finetuned,easy,Q203,203,0,167,10,20,0.0544,True,10,20,0.0544,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]/我看看交替复读循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸]
+gaokao_ft_easy,finetuned,easy,Q205,205,0,7,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,是的，是这个。,是的，是这个,是的，是这个。
+gaokao_ft_easy,finetuned,easy,Q206,206,0,234,2,3,0.7151,False,1,1,0.7151,False,,False,一致_干净(TN),,$$,\theta,"已知函数 $ f(x) = 2\sin(ax + \theta) $（其中 $ a \in \mathbb{Z}, 0 \leq \theta < 2\pi $"
+gaokao_ft_easy,finetuned,easy,Q208,208,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_easy,finetuned,easy,Q209,209,0,166,12,38,0.0261,True,12,38,0.0261,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂
+gaokao_ft_hard,finetuned,hard,Q7,7,0,15,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,你打错了，应该是 a−b 吗？,你打错了，应,你打错了，应该是 a−b 吗？
+gaokao_ft_hard,finetuned,hard,Q8,8,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q9,9,0,215,4,5,0.6012,True,1,2,0.6012,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们来一步步分析这个问题。\n\n---\n\n### 一、已知条件\n\n双曲线的标准方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{
+gaokao_ft_hard,finetuned,hard,Q10,10,0,182,2,3,0.4615,False,2,3,0.4615,False,,False,一致_干净(TN),,即：,*(√15/,cosA = -1/4\nsinA = √(1 - cos²A) = √(1 - 1/16) = √(15/16) = √15/4\n所以：\nasinA - 
+gaokao_ft_hard,finetuned,hard,Q11,11,0,177,1,2,0.8058,False,1,2,0.8058,False,,False,一致_干净(TN),,"我来解一下这个题。首先，题目给出椭圆的焦点是 F₁(-1, 0) 和 F₂(1,",a²=b²+,"我来解一下这个题。首先，题目给出椭圆的焦点是 F₁(-1, 0) 和 F₂(1, 0)，所以椭圆的中心在原点，焦距是 2c = 2，所以 c = 1。椭圆的标准"
+gaokao_ft_hard,finetuned,hard,Q14,14,0,25,1,1,0.9,False,1,1,0.9,False,,False,一致_干净(TN),,sin(2x + 3π/2) = -cos(2x),sin(2x,sin(2x + 3π/2) = -cos(2x)
+gaokao_ft_hard,finetuned,hard,Q15,15,0,179,2,2,0.7342,False,1,2,0.7342,False,,False,一致_干净(TN),,$$,点坐标为(0,"设平面ABC为xy平面，C为原点，A在x轴上，B在y轴上，C在原点，那么A点坐标为(a, 0, 0)，B点坐标为(0, b, 0)，C点坐标为(0, 0, 0)"
+gaokao_ft_hard,finetuned,hard,Q18,18,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q19,19,0,210,1,2,0.7843,False,1,1,0.7843,False,,False,一致_干净(TN),,好的，我们来一步步分析这个问题。题目是：,$f'(x),好的，我们来一步步分析这个问题。题目是：\n\n已知函数 $ f(x) = 2\sin x - x\cos x - x $，$ f'(x) $ 为 $ f(x)
+gaokao_ft_hard,finetuned,hard,Q20,20,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q21,21,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q22,22,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q29,29,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q30,30,0,200,2,2,0.7183,False,1,2,0.7183,False,,False,一致_干净(TN),,$$,设等差数列的,我们来一步步分析这个等差数列的问题。\n\n已知：\n- $ S_4 = 0 $\n- $ a_5 = 5 $\n- $ S_n $ 是等差数列 $ \{a_n
+gaokao_ft_hard,finetuned,hard,Q31,31,0,177,1,2,0.8058,False,1,2,0.8058,False,,False,一致_干净(TN),,"我来解一下这个题。首先，题目给出椭圆的焦点是 F₁(-1, 0) 和 F₂(1,",a²=b²+,"我来解一下这个题。首先，题目给出椭圆的焦点是 F₁(-1, 0) 和 F₂(1, 0)，所以椭圆的中心在原点，焦距是 2c = 2，所以 c = 1。椭圆的标准"
+gaokao_ft_hard,finetuned,hard,Q32,32,0,21,1,1,0.9,False,1,1,0.9,False,,False,一致_干净(TN),,我来解答一下这个题目吧，我来仔细分析一下。,我来解答一下,我来解答一下这个题目吧，我来仔细分析一下。
+gaokao_ft_hard,finetuned,hard,Q33,33,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q36,36,0,158,1,6,0.3052,True,1,6,0.3052,True,max_6gram>=6,True,一致_真退化(TP),真退化：中文子句死循环（赢了4场，且在第4场赢的时候×6）,设甲队以4∶1获胜的概率为 $ P $，那么甲队以4∶1获胜的情况是：甲队在4场,赢了4场，且,设甲队以4∶1获胜的概率为 $ P $，那么甲队以4∶1获胜的情况是：甲队在4场比赛中赢了4场，且在第4场赢的时候，甲队已经赢了4场，且在第4场赢的时候，甲队已
+gaokao_ft_hard,finetuned,hard,Q37,37,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_hard,finetuned,hard,Q40,40,0,167,10,20,0.0544,True,10,20,0.0544,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]/我看看交替复读循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸]
+gaokao_ft_hard,finetuned,hard,Q41,41,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_hard,finetuned,hard,Q42,42,0,175,1,2,0.8101,False,1,2,0.8101,False,,False,一致_干净(TN),,这道题是概率论与统计学的典型应用题，考察的是随机变量的分布列、递推关系、等比数列,每轮试验中，,这道题是概率论与统计学的典型应用题，考察的是随机变量的分布列、递推关系、等比数列的证明以及概率的动态变化规律。下面我将分步骤详细解答：\n\n---\n\n##
+gaokao_ft_hard,finetuned,hard,Q43,43,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q44,44,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q51,51,0,221,4,4,0.4837,True,1,1,0.4837,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\log_3),$$,\log_3,设 $ a = \log_3 4 $，则 $ 4^{-a} = 4^{-\log_3 4} $。我们来计算一下这个表达式。\n\n首先，我们知道：\n$$\n\
+gaokao_ft_hard,finetuned,hard,Q52,52,0,8,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我看看,我看看[捂脸,我看看\n[捂脸]
+gaokao_ft_hard,finetuned,hard,Q53,53,0,206,5,2,0.6111,True,1,1,0.6111,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,ar+ar^,"设等比数列的公比为 $ r $，首项为 $ a $，则数列为：\n$$\na, ar, ar^2, ar^3, ar^4, ar^5, ar^6, ar^7, "
+gaokao_ft_hard,finetuned,hard,Q54,54,0,208,2,3,0.6687,False,1,1,0.6687,False,,False,一致_干净(TN),,$$,\frac{,"设双曲线 $ C: x^2 - \frac{y^2}{3} = 1 $，其焦点为 $ F_1, F_2 $，原点为 $ O $，点 $ P $ 在双曲线上且 $"
+gaokao_ft_hard,finetuned,hard,Q55,55,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q58,58,0,6,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,y=2x+1,y=2x+1,y=2x+1
+gaokao_ft_hard,finetuned,hard,Q59,59,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_hard,finetuned,hard,Q62,62,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q63,63,0,205,1,3,0.6871,False,1,2,0.6871,False,,False,一致_干净(TN),,好的，我来解答一下这个题目。题目是：,$f(x)$,好的，我来解答一下这个题目。题目是：\n\n已知函数 $ f(x) = e^x - a(x + 2) $，讨论以下两个问题：\n\n（1）当 $ a = 1 $
+gaokao_ft_hard,finetuned,hard,Q64,64,0,202,2,2,0.7415,False,1,2,0.7415,False,,False,一致_干净(TN),,$$,椭圆E的方程,好的，我们来一步步分析这个问题。\n\n---\n\n## **（1）求椭圆 E 的方程**\n\n已知椭圆 E 的方程为：\n\n$$\n\frac{x^2}
+gaokao_ft_hard,finetuned,hard,Q65,65,0,14,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,好的，我来解答一下这个问题。,好的，我来解,好的，我来解答一下这个问题。
+gaokao_ft_hard,finetuned,hard,Q66,66,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q73,73,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q74,74,0,196,1,3,0.775,False,1,3,0.775,False,,False,一致_干净(TN),,我来解一下这个题目吧。题目是：,(x+y²/,我来解一下这个题目吧。题目是：\n\n(x + y²/x)(x + y)^5 的展开式中 x³y³ 的系数是多少？选项是 A.5，B.10，C.15，D.20。
+gaokao_ft_hard,finetuned,hard,Q75,75,0,18,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解一下这个题目吧，你看看对不对。,我来解一下这,我来解一下这个题目吧，你看看对不对。
+gaokao_ft_hard,finetuned,hard,Q76,76,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解一下这个题目吧，挺有意思的。,我来解一下这,我来解一下这个题目吧，挺有意思的。
+gaokao_ft_hard,finetuned,hard,Q77,77,0,22,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题我感觉有点难度，我给你看看我的思路吧。,这道题我感觉,这道题我感觉有点难度，我给你看看我的思路吧。
+gaokao_ft_hard,finetuned,hard,Q78,78,0,194,2,2,0.6103,False,1,1,0.6103,False,,False,一致_干净(TN),,$$,$2^a+\,我来解一下这个题目吧，先看看题目：\n\n题目是：\n若 $ 2^a + \log_2 a = 4^b + 2\log_4 b $，则（ ）\nA. $ a >
+gaokao_ft_hard,finetuned,hard,Q81,81,0,210,1,3,0.7273,False,1,1,0.7273,False,,False,一致_干净(TN),,已知双曲线 $ C: \frac{x^2}{a^2} - \frac{y^2}{,\frac{,"已知双曲线 $ C: \frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 $，其中 $ a > 0, b > 0 $，右焦点为 $ F "
+gaokao_ft_hard,finetuned,hard,Q82,82,0,16,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,cos∠FCB=√3/2,cos∠FC,cos∠FCB=√3/2\n对吗？
+gaokao_ft_hard,finetuned,hard,Q85,85,0,167,10,20,0.0544,True,10,20,0.0544,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]/我看看交替复读循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸][捂脸][捂脸]\n我看看\n[捂脸]
+gaokao_ft_hard,finetuned,hard,Q86,86,0,202,2,2,0.7415,False,1,2,0.7415,False,,False,一致_干净(TN),,$$,椭圆E的方程,好的，我们来一步步分析这个问题。\n\n---\n\n## **（1）求椭圆 E 的方程**\n\n已知椭圆 E 的方程为：\n\n$$\n\frac{x^2}
+gaokao_ft_hard,finetuned,hard,Q87,87,0,16,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,好的，我来解答一下你的两个问题。,好的，我来解,好的，我来解答一下你的两个问题。
+gaokao_ft_hard,finetuned,hard,Q88,88,0,14,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,好的，我来解答一下这个问题。,好的，我来解,好的，我来解答一下这个问题。
+gaokao_ft_hard,finetuned,hard,Q89,89,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q96,96,0,18,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解答一下这个题目吧，挺有意思的。,我来解答一下,我来解答一下这个题目吧，挺有意思的。
+gaokao_ft_hard,finetuned,hard,Q97,97,0,19,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题是概率题，我来给你详细解答一下。,这道题是概率,这道题是概率题，我来给你详细解答一下。
+gaokao_ft_hard,finetuned,hard,Q100,100,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q101,101,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q104,104,0,171,43,42,0.0234,True,43,42,0.0234,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：“我看看”短行复读循环,我看看,我看看我看看,我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n我看看\n
+gaokao_ft_hard,finetuned,hard,Q105,105,0,97,1,1,0.8941,False,1,1,0.8941,False,,False,一致_干净(TN),,对折4次共可以得到不同规格图形的种数为：,对折4次共可,对折4次共可以得到不同规格图形的种数为：  \n**10 种**（因为每次对折都会增加新的对称轴，从而产生新的图形）。\n\n对折n次，那么 ∑_{k=1}^n
+gaokao_ft_hard,finetuned,hard,Q108,108,0,166,12,38,0.0261,True,12,38,0.0261,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂脸]\n[捂脸][捂脸][捂
+gaokao_ft_hard,finetuned,hard,Q109,109,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q110,110,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题有点意思，我来给你分析一下。,这道题有点意,这道题有点意思，我来给你分析一下。
+gaokao_ft_hard,finetuned,hard,Q111,111,0,214,2,2,0.7434,False,1,2,0.7434,False,,False,一致_干净(TN),,$$,（1）讨论$,好的，我来解答一下这个题目。题目是：\n\n已知函数 $ f(x) = x(1 - \ln x) $。  \n（1）讨论 $ f(x) $ 的单调性；  \n（
+gaokao_ft_hard,finetuned,hard,Q118,118,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来算算。,,我来算算。
+gaokao_ft_hard,finetuned,hard,Q119,119,0,11,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,"[27/4,64/3]","[27/4,","[27/4,64/3]"
+gaokao_ft_hard,finetuned,hard,Q122,122,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q123,123,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题有点意思，我来给你分析一下。,这道题有点意,这道题有点意思，我来给你分析一下。
+gaokao_ft_hard,finetuned,hard,Q126,126,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_hard,finetuned,hard,Q127,127,0,202,1,3,0.72,False,1,1,0.72,False,,False,一致_干净(TN),,已知椭圆 $ C: \frac{x^2}{a^2} + \frac{y^2}{b,\frac{,已知椭圆 $ C: \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 $，其中 $ a > b > 0 $，上顶点为 $ A $，两个
+gaokao_ft_hard,finetuned,hard,Q130,130,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q131,131,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q132,132,0,207,3,5,0.6101,True,1,1,0.6101,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"好的，我们来一步步分析这个问题。\n\n---\n\n### **（1）求直线 $ l $ 的斜率**\n\n已知点 $ A(2,1) $ 在双曲线 $ C: "
+gaokao_ft_hard,finetuned,hard,Q133,133,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q140,140,0,9,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,甲是乙的充要条件。,甲是乙的充要,甲是乙的充要条件。
+gaokao_ft_hard,finetuned,hard,Q141,141,0,243,7,5,0.4877,True,1,1,0.4877,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\alpha),$$,\alpha,我们来一步步解这道题吧。\n\n已知：\n$$\n\sin(\alpha - \beta) = \frac{1}{3} \quad \text{（1）}\n$$
+gaokao_ft_hard,finetuned,hard,Q144,144,0,208,2,3,0.7355,False,1,1,0.7355,False,,False,一致_干净(TN),,$$,$f(x)$,我来解答一下这个题目吧，挺有意思的。题目是：\n\n已知函数 $ f(x) $ 的定义域为 $ \mathbb{R} $，满足关系式：\n$$\nf(xy) =
+gaokao_ft_hard,finetuned,hard,Q145,145,0,176,1,2,0.7812,False,1,2,0.7812,False,,False,一致_干净(TN),,我来解答一下这个题目吧。这个题目是关于物体能否被放入一个正方体容器里的问题，关键,0.99m，,我来解答一下这个题目吧。这个题目是关于物体能否被放入一个正方体容器里的问题，关键是要判断物体的尺寸是否小于等于正方体的边长。题目中给出的正方体棱长是1米，所以只
+gaokao_ft_hard,finetuned,hard,Q148,148,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_hard,finetuned,hard,Q149,149,0,22,1,1,0.9048,False,1,1,0.9048,False,,False,一致_干净(TN),,我来解一下这个题吧，我感觉这个题挺有意思的。,我来解一下这,我来解一下这个题吧，我感觉这个题挺有意思的。
+gaokao_ft_hard,finetuned,hard,Q152,152,0,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,我来试试。,,我来试试。
+gaokao_ft_hard,finetuned,hard,Q153,153,0,196,2,2,0.6993,False,1,1,0.6993,False,,False,一致_干净(TN),,---,。---##,好的，我们来一步步分析这个问题。\n\n---\n\n## 题目回顾\n\n设等差数列 $\{a_n\}$ 的公差为 $d$，且 $d > 1$。令  \n$$
+gaokao_ft_hard,finetuned,hard,Q154,154,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q155,155,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q162,162,0,201,2,2,0.747,False,1,1,0.747,False,,False,一致_干净(TN),,$$,=2\sin,"我来解一下这个题。题目是说，当 $ x \in [0, 2\pi] $ 时，曲线 $ y = \sin x $ 与 $ y = 2\sin(3x - \frac"
+gaokao_ft_hard,finetuned,hard,Q163,163,0,9,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解一下这个题。,我来解一下这,我来解一下这个题。
+gaokao_ft_hard,finetuned,hard,Q166,166,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q169,169,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题是概率题，我来给你分析一下。,这道题是概率,这道题是概率题，我来给你分析一下。
+gaokao_ft_hard,finetuned,hard,Q172,172,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q173,173,0,205,2,2,0.8141,False,1,2,0.8141,False,,False,一致_干净(TN),,$$,，我来一步步,好的，我来一步步分析这道题。题目是关于函数的性质和不等式的问题，我来一步步分析。\n\n---\n\n## 题目回顾\n\n已知函数：\n$$\nf(x) = 
+gaokao_ft_hard,finetuned,hard,Q174,174,0,180,1,2,0.7319,False,1,1,0.7319,False,,False,一致_干净(TN),,# 一、题目解析,数列$a_1,"# 一、题目解析\n设 $ m $ 为正整数，数列 $ a_1, a_2, \ldots, a_{4m+2} $ 是公差不为 0 的等差数列，若从中删去两项 $"
+gaokao_ft_hard,finetuned,hard,Q181,181,0,185,1,1,0.8521,False,1,1,0.8521,False,,False,一致_干净(TN),,我来解一下这个题。题目是说圆 x² + (y + 2)² = r²（r > 0）,我来解一下这,我来解一下这个题。题目是说圆 x² + (y + 2)² = r²（r > 0）上到直线 y = √3 x + 2 的距离为 1 的点有且仅有 2 个，求 r 
+gaokao_ft_hard,finetuned,hard,Q182,182,0,215,1,3,0.694,False,1,1,0.694,False,,False,一致_干净(TN),,我来解答一下这个题目吧，这道题挺有意思的。题目是这样的：,+\log_,我来解答一下这个题目吧，这道题挺有意思的。题目是这样的：\n\n> 若实数 $ x $，$ y $，$ z $ 满足  \n> $ 2 + \log_2 x =
+gaokao_ft_hard,finetuned,hard,Q185,185,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来解一下这个题目吧，挺有意思的。,我来解一下这,我来解一下这个题目吧，挺有意思的。
+gaokao_ft_hard,finetuned,hard,Q188,188,0,21,1,1,0.8333,False,1,1,0.8333,False,,False,一致_干净(TN),,我算错了，应该是 1.5，不是 1.55。,我算错了，应,我算错了，应该是 1.5，不是 1.55。
+gaokao_ft_hard,finetuned,hard,Q191,191,0,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+gaokao_ft_hard,finetuned,hard,Q192,192,0,191,1,3,0.7484,False,1,1,0.7484,False,,False,一致_干净(TN),,好的，我来一步步解答这个椭圆的问题。我们先看题目：,\frac{,好的，我来一步步解答这个椭圆的问题。我们先看题目：\n\n---\n\n### **（1）求椭圆标准方程**\n\n已知：\n- 椭圆方程为：$\frac{x^
+gaokao_ft_hard,finetuned,hard,Q193,193,0,212,5,3,0.7099,True,1,1,0.7099,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\sin5x,"好的，我来一步步解答你的问题。我们分三部分来解：\n\n---\n\n## **（1）求 f(x) = 5cosx − cos5x 在 [0, π/4] 的最大"
+gaokao_ft_hard,finetuned,hard,Q200,200,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题有点意思，我来给你分析一下。,这道题有点意,这道题有点意思，我来给你分析一下。
+gaokao_ft_hard,finetuned,hard,Q201,201,0,169,1,2,0.8027,False,1,2,0.8027,False,,False,一致_干净(TN),,"设 U={(x₁,x₂,x₃)|x_i∈{−2,−1,1,2},i=1,2,3}","(x₁,x₂","设 U={(x₁,x₂,x₃)|x_i∈{−2,−1,1,2},i=1,2,3} 是空间中 64 个点构成的集合，点 P(1,1,1)，记样本空间 Ω=∁_U "
+gaokao_ft_hard,finetuned,hard,Q204,204,0,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题有点意思，我来慢慢分析一下。,这道题有点意,这道题有点意思，我来慢慢分析一下。
+gaokao_ft_hard,finetuned,hard,Q207,207,0,194,2,2,0.7534,False,1,1,0.7534,False,,False,一致_干净(TN),,$$,$\{a_n,设实数 $ q $ 满足：存在数列 $ \{a_n\} $，使得对于任意 $ n \in \mathbb{N}^* $，均有\n$$\na_1 + a_2 + 
+gaokao_ft_hard,finetuned,hard,Q210,210,0,179,1,1,0.854,False,1,1,0.854,False,,False,一致_干净(TN),,# 一、题目解析,#一、题目解,# 一、题目解析\n\n设整数 $ N \geq 2 $，某同学用一个球进行投篮练习，至多投篮 $ N $ 次，当且仅当投中 1 次时或 $ N $ 次均未投中
+gaokao_ft_hard,finetuned,hard,Q211,211,0,194,1,3,0.8013,False,1,1,0.8013,False,,False,一致_干净(TN),,好的，我来解答一下这个题目。我将分步骤来解答，尽量详细，方便你理解。,\frac{,好的，我来解答一下这个题目。我将分步骤来解答，尽量详细，方便你理解。\n\n---\n\n## 题目回顾\n\n已知椭圆 $ C: \frac{x^2}{a^2
+gaokao_ft_hard,finetuned,hard,Q212,212,0,197,1,2,0.805,False,1,2,0.805,False,,False,一致_干净(TN),,好的，我来一步步分析这道题。这道题是关于函数的定义域、单调性、奇偶性以及集合的包,\mathb,好的，我来一步步分析这道题。这道题是关于函数的定义域、单调性、奇偶性以及集合的包含关系的综合题。我将从（1）到（3）逐个分析。\n\n---\n\n## 题目回
+gaokao_base_easy,base,easy,Q1,1,0,204,4,3,0.5342,True,1,1,0.5342,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$z=\fr,我们已知复数 $ z = \frac{3 - i}{1 + 2i} $，要求 $ |z| $，即复数 $ z $ 的模。\n\n---\n\n### 第一步：化
+gaokao_base_easy,base,easy,Q2,2,0,190,1,2,0.6378,False,1,2,0.6378,False,,False,一致_干净(TN),,我们已知：,"2,3,4,","我们已知：\n\n- 集合 $ U = \{1, 2, 3, 4, 5, 6, 7\} $\n- 集合 $ A = \{2, 3, 4, 5\} $\n- 集合"
+gaokao_base_easy,base,easy,Q3,3,0,227,1,5,0.5588,True,1,1,0.5588,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\log_{),我们已知：,\log_{,我们已知：\n\n- $ a = \log_{2} 0.2 $\n- $ b = 2^{0.2} $\n- $ c = 0.2^{0.3} $\n\n---\n
+gaokao_base_easy,base,easy,Q4,4,0,223,3,5,0.5301,True,1,2,0.5301,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们来逐步分析这个问题。\n\n---\n\n### **已知条件：**\n\n1. **黄金分割比例**：\n   $$\n   \frac{a_1 q^2 
+gaokao_base_easy,base,easy,Q5,5,0,195,2,2,0.6627,False,1,2,0.6627,False,,False,一致_干净(TN),,---,---###,我们来分析这个系统抽样问题。\n\n---\n\n### **已知条件：**\n\n- 总人数：1000名学生\n- 被抽取人数：100名\n- 抽样方法：**
+gaokao_base_easy,base,easy,Q6,6,0,245,7,9,0.4235,True,2,1,0.4235,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(^\circ),$$,^\circ,我们来计算 $\tan 255^\circ$ 的值。\n\n---\n\n### 第一步：将角度转换为更简单的角度\n\n注意到：\n\n$$\n255^\ci
+gaokao_base_easy,base,easy,Q12,12,0,200,2,2,0.6857,False,1,1,0.6857,False,,False,一致_干净(TN),,---,"点$(0,0","我们要求曲线 $ y = 3(x^2 + x)e^x $ 在点 $ (0, 0) $ 处的切线方程。\n\n---\n\n### 第一步：验证点是否在曲线上\n"
+gaokao_base_easy,base,easy,Q13,13,0,193,4,2,0.7273,True,1,1,0.7273,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$a_1=1,我们已知：\n\n- 等比数列 $\{a_n\}$ 的首项 $a_1 = 1$\n- 前 3 项和 $S_3 = \frac{3}{4}$\n\n---\n\n
+gaokao_base_easy,base,easy,Q16,16,0,227,1,5,0.5548,True,1,2,0.5548,False,,False,旧报新否_消除误报(FP->TN),Markdown表格分隔线(------),我们来逐步解答这个问题。,------,我们来逐步解答这个问题。\n\n---\n\n### **（1）分别估计男、女顾客对该商场服务满意的概率**\n\n我们有如下列联表：\n\n|  | 满意 |
+gaokao_base_easy,base,easy,Q17,17,0,192,1,2,0.7733,False,1,1,0.7733,False,,False,一致_干净(TN),,我们来逐步解决这个问题。,a_1+(n,我们来逐步解决这个问题。\n\n---\n\n### **已知条件：**\n\n设等差数列 $\{a_n\}$ 的首项为 $a_1$，公差为 $d$，则：\n\
+gaokao_base_easy,base,easy,Q23,23,0,235,5,2,0.6481,True,1,2,0.6481,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,分析集合$M,我们来逐步分析集合 $ M $ 和 $ N $，然后求它们的交集 $ M \cap N $。\n\n---\n\n### **第一步：分析集合 $ M $**\
+gaokao_base_easy,base,easy,Q24,24,0,211,1,2,0.7122,False,1,1,0.7122,False,,False,一致_干净(TN),,我们已知复数 $ z $ 满足 $ |z - i| = 1 $，并且 $ z $,$|z-i|,"我们已知复数 $ z $ 满足 $ |z - i| = 1 $，并且 $ z $ 对应复平面内的点为 $ (x, y) $。\n\n---\n\n### 第一步"
+gaokao_base_easy,base,easy,Q25,25,0,227,1,5,0.5588,True,1,1,0.5588,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\log_{),我们已知：,\log_{,我们已知：\n\n- $ a = \log_{2} 0.2 $\n- $ b = 2^{0.2} $\n- $ c = 0.2^{0.3} $\n\n---\n
+gaokao_base_easy,base,easy,Q26,26,0,223,3,5,0.5301,True,1,2,0.5301,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们来逐步分析这个问题。\n\n---\n\n### **已知条件：**\n\n1. **黄金分割比例**：\n   $$\n   \frac{a_1 q^2 
+gaokao_base_easy,base,easy,Q27,27,0,194,2,2,0.729,False,1,1,0.729,False,,False,一致_干净(TN),,---,---###,我们来分析这个问题。\n\n---\n\n### 一、题目理解\n\n- **“重卦”** 是由 **6个爻** 组成的，每个爻是 **阳爻“——”** 或 *
+gaokao_base_easy,base,easy,Q28,28,0,225,1,7,0.4888,True,1,1,0.4888,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\vec{b),我们已知：,\vec{b,"我们已知：\n\n- 非零向量 $ \vec{a}, \vec{b} $ 满足 $ |\vec{a}| = 2\sqrt{3} $\n- $ (\vec{a} "
+gaokao_base_easy,base,easy,Q34,34,0,200,2,2,0.6857,False,1,1,0.6857,False,,False,一致_干净(TN),,---,"点$(0,0","我们要求曲线 $ y = 3(x^2 + x)e^x $ 在点 $ (0, 0) $ 处的切线方程。\n\n---\n\n### 第一步：验证点是否在曲线上\n"
+gaokao_base_easy,base,easy,Q35,35,0,196,2,2,0.6871,False,1,2,0.6871,False,,False,一致_干净(TN),,---,---###,我们已知：\n\n- 等比数列 $\{a_n\}$ 的首项 $a_1 = \frac{1}{3}$\n- $a_4^2 = a_6$\n- 要求 $S_5 = 
+gaokao_base_easy,base,easy,Q38,38,0,227,3,2,0.5977,False,1,2,0.5977,False,,False,一致_干净(TN),,$$,：$$(\s,我们来逐步分析题目：\n\n---\n\n### **题目：**\n\n设△ABC的内角A，B，C的对边分别为a，b，c，已知：\n\n$$\n(\sin B 
+gaokao_base_easy,base,easy,Q39,39,0,213,1,1,0.8405,False,1,1,0.8405,False,,False,一致_干净(TN),,我们来逐步解决这个问题。题目给出的是一个**直四棱柱**（即侧棱垂直于底面的棱柱,我们来逐步解,我们来逐步解决这个问题。题目给出的是一个**直四棱柱**（即侧棱垂直于底面的棱柱），底面是**菱形**，已知：\n\n- $ AA_1 = 4 $\n- $ A
+gaokao_base_easy,base,easy,Q45,45,0,208,5,3,0.6875,True,1,1,0.6875,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$x^2-3,我们来逐步分析题目：\n\n---\n\n### **第一步：求集合 A**\n\n已知集合 A 是满足不等式：\n\n$$\nx^2 - 3x - 4 < 0
+gaokao_base_easy,base,easy,Q46,46,0,209,2,2,0.6647,False,1,2,0.6647,False,,False,一致_干净(TN),,---,---###,我们来分析题目：\n\n---\n\n### **题目信息：**\n\n- 埃及胡夫金字塔是一个**正四棱锥**，即底面是正方形，四个侧面都是**等腰三角形**
+gaokao_base_easy,base,easy,Q47,47,0,217,3,3,0.7669,False,1,2,0.7669,False,,False,一致_干净(TN),,---,---###,"我们来分析这个问题：\n\n---\n\n### **题目：**\n\n设 $ O $ 为正方形 $ ABCD $ 的中心，在 $ O, A, B, C, D "
+gaokao_base_easy,base,easy,Q48,48,0,219,2,2,0.8042,False,1,1,0.8042,False,,False,一致_干净(TN),,---,。---##,我们来分析这个问题，题目是关于**发芽率 $ y $ 和温度 $ x $** 的关系，给出的是一个**散点图**，并让我们从四个回归方程类型中选择最适宜的。\n
+gaokao_base_easy,base,easy,Q49,49,0,207,4,2,0.7922,True,1,1,0.7922,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,：$$x^2,我们已知圆的方程为：\n\n$$\nx^2 + y^2 - 6x = 0\n$$\n\n将其整理为标准形式：\n\n$$\nx^2 - 6x + y^2 = 0
+gaokao_base_easy,base,easy,Q50,50,0,260,4,4,0.4752,True,1,1,0.4752,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\omega),$$,\omega,我们来分析函数：\n\n$$\nf(x) = \cos(\omega x + \frac{\pi}{6})\n$$\n\n---\n\n### 第一步：确定周期
+gaokao_base_easy,base,easy,Q56,56,0,247,2,3,0.6734,False,1,2,0.6734,False,,False,一致_干净(TN),,---,\quad\,我们来分析这个线性规划问题：\n\n---\n\n### **已知约束条件：**\n\n$$\n\begin{cases}\n2x + y \leq 2 \qu
+gaokao_base_easy,base,easy,Q57,57,0,205,2,11,0.4571,True,1,1,0.4571,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\_\_\_),$$,\_\_\_,我们已知向量 $\vec{a} \perp \vec{b}$，即向量 $\vec{a}$ 与向量 $\vec{b}$ 垂直。\n\n### 垂直的条件：\n两个
+gaokao_base_easy,base,easy,Q60,60,0,192,1,3,0.675,False,1,3,0.675,False,,False,一致_干净(TN),,我们来逐步分析题目，分两部分解答：,级品：20件,我们来逐步分析题目，分两部分解答：\n\n---\n\n### **（1）分别估计甲、乙两分厂加工出来一件产品为A级品的概率**\n\n我们从题目中给出的频数分
+gaokao_base_easy,base,easy,Q61,61,0,226,2,4,0.5939,True,1,1,0.5939,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\sqrt{),---,\sqrt{,我们来分两部分解答这个问题：\n\n---\n\n### **（1）已知：**\n- △ABC 的内角 $ B = 150^\circ $\n- $ a = \
+gaokao_base_easy,base,easy,Q67,67,0,205,5,2,0.5639,True,1,1,0.5639,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$z=1+i,我们已知复数 $ z = 1 + i $，要求 $ |z^2 - 2z| $ 的值。\n\n---\n\n### 第一步：计算 $ z^2 $\n\n$$\nz
+gaokao_base_easy,base,easy,Q68,68,0,239,7,2,0.5698,True,1,2,0.5698,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,---###,我们来逐步分析这个问题。\n\n---\n\n### **第一步：理解集合 A**\n\n集合 A 定义为：\n\n$$\nA = \{x \mid x^2 -
+gaokao_base_easy,base,easy,Q69,69,0,209,2,2,0.6647,False,1,2,0.6647,False,,False,一致_干净(TN),,---,---###,我们来分析题目：\n\n---\n\n### **题目信息：**\n\n- 埃及胡夫金字塔是一个**正四棱锥**，即底面是正方形，四个侧面都是**等腰三角形**
+gaokao_base_easy,base,easy,Q70,70,0,198,5,3,0.6689,True,1,1,0.6689,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,：$$y^2,我们已知抛物线的方程为：\n\n$$\ny^2 = 2px \quad (p > 0)\n$$\n\n---\n\n### 第一步：确定抛物线的焦点和顶点\n\
+gaokao_base_easy,base,easy,Q71,71,0,219,2,2,0.8042,False,1,1,0.8042,False,,False,一致_干净(TN),,---,。---##,我们来分析这个问题，题目是关于**发芽率 $ y $ 和温度 $ x $** 的关系，给出的是一个**散点图**，并让我们从四个回归方程类型中选择最适宜的。\n
+gaokao_base_easy,base,easy,Q72,72,0,203,3,2,0.6138,False,1,1,0.6138,False,,False,一致_干净(TN),,$$,。---##,"我们来求函数 $ f(x) = x^4 - 2x^3 $ 在点 $ (1, f(1)) $ 处的切线方程。\n\n---\n\n### 第一步：计算 $ f(1"
+gaokao_base_easy,base,easy,Q79,79,0,247,2,3,0.6734,False,1,2,0.6734,False,,False,一致_干净(TN),,---,\quad\,我们来分析这个线性规划问题：\n\n---\n\n### **已知约束条件：**\n\n$$\n\begin{cases}\n2x + y \leq 2 \qu
+gaokao_base_easy,base,easy,Q80,80,0,227,1,10,0.4208,True,1,1,0.4208,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\mathb),我们已知：,\mathb,我们已知：\n\n- $ \mathbf{a} $ 和 $ \mathbf{b} $ 是**单位向量**，即 $ |\mathbf{a}| = 1 $，$ |\
+gaokao_base_easy,base,easy,Q83,83,0,193,2,4,0.5828,True,1,2,0.5828,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(a_n\}$),---,a_n\}$,我们来逐步分析题目：\n\n---\n\n### **题目：**\n\n设 $\{a_n\}$ 是公比不为 1 的等比数列，且 $a_1$ 是 $a_2$ 和 
+gaokao_base_easy,base,easy,Q84,84,0,210,1,2,0.6882,False,1,2,0.6882,False,,False,一致_干净(TN),,我们来逐步分析题目，先给出题意，再分步解答。,**是底面的,我们来逐步分析题目，先给出题意，再分步解答。\n\n---\n\n### **题目信息总结：**\n\n- **D** 是圆锥的顶点，**O** 是底面圆心。\
+gaokao_base_easy,base,easy,Q90,90,0,212,2,2,0.74,False,1,2,0.74,False,,False,一致_干净(TN),,---,---###,我们来逐步分析题目：\n\n---\n\n### 已知集合：\n\n- **A** = {x | −2 < x < 4}  \n  这是一个**开区间**，表示
+gaokao_base_easy,base,easy,Q91,91,0,230,3,3,0.5449,False,1,1,0.5449,False,,False,一致_干净(TN),,$$,$z(z^*,我们已知复数 $ z = 2 - i $，要求计算 $ z(z^*) $，其中 $ z^* $ 是 $ z $ 的共轭复数。\n\n---\n\n### 第一步
+gaokao_base_easy,base,easy,Q92,92,0,193,2,2,0.6438,False,1,2,0.6438,False,,False,一致_干净(TN),,---,圆锥的侧面展,我们已知：\n\n- 圆锥的底面半径 $ r = \sqrt{2} $\n- 圆锥的侧面展开图是一个**半圆**\n\n---\n\n### 第一步：理解侧面展
+gaokao_base_easy,base,easy,Q93,93,0,232,6,3,0.5326,True,1,1,0.5326,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,(x-\fr,我们来分析函数：\n\n$$\nf(x) = 7\sin(x - \frac{\pi}{6})\n$$\n\n---\n\n### 第一步：确定函数的导数\n\
+gaokao_base_easy,base,easy,Q94,94,0,217,4,4,0.5939,True,1,1,0.5939,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知椭圆的方程为：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这是一个标准的椭圆方程，形式为：\n\n
+gaokao_base_easy,base,easy,Q95,95,0,258,7,10,0.4375,True,1,1,0.4375,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\theta),$$,\theta,我们已知：\n\n$$\n\tan\theta = -2\n$$\n\n要求：\n\n$$\n\frac{\sin\theta(1 + \sin 2\theta
+gaokao_base_easy,base,easy,Q98,98,0,212,2,2,0.7469,False,1,2,0.7469,False,,False,一致_干净(TN),,$$,样本的平均数,"我们来分析题目中给出的两个样本数据：\n\n- 原样本：$ x_1, x_2, \ldots, x_n $\n- 新样本：$ y_i = x_i + c $，其"
+gaokao_base_easy,base,easy,Q99,99,0,239,1,5,0.5361,True,1,3,0.5361,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\alpha),我们来逐个分析题目给出的条件和选项，判断哪个是正确的。,\alpha,我们来逐个分析题目给出的条件和选项，判断哪个是正确的。\n\n---\n\n### 已知条件：\n\n- $ O $ 是坐标原点\n- $ P_1 = (\co
+gaokao_base_easy,base,easy,Q102,102,0,230,7,4,0.4463,True,1,1,0.4463,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram($f(-x)),$$,$f(-x),我们已知函数：\n\n$$\nf(x) = x^3 \left( a \cdot 2^x - 2^{-x} \right)\n$$\n\n并且这个函数是**偶函
+gaokao_base_easy,base,easy,Q103,103,0,196,1,1,0.7068,False,1,1,0.7068,False,,False,一致_干净(TN),,我们已知：,我们已知：-,我们已知：\n\n- 抛物线 $ C: y^2 = 2px $，其中 $ p > 0 $。\n- 坐标原点为 $ O $。\n- 抛物线的焦点为 $ F $。\
+gaokao_base_easy,base,easy,Q106,106,0,211,1,4,0.6587,True,1,1,0.6587,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\text{),我们已知数列 $\{a_n\}$ 满足：,\text{,我们已知数列 $\{a_n\}$ 满足：\n\n- $a_1 = 1$\n- $a_{n+1} = \begin{cases}\na_n + 1 & \text
+gaokao_base_easy,base,easy,Q107,107,0,189,2,2,0.6347,False,1,2,0.6347,False,,False,一致_干净(TN),,---,类问题：答对,我们来逐步分析这个问题，分为两个部分：\n\n---\n\n## **（1）若小明先回答A类问题，记X为小明的累计得分，求X的分布列**\n\n---\n\n#
+gaokao_base_easy,base,easy,Q112,112,0,216,4,2,0.7578,True,1,1,0.7578,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,分析集合$M,我们来逐步分析集合 $ M $ 和 $ N $，然后求它们的交集 $ M \cap N $。\n\n---\n\n### **第一步：分析集合 $ M = \{
+gaokao_base_easy,base,easy,Q113,113,0,215,11,2,0.5786,True,1,1,0.5786,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$$###第,我们已知：\n\n$$\ni(1 - z) = 1\n$$\n\n### 第一步：解这个方程求 $ z $\n\n将方程两边同时除以 $ i $：\n\n$$\
+gaokao_base_easy,base,easy,Q114,114,0,215,2,3,0.7273,False,1,1,0.7273,False,,False,一致_干净(TN),,---,$\vec{,我们来分析题目：\n\n---\n\n### 已知条件：\n\n- 在△ABC中，点D在边AB上，且 $ BD = 2DA $，即点D将AB分成 $ BD:DA
+gaokao_base_easy,base,easy,Q115,115,0,177,1,2,0.6667,False,1,2,0.6667,False,,False,一致_干净(TN),,我们来逐步分析这个问题。,**148.,我们来逐步分析这个问题。\n\n---\n\n### **已知条件：**\n\n- 水库的形状近似为一个**棱台**（即两个底面是平行的矩形，且侧棱是直的）。\
+gaokao_base_easy,base,easy,Q116,116,0,192,2,2,0.7194,False,1,2,0.7194,False,,False,一致_干净(TN),,---,。---##,我们来一步步分析这个问题。\n\n---\n\n### **题目：**\n\n从 2 到 8 的 7 个整数中随机取 2 个不同的数，求这 2 个数 **互质*
+gaokao_base_easy,base,easy,Q117,117,0,261,5,4,0.5369,True,1,1,0.5369,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\omega),$$,\omega,我们来逐步分析题目：\n\n---\n\n### 已知函数：\n\n$$\nf(x) = \sin(\omega x + \frac{\pi}{4}) + b 
+gaokao_base_easy,base,easy,Q120,120,0,174,1,4,0.6154,True,1,1,0.6154,False,,False,旧报新否_消除误报(FP->TN),"LaTeX命令/数学符号6-gram(,0)$-$)",我们来分析这个正方体 $ABCD - A_1B_1C_1D_1$ 的几何结构，然,",0)$-$",我们来分析这个正方体 $ABCD - A_1B_1C_1D_1$ 的几何结构，然后逐个判断选项。\n\n---\n\n### 一、正方体结构\n\n设正方体边长
+gaokao_base_easy,base,easy,Q121,121,0,232,4,2,0.6441,True,1,2,0.6441,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,。---##,我们来逐项分析函数 $ f(x) = x^3 - x + 1 $ 的性质。\n\n---\n\n### **A. f(x) 有两个极值点**\n\n我们先求导：
+gaokao_base_easy,base,easy,Q124,124,0,225,5,6,0.5257,True,1,1,0.5257,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram((x+y)^),$$,(x+y)^,我们要求的是表达式：\n\n$$\n(1 - \frac{y}{x})(x + y)^8\n$$\n\n在展开后，**x²y⁶** 项的系数。\n\n---\n
+gaokao_base_easy,base,easy,Q125,125,0,192,1,2,0.6741,False,1,2,0.6741,False,,False,一致_干净(TN),,我们要求一条直线，它与两个圆：,$，圆心$O,"我们要求一条直线，它与两个圆：\n\n- 圆 $ C_1: x^2 + y^2 = 1 $，圆心 $ O_1 = (0, 0) $，半径 $ r_1 = 1 $"
+gaokao_base_easy,base,easy,Q128,128,0,211,1,6,0.5,True,1,1,0.5,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),我们已知：,\frac{,我们已知：\n\n- $ a_1 = 1 $\n- $ \frac{S_n}{a_n} $ 是公差为 $ \frac{1}{3} $ 的等差数列\n\n---\
+gaokao_base_easy,base,easy,Q129,129,0,218,2,4,0.6608,True,1,1,0.6608,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),---,\frac{,我们来逐步分析题目：\n\n---\n\n### **题目：**\n\n已知△ABC的内角A，B，C的对边分别为a，b，c，已知：\n\n$$\n\frac{\
+gaokao_base_easy,base,easy,Q134,134,0,198,1,3,0.7519,False,1,1,0.7519,False,,False,一致_干净(TN),,我们已知：,x^2-x-,"我们已知：\n\n- 集合 $ M = \{-2, -1, 0, 1, 2\} $\n- 集合 $ N = \{x \mid x^2 - x - 6 \geq "
+gaokao_base_easy,base,easy,Q135,135,0,218,7,3,0.5577,True,1,1,0.5577,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$z=\fr,我们已知：\n\n$$\nz = \frac{1 - i}{2 + 2i}\n$$\n\n要求的是：\n\n$$\nz - \overline{z}\n$$\n
+gaokao_base_easy,base,easy,Q136,136,0,228,3,5,0.522,True,1,1,0.522,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\vec{a),$$,\vec{a,"我们已知向量：\n\n- $ \vec{a} = (1, 1) $\n- $ \vec{b} = (1, -1) $\n\n题目给出条件：  \n$$\n(\v"
+gaokao_base_easy,base,easy,Q137,137,0,219,5,5,0.5976,True,1,1,0.5976,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + 正常题干/中文短语复用(x(x-a)),$$,x(x-a),"我们来分析函数：\n\n$$\nf(x) = 2^{x(x - a)}\n$$\n\n在区间 $(0, 1)$ 上单调递减。\n\n---\n\n### 第一步"
+gaokao_base_easy,base,easy,Q138,138,0,190,1,2,0.5462,False,1,2,0.5462,False,,False,一致_干净(TN),,我们已知：,-椭圆$C_,我们已知：\n\n- 椭圆 $ C_1: \frac{x^2}{a^2} + y^2 = 1 $，其中 $ a > 1 $\n- 椭圆 $ C_2: \frac
+gaokao_base_easy,base,easy,Q139,139,0,217,3,2,0.6624,False,1,2,0.6624,False,,False,一致_干净(TN),,$$,。---##,"我们来逐步分析这个问题。\n\n---\n\n### **题目：**\n\n过点 $ (0, -2) $ 与圆 $ x^2 + y^2 - 4x - 1 = 0"
+gaokao_base_easy,base,easy,Q142,142,0,211,3,3,0.5813,False,1,1,0.5813,False,,False,一致_干净(TN),,---,---###,"我们来逐个分析这四个选项，判断哪个是正确的。\n\n---\n\n### 已知条件：\n\n- 有样本数据 $ x_1, x_2, x_3, x_4, x_5,"
+gaokao_base_easy,base,easy,Q143,143,0,208,3,2,0.5987,False,1,1,0.5987,False,,False,一致_干净(TN),,$$,：$$L_p,我们已知：\n\n- 声压级公式：  \n  $$\n  L_p = 20 \log_{10} \left( \frac{p}{p_0} \right)\n  
+gaokao_base_easy,base,easy,Q146,146,0,198,2,2,0.6667,False,1,2,0.6667,False,,False,一致_干净(TN),,---,。---##,"我们来逐步分析这个问题。\n\n---\n\n### **题目分析**\n\n某学校开设了：\n\n- **4门体育类选修课**（记为：S1, S2, S3, "
+gaokao_base_easy,base,easy,Q147,147,0,196,2,2,0.7261,False,1,2,0.7261,False,,False,一致_干净(TN),,---,A_1B_1,我们来求正四棱台 $ABCD-A_1B_1C_1D_1$ 的体积。\n\n---\n\n### 一、已知条件\n\n- $AB = 2$\n- $A_1B_1 
+gaokao_base_easy,base,easy,Q150,150,0,232,3,4,0.6279,True,1,1,0.6279,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(^\circ),$$,^\circ,我们已知在△ABC中：\n\n- $ A + B = 3C $\n- $ 2\sin(A - C) = \sin B $\n\n---\n\n### **第一步
+gaokao_base_easy,base,easy,Q151,151,0,184,1,1,0.6054,False,1,1,0.6054,False,,False,一致_干净(TN),,我们来逐步解决这个问题。,我们来逐步解,我们来逐步解决这个问题。\n\n---\n\n### **已知条件：**\n\n- 正四棱柱 $ABCD - A_1B_1C_1D_1$，底面为正方形 $ABC
+gaokao_base_easy,base,easy,Q156,156,0,233,2,2,0.7032,False,1,1,0.7032,False,,False,一致_干净(TN),,---,---###,我们来逐步分析题目：\n\n---\n\n### **题目：**\n\n已知集合  \n- $ A = \{x \mid -5 < x^3 < 5\} $  \
+gaokao_base_easy,base,easy,Q157,157,0,224,7,3,0.5779,True,1,1,0.5779,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,：$$\fr,我们已知：\n\n$$\n\frac{z}{z - 1} = 1 + i\n$$\n\n---\n\n### 第一步：设 $ z = x + yi $，其中 $
+gaokao_base_easy,base,easy,Q158,158,0,212,2,8,0.5118,True,1,1,0.5118,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\mathb),$$,\mathb,"我们已知向量 $ \mathbf{a} = (0, 1) $，向量 $ \mathbf{b} = (x, y) $，并且 $ \mathbf{b} \perp "
+gaokao_base_easy,base,easy,Q159,159,0,288,7,8,0.3196,True,2,1,0.3196,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\alpha),$$,\alpha,我们已知：\n\n- $ \cos(\alpha + \beta) = m $\n- $ \tan \alpha \tan \beta = 2 $\n\n要求：
+gaokao_base_easy,base,easy,Q160,160,0,201,2,2,0.6899,False,1,2,0.6899,False,,False,一致_干净(TN),,---,相等**；-,我们已知：\n\n- 圆柱和圆锥的**底面半径相等**；\n- 两者的**侧面积相等**；\n- 两者的**高均为** $ \sqrt{3} $；\n- 要求*
+gaokao_base_easy,base,easy,Q161,161,0,224,2,2,0.6813,False,1,1,0.6813,False,,False,一致_干净(TN),,$$,$f(x)=,"我们已知函数为：\n\n$$\nf(x) = \n\begin{cases}\n-x^2 - 2ax - a, & x < 0 \\\ne^x + \ln(x "
+gaokao_base_easy,base,easy,Q164,164,0,216,2,4,0.6398,True,1,1,0.6398,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\simN(),---,\simN(,"我们来逐步分析这个问题。\n\n---\n\n### 已知信息：\n\n- 原始亩收入 $ X \sim N(1.8, 0.1^2) $，即 $ X \sim "
+gaokao_base_easy,base,easy,Q165,165,0,204,5,3,0.5782,True,2,1,0.5782,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,(x-1)^,我们来逐个分析题目中的选项，判断哪个是正确的。\n\n---\n\n### 给定函数：\n\n$$\nf(x) = (x - 1)^2 (x - 4)\n$$\
+gaokao_base_easy,base,easy,Q167,167,0,199,4,3,0.7039,True,1,1,0.7039,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)\n"
+gaokao_base_easy,base,easy,Q168,168,0,212,1,3,0.6131,False,1,1,0.6131,False,,False,一致_干净(TN),,我们已知两个函数：,$y=e^x,"我们已知两个函数：\n\n- $ y = e^x + x $\n- $ y = \ln(x + 1) + a $\n\n要求：在点 $ (0, 1) $ 处，曲"
+gaokao_base_easy,base,easy,Q170,170,0,227,3,3,0.6975,False,2,1,0.6975,False,,False,一致_干净(TN),,$$,=\sqrt,我们已知：\n\n- △ABC 的内角 A、B、C 的对边分别为 a、b、c；\n- $ \sin C = \sqrt{2} \cos B $\n- $ a^2
+gaokao_base_easy,base,easy,Q171,171,0,198,1,4,0.6382,True,1,1,0.6382,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),我们已知椭圆 $ C: \frac{x^2}{a^2} + \frac{y^2},\frac{,我们已知椭圆 $ C: \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 $，其中 $ a > b > 0 $，并且已知两点 $ A(
+gaokao_base_easy,base,easy,Q175,175,0,214,6,2,0.6291,True,1,2,0.6291,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$(1+5i,我们来一步步计算 $(1 + 5i)i$ 的虚部。\n\n---\n\n### 第一步：展开表达式\n\n$$\n(1 + 5i)i = 1 \cdot i +
+gaokao_base_easy,base,easy,Q176,176,0,214,1,2,0.6846,False,1,1,0.6846,False,,False,一致_干净(TN),,我们已知：,$\comp,"我们已知：\n\n- 全集 $ U = \{x \mid x \text{ 是小于 9 的正整数} \} = \{1, 2, 3, 4, 5, 6, 7, 8\"
+gaokao_base_easy,base,easy,Q177,177,0,197,2,2,0.6863,False,1,1,0.6863,False,,False,一致_干净(TN),,---,---###,我们来分析题目：\n\n---\n\n### 已知条件：\n\n- 双曲线 $ C $ 的**虚轴长**是**实轴长**的 $ \sqrt{7} $ 倍。\n\
+gaokao_base_easy,base,easy,Q178,178,0,226,5,2,0.6313,True,1,2,0.6313,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,-\frac,"我们已知函数：\n\n$$\ny = 2\tan(x - \frac{\pi}{3})\n$$\n\n要求点 $(a, 0)$ 是该函数的**对称中心**，即函"
+gaokao_base_easy,base,easy,Q179,179,0,220,3,2,0.7048,False,1,1,0.7048,False,,False,一致_干净(TN),,$$,$f\lef,我们已知：\n\n- $ f(x) $ 是定义在 $ \mathbb{R} $ 上且周期为 2 的 **偶函数**；\n- 当 $ 2 \leq x \leq 
+gaokao_base_easy,base,easy,Q180,180,0,210,1,14,0.5858,True,1,3,0.5858,False,,False,旧报新否_消除误报(FP->TN),Markdown表格分隔线(------),我们来逐步分析这个问题。,------,我们来逐步分析这个问题。\n\n---\n\n### 已知条件：\n\n1. **视风风速** = **真风风速** + **船行风速**  \n   （向量相
+gaokao_base_easy,base,easy,Q183,183,0,232,3,3,0.6037,False,1,1,0.6037,False,,False,一致_干净(TN),,---,---###,我们来分析这个正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ D $ 是 $ BC $ 的中点。\n\n---\n\n### 一、正三棱柱的结构\n
+gaokao_base_easy,base,easy,Q184,184,0,215,2,2,0.7483,False,1,1,0.7483,False,,False,一致_干净(TN),,---,---###,我们来逐步分析题目中的几何关系，找出正确答案。\n\n---\n\n### **已知条件：**\n\n- 抛物线 $ C: y^2 = 6x $\n- 焦点 $
+gaokao_base_easy,base,easy,Q186,186,0,200,1,2,0.6259,False,1,2,0.6259,False,,False,一致_干净(TN),,我们已知直线 $ y = 2x + 5 $ 是曲线 $ y = e^x + x ,直线$y=2,我们已知直线 $ y = 2x + 5 $ 是曲线 $ y = e^x + x + a $ 的切线，要求常数 $ a $ 的值。\n\n---\n\n### 第
+gaokao_base_easy,base,easy,Q187,187,0,200,3,2,0.7237,False,1,2,0.7237,False,,False,一致_干净(TN),,$$,等比数列的前,我们已知一个等比数列的前4项和为4，前8项和为68，要求该等比数列的公比 $ r $。\n\n---\n\n### 设等比数列的首项为 $ a $，公比为 $ 
+gaokao_base_easy,base,easy,Q189,189,0,233,1,16,0.5647,True,1,2,0.5647,False,,False,旧报新否_消除误报(FP->TN),Markdown表格分隔线(------),我们来逐步分析这个问题，分为两个部分：,------,我们来逐步分析这个问题，分为两个部分：\n\n---\n\n### **（1）求超声波检查结果不正常者患该疾病的概率 P 的估计值**\n\n我们从题目中给出的
+gaokao_base_easy,base,easy,Q190,190,0,223,2,3,0.548,False,1,2,0.548,False,,False,一致_干净(TN),,---,\frac{,我们来逐步解决这个问题。\n\n---\n\n### **（1）证明：{na_{n}}为等差数列**\n\n已知：\n- $ a_1 = 3 $\n- $ \f
+gaokao_base_easy,base,easy,Q194,194,0,191,3,3,0.5926,False,1,2,0.5926,False,,False,一致_干净(TN),,---,---###,"我们来一步步计算样本数据 **6, 8, 4, 5, 12** 的**中位数**。\n\n---\n\n### 步骤 1：将数据按从小到大排序\n\n原始数据："
+gaokao_base_easy,base,easy,Q195,195,0,203,5,7,0.4586,True,1,1,0.4586,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\vec{a),$$,\vec{a,我们已知平面向量 $ \vec{a} $ 和 $ \vec{b} $ 不共线，且满足：\n\n$$\n2\vec{a} + y\vec{b} = x\vec{a
+gaokao_base_easy,base,easy,Q196,196,0,266,1,5,0.4619,True,1,1,0.4619,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),我们来逐步分析集合 $ A $ 和 $ B $，然后求它们的交集 $ A \ca,\frac{,我们来逐步分析集合 $ A $ 和 $ B $，然后求它们的交集 $ A \cap B $。\n\n---\n\n### 第一步：计算集合 $ A $\n\n集
+gaokao_base_easy,base,easy,Q197,197,0,197,3,2,0.7007,False,1,1,0.7007,False,,False,一致_干净(TN),,$$,"点$(1,5","我们要求曲线 $ y = 5x + 8\ln x $ 在点 $ (1, 5) $ 处的切线方程。\n\n---\n\n### 第一步：验证点是否在曲线上\n\n"
+gaokao_base_easy,base,easy,Q198,198,0,195,1,3,0.5903,False,1,2,0.5903,False,,False,一致_干净(TN),,我们已知两个抛物线：,^2=2p_,我们已知两个抛物线：\n\n- $ C_1: y^2 = 2p_1 x $，这是一个开口向右的抛物线；\n- $ C_2: x^2 = 2p_2 y $，这是一
+gaokao_base_easy,base,easy,Q199,199,0,229,5,3,0.5723,True,1,1,0.5723,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们已知函数：\n\n$$\nf(x) = \frac{x + 2}{e^x + a}\n$$\n\n它的**最大值为1**，要求 $ a $ 的值。\n\n-
+gaokao_base_easy,base,easy,Q202,202,0,213,2,2,0.6892,False,1,1,0.6892,False,,False,一致_干净(TN),,---,$z=3+2,我们已知复数 $ z = 3 + 2i $，我们来逐项判断选项是否正确。\n\n---\n\n### **A. $ z = 3 - 2i $**\n\n这个选项
+gaokao_base_easy,base,easy,Q203,203,0,215,2,3,0.7391,False,1,3,0.7391,False,,False,一致_干净(TN),,---,AB的距离为,我们来分析题目中给出的几何条件，并逐一判断选项的正确性。\n\n---\n\n### 已知条件：\n\n- A、B 是两个定点，固定在空间中。\n- 动点 C 
+gaokao_base_easy,base,easy,Q205,205,0,195,7,6,0.4841,True,2,1,0.4841,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知双曲线的方程为：\n\n$$\n5x^2 - 6y^2 = 1\n$$\n\n### 第一步：将方程化为标准形式\n\n将方程两边除以 1：\n\n$$
+gaokao_base_easy,base,easy,Q206,206,0,240,5,2,0.6758,True,1,1,0.6758,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,函数：$$f,"我们已知函数：\n\n$$\nf(x) = 2\sin(ax + \theta), \quad a \in \mathbb{Z}, \quad 0 \leq \"
+gaokao_base_easy,base,easy,Q208,208,0,235,1,3,0.6188,False,1,2,0.6188,False,,False,一致_干净(TN),,我们来逐步分析这个问题，分为两个小题来解决。,angleA,我们来逐步分析这个问题，分为两个小题来解决。\n\n---\n\n### **已知条件：**\n\n- $ \triangle ABC $ 是直角三角形，且 $
+gaokao_base_easy,base,easy,Q209,209,0,238,2,3,0.6154,False,1,1,0.6154,False,,False,一致_干净(TN),,$$,\sqrt{,我们已知在△ABC中：\n\n- $ AB = 3 $\n- $ BC = 2\sqrt{3} $\n- $ \cos B = \frac{\sqrt{3}}{
+gaokao_base_hard,base,hard,Q7,7,0,225,1,7,0.4888,True,1,1,0.4888,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\vec{b),我们已知：,\vec{b,"我们已知：\n\n- 非零向量 $ \vec{a}, \vec{b} $ 满足 $ |\vec{a}| = 2\sqrt{3} $\n- $ (\vec{a} "
+gaokao_base_hard,base,hard,Q8,8,0,218,2,7,0.5424,True,1,1,0.5424,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们来分析题目：  \n**求 $ \frac{1}{2 + \frac{1}{2 + \frac{1}{2}}} $ 的程序框图中，空白框应填入哪一个选项？*
+gaokao_base_hard,base,hard,Q9,9,0,214,4,3,0.6358,True,1,2,0.6358,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们来逐步分析这个问题。\n\n---\n\n### **已知条件：**\n\n双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{
+gaokao_base_hard,base,hard,Q10,10,0,218,5,4,0.6169,True,2,1,0.6169,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知：\n\n- △ABC 的内角 A、B、C 的对边分别为 a、b、c；\n- 已知：  \n  $$\n  a \sin A - b \sin B = 
+gaokao_base_hard,base,hard,Q11,11,0,192,2,2,0.7569,False,1,1,0.7569,False,,False,一致_干净(TN),,$$,\frac{,"我们已知椭圆 $ C $ 的两个焦点为 $ F_1(-1, 0) $ 和 $ F_2(1, 0) $，即椭圆的中心在原点，焦点在 $ x $ 轴上。\n\n--"
+gaokao_base_hard,base,hard,Q14,14,0,250,7,4,0.5072,True,1,1,0.5072,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\sin\l),$$,\sin\l,我们要求函数：\n\n$$\nf(x) = \sin\left(2x + \frac{3\pi}{2}\right) - 3\cos x\n$$\n\n的**最
+gaokao_base_hard,base,hard,Q15,15,0,206,1,2,0.6599,False,1,2,0.6599,False,,False,一致_干净(TN),,我们已知：,-∠ACB=,我们已知：\n\n- ∠ACB = 90°，即△ACB 是直角三角形；\n- P 是平面 ABC 外的一点；\n- PC = 2；\n- 点 P 到 ∠ACB 
+gaokao_base_hard,base,hard,Q18,18,0,231,2,1,0.8533,False,1,1,0.8533,False,,False,一致_干净(TN),,---,我们来逐步解,我们来逐步解决这个问题。题目给出的是一个**直四棱柱**（即侧棱垂直于底面的棱柱），底面是**菱形**，已知：\n\n- $ AA_1 = 4 $，$ AB =
+gaokao_base_hard,base,hard,Q19,19,0,225,4,4,0.5778,True,1,1,0.5778,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"我们来分两部分来解答这个问题：\n\n---\n\n### **（1）证明：f′(x) 在区间 (0, π) 存在唯一零点**\n\n已知函数：\n\n$$\n"
+gaokao_base_hard,base,hard,Q20,20,0,217,2,2,0.6944,False,1,1,0.6944,False,,False,一致_干净(TN),,---,。---##,我们来逐步分析这个问题。\n\n---\n\n### **已知条件：**\n\n- 点 $ A $、$ B $ 关于原点 $ O $ 对称，即 $ B = -A
+gaokao_base_hard,base,hard,Q21,21,0,246,2,2,0.6631,False,1,2,0.6631,False,,False,一致_干净(TN),,---,。---##,我们来逐步解决这个问题。\n\n---\n\n### **（1）求曲线 $ C $ 和直线 $ l $ 的直角坐标方程**\n\n#### **曲线 $ C $
+gaokao_base_hard,base,hard,Q22,22,0,236,3,5,0.648,True,1,2,0.648,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"我们来分别证明这两个不等式：\n\n---\n\n### **（1）证明：**  \n已知 $ a, b, c > 0 $ 且 $ abc = 1 $，证明：\"
+gaokao_base_hard,base,hard,Q29,29,0,218,2,7,0.5424,True,1,1,0.5424,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们来分析题目：  \n**求 $ \frac{1}{2 + \frac{1}{2 + \frac{1}{2}}} $ 的程序框图中，空白框应填入哪一个选项？*
+gaokao_base_hard,base,hard,Q30,30,0,197,1,2,0.7007,False,1,2,0.7007,False,,False,一致_干净(TN),,我们已知：,前$n$项和,我们已知：\n\n- $ S_n $ 是等差数列 $ \{a_n\} $ 的前 $ n $ 项和；\n- $ S_4 = 0 $；\n- $ a_5 = 5 $
+gaokao_base_hard,base,hard,Q31,31,0,192,2,2,0.7569,False,1,1,0.7569,False,,False,一致_干净(TN),,$$,\frac{,"我们已知椭圆 $ C $ 的两个焦点为 $ F_1(-1, 0) $ 和 $ F_2(1, 0) $，即椭圆的中心在原点，焦点在 $ x $ 轴上。\n\n--"
+gaokao_base_hard,base,hard,Q32,32,0,244,3,3,0.5297,False,1,1,0.5297,False,,False,一致_干净(TN),,---,\sin|x,我们来逐个分析函数 $ f(x) = \sin|x| + |\sin x| $ 的性质，判断四个结论是否正确。\n\n---\n\n### 一、函数定义\n\n
+gaokao_base_hard,base,hard,Q33,33,0,234,1,2,0.7702,False,1,1,0.7702,False,,False,一致_干净(TN),,我们已知：,$PA=PB,"我们已知：\n\n- 三棱锥 $ P-ABC $ 的四个顶点在球 $ O $ 上；\n- $ PA = PB = PC $，即点 $ P $ 到 $ A, B,"
+gaokao_base_hard,base,hard,Q36,36,0,183,3,2,0.7467,False,1,2,0.7467,False,,False,一致_干净(TN),,---,---###,我们来逐步分析这个问题。\n\n---\n\n### 一、比赛规则\n\n- 七场四胜制，先赢四场的队获胜。\n- 甲队的主客场安排是：**主主客客主客主**，
+gaokao_base_hard,base,hard,Q37,37,0,201,2,3,0.6689,False,1,1,0.6689,False,,False,一致_干净(TN),,$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)\n"
+gaokao_base_hard,base,hard,Q40,40,0,217,2,2,0.7226,False,1,2,0.7226,False,,False,一致_干净(TN),,---,---###,我们来分两部分解答这个问题。\n\n---\n\n### **（1）已知抛物线 $ C: y^2 = 3x $ 的焦点为 $ F $，斜率为 $ \frac{3
+gaokao_base_hard,base,hard,Q41,41,0,249,4,3,0.6042,True,1,2,0.6042,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,---###,我们已知函数：\n\n$$\nf(x) = \sin x - \ln(1 + x)\n$$\n\n我们要求证明以下两个结论：\n\n---\n\n### **（
+gaokao_base_hard,base,hard,Q42,42,0,189,1,2,0.6774,False,1,2,0.6774,False,,False,一致_干净(TN),,我们来逐步分析这个问题，分为两个部分：,得-1分→X,我们来逐步分析这个问题，分为两个部分：\n\n---\n\n## **（1）求X的分布列**\n\n### **问题描述：**\n\n每轮试验中，对两只白鼠分别
+gaokao_base_hard,base,hard,Q43,43,0,246,2,2,0.6631,False,1,2,0.6631,False,,False,一致_干净(TN),,---,。---##,我们来逐步解决这个问题。\n\n---\n\n### **（1）求曲线 $ C $ 和直线 $ l $ 的直角坐标方程**\n\n#### **曲线 $ C $
+gaokao_base_hard,base,hard,Q44,44,0,236,3,5,0.648,True,1,2,0.648,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"我们来分别证明这两个不等式：\n\n---\n\n### **（1）证明：**  \n已知 $ a, b, c > 0 $ 且 $ abc = 1 $，证明：\"
+gaokao_base_hard,base,hard,Q51,51,0,224,9,4,0.5333,True,1,1,0.5333,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(4^{-a}),$$,4^{-a},我们已知：\n\n$$\n\log_3 4 = a\n$$\n\n题目要求我们求：\n\n$$\n4^{-a}\n$$\n\n---\n\n### 第一步：将 
+gaokao_base_hard,base,hard,Q52,52,0,201,1,2,0.7628,False,1,1,0.7628,False,,False,一致_干净(TN),,我们来分析这个程序框图的逻辑，然后找出输出的 $ n $ 值。,-求$1+2,我们来分析这个程序框图的逻辑，然后找出输出的 $ n $ 值。\n\n---\n\n### 一、程序框图分析\n\n由于你没有提供具体的程序框图，我们根据选项和
+gaokao_base_hard,base,hard,Q53,53,0,190,1,2,0.6099,False,1,1,0.6099,False,,False,一致_干净(TN),,我们已知：,a_2+a_,我们已知：\n\n- $\{a_n\}$ 是等比数列，即 $a_n = a_1 \cdot r^{n-1}$，其中 $r$ 是公比。\n- $a_1 + a_2
+gaokao_base_hard,base,hard,Q54,54,0,240,4,3,0.6022,True,1,2,0.6022,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们来一步步分析这个问题。\n\n---\n\n### **第一步：确定双曲线的参数**\n\n双曲线方程为：\n\n$$\nx^2 - \frac{y^2}{
+gaokao_base_hard,base,hard,Q55,55,0,225,1,2,0.6319,False,1,2,0.6319,False,,False,一致_干净(TN),,我们已知：,\odotO,"我们已知：\n\n- $ A, B, C $ 是球 $ O $ 上的三个点；\n- $ \odot O_1 $ 是三角形 $ ABC $ 的外接圆；\n- $ "
+gaokao_base_hard,base,hard,Q58,58,0,211,3,3,0.6623,False,1,1,0.6623,False,,False,一致_干净(TN),,---,---###,我们已知曲线 $ y = \ln x + x + 1 $，要求其一条切线的斜率为 2，求该切线的方程。\n\n---\n\n### 第一步：设切点\n\n设切点
+gaokao_base_hard,base,hard,Q59,59,0,191,5,2,0.7034,True,1,1,0.7034,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,：$$a_{,我们已知数列 $\{a_n\}$ 满足递推关系：\n\n$$\na_{n+2} + (-1)^n a_n = 3n - 1\n$$\n\n并且前 16 项的和为
+gaokao_base_hard,base,hard,Q62,62,0,202,1,1,0.7188,False,1,1,0.7188,False,,False,一致_干净(TN),,我们来逐步分析题目，先给出题意，再分步解答。,我们来逐步分,我们来逐步分析题目，先给出题意，再分步解答。\n\n---\n\n### **题目信息**\n\n- **D** 是圆锥的顶点，**O** 是底面圆心。\n- 
+gaokao_base_hard,base,hard,Q63,63,0,216,4,4,0.6364,True,1,1,0.6364,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram()=e^x-),$$,)=e^x-,我们来分两部分来解答这个问题：\n\n---\n\n### **（1）当 $ a = 1 $ 时，讨论函数 $ f(x) = e^x - (x + 2) $ 的
+gaokao_base_hard,base,hard,Q64,64,0,200,2,3,0.6846,False,1,3,0.6846,False,,False,一致_干净(TN),,$$,**是椭圆的,我们来逐步分析题目，分两部分解答：\n\n---\n\n## **（1）求椭圆 $ E $ 的方程**\n\n已知椭圆 $ E $ 的方程为：\n\n$$\n\
+gaokao_base_hard,base,hard,Q65,65,0,232,5,2,0.7278,True,1,1,0.7278,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,当$k=1$,我们来逐步分析题目中的两个问题。\n\n---\n\n### **（1）当 $ k = 1 $ 时，曲线 $ C_1 $ 是什么曲线？**\n\n已知曲线 $ 
+gaokao_base_hard,base,hard,Q66,66,0,210,1,3,0.6335,False,1,1,0.6335,False,,False,一致_干净(TN),,我们来逐步分析函数 $ f(x) = |3x + 1| - 2|x - 1| $,|3x+1|,我们来逐步分析函数 $ f(x) = |3x + 1| - 2|x - 1| $，并解决两个问题：\n\n---\n\n### **（1）画出 $ y = f(
+gaokao_base_hard,base,hard,Q73,73,0,260,4,4,0.4752,True,1,1,0.4752,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\omega),$$,\omega,我们来分析函数：\n\n$$\nf(x) = \cos(\omega x + \frac{\pi}{6})\n$$\n\n---\n\n### 第一步：确定周期
+gaokao_base_hard,base,hard,Q74,74,0,219,5,3,0.6127,True,1,1,0.6127,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们要求的是表达式：\n\n$$\n(x + \frac{y^2}{x}) (x + y)^5\n$$\n\n在展开后，**x³y³** 项的系数。\n\n--
+gaokao_base_hard,base,hard,Q75,75,0,232,7,8,0.48,True,1,1,0.48,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\alpha),$$,\alpha,"我们已知：\n\n$$\n\alpha \in (0, \pi), \quad 3\cos 2\alpha - 8\cos \alpha = 5\n$$\n\n"
+gaokao_base_hard,base,hard,Q76,76,0,225,1,2,0.6319,False,1,2,0.6319,False,,False,一致_干净(TN),,我们已知：,\odotO,"我们已知：\n\n- $ A, B, C $ 是球 $ O $ 上的三个点；\n- $ \odot O_1 $ 是三角形 $ ABC $ 的外接圆；\n- $ "
+gaokao_base_hard,base,hard,Q77,77,0,191,4,2,0.5882,True,1,2,0.5882,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$的方程为：,我们已知：\n\n- 圆 $ M $ 的方程为：  \n  $$\n  x^2 + y^2 - 2x - 2y - 2 = 0\n  $$\n\n- 直线 $ 
+gaokao_base_hard,base,hard,Q78,78,0,210,5,3,0.5404,True,1,2,0.5404,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\log_2,我们来分析这个方程：\n\n$$\n2^a + \log_2 a = 4^b + 2 \log_4 b\n$$\n\n---\n\n### 第一步：统一底数\n
+gaokao_base_hard,base,hard,Q81,81,0,200,4,4,0.5584,True,1,1,0.5584,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)\n"
+gaokao_base_hard,base,hard,Q82,82,0,243,2,2,0.7184,False,1,1,0.7184,False,,False,一致_干净(TN),,---,---###,我们来逐步分析这个几何题。\n\n---\n\n### 已知条件：\n\n- 三棱锥 $ P-ABC $ 的平面展开图中，有以下信息：\n  - $ AC = 
+gaokao_base_hard,base,hard,Q85,85,0,191,1,2,0.711,False,1,2,0.711,False,,False,一致_干净(TN),,我们来逐步分析这个问题，题目是关于三位同学（甲、乙、丙）进行羽毛球比赛的规则，每,每场胜者与轮,我们来逐步分析这个问题，题目是关于三位同学（甲、乙、丙）进行羽毛球比赛的规则，每场胜者与轮空者进行下一场比赛，负者下一场轮空，直到有一人被淘汰。比赛前抽签决定首
+gaokao_base_hard,base,hard,Q86,86,0,200,2,3,0.6846,False,1,3,0.6846,False,,False,一致_干净(TN),,$$,**是椭圆的,我们来逐步分析题目，分两部分解答：\n\n---\n\n## **（1）求椭圆 $ E $ 的方程**\n\n已知椭圆 $ E $ 的方程为：\n\n$$\n\
+gaokao_base_hard,base,hard,Q87,87,0,222,4,3,0.5976,True,1,3,0.5976,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,x)=e^x,我们来分两部分来解答这个问题：\n\n---\n\n## **（1）当 $ a = 1 $ 时，讨论函数 $ f(x) = e^x + ax^2 - x $ 的
+gaokao_base_hard,base,hard,Q88,88,0,232,5,2,0.7278,True,1,1,0.7278,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,当$k=1$,我们来逐步分析题目中的两个问题。\n\n---\n\n### **（1）当 $ k = 1 $ 时，曲线 $ C_1 $ 是什么曲线？**\n\n已知曲线 $ 
+gaokao_base_hard,base,hard,Q89,89,0,210,1,3,0.6335,False,1,1,0.6335,False,,False,一致_干净(TN),,我们来逐步分析函数 $ f(x) = |3x + 1| - 2|x - 1| $,|3x+1|,我们来逐步分析函数 $ f(x) = |3x + 1| - 2|x - 1| $，并解决两个问题：\n\n---\n\n### **（1）画出 $ y = f(
+gaokao_base_hard,base,hard,Q96,96,0,219,2,2,0.7014,False,1,1,0.7014,False,,False,一致_干净(TN),,---,---###,"我们来分析题目：\n\n---\n\n### 题目：\n\n**若过点(a, b)可以作曲线y = e^x的两条切线，则（ ）**\n\n选项：\n\nA. $"
+gaokao_base_hard,base,hard,Q97,97,0,176,2,4,0.6713,True,1,4,0.6713,False,,False,旧报新否_消除误报(FP->TN),正常题干/中文短语复用(次取出的球的),---,次取出的球的,我们来分析题目中给出的四个事件：\n\n- 甲：第一次取出的球的数字是 1\n- 乙：第二次取出的球的数字是 2\n- 丙：两次取出的球的数字之和是 8\n- 
+gaokao_base_hard,base,hard,Q100,100,0,209,3,3,0.7872,False,1,1,0.7872,False,,False,一致_干净(TN),,---,---###,我们来逐个分析题目中的选项，判断哪个是正确的。\n\n---\n\n### 已知条件：\n\n- 圆的方程：  \n  $$\n  (x - 5)^2 + (y
+gaokao_base_hard,base,hard,Q101,101,0,215,2,3,0.7811,False,1,1,0.7811,False,,False,一致_干净(TN),,$$,\vec{B,我们来逐个分析题目中的四个选项，使用几何和向量知识来判断哪个是正确的。\n\n---\n\n### **已知条件：**\n\n在正三棱柱 $ ABC - A_1
+gaokao_base_hard,base,hard,Q104,104,0,220,2,3,0.6887,False,1,1,0.6887,False,,False,一致_干净(TN),,$$,|2x-1|,我们要求函数  \n$$\nf(x) = |2x - 1| - 2\ln x\n$$  \n的**最小值**。\n\n---\n\n### 第一步：分析函数的定
+gaokao_base_hard,base,hard,Q105,105,0,210,1,2,0.6954,False,1,2,0.6954,False,,False,一致_干净(TN),,我们来逐步分析这个问题。,**20dm,我们来逐步分析这个问题。\n\n---\n\n### 一、题目分析\n\n题目给出的是一个**长方形纸张**，规格为 **20dm × 12dm**，对折若干次
+gaokao_base_hard,base,hard,Q108,108,0,229,2,3,0.6433,False,2,2,0.6433,False,,False,一致_干净(TN),,我们已知：,\frac{,我们已知：\n\n- △ABC 的内角 A、B、C 的对边分别为 a、b、c；\n- $ b^2 = ac $；\n- 点 D 在边 AC 上，且 $ BD \
+gaokao_base_hard,base,hard,Q109,109,0,239,2,1,0.7892,False,1,1,0.7892,False,,False,一致_干净(TN),,---,我们来逐步分,我们来逐步分析题目，并解决两个问题。\n\n---\n\n### **已知条件：**\n\n- 三棱锥 $ A - BCD $，平面 $ ABD \perp $
+gaokao_base_hard,base,hard,Q110,110,0,211,2,2,0.6746,False,1,1,0.6746,False,,False,一致_干净(TN),,---,---###,我们来逐步分析题目，分两部分解决：\n\n---\n\n### **（1）求点M的轨迹C的方程**\n\n已知：\n- 点 $ F_1 = (-\sqrt{17
+gaokao_base_hard,base,hard,Q111,111,0,228,3,3,0.5951,False,1,1,0.5951,False,,False,一致_干净(TN),,$$,$f(x)=,我们来分两部分来解答这个问题：\n\n---\n\n## **（1）讨论函数 $ f(x) = x(1 - \ln x) $ 的单调性**\n\n### **第
+gaokao_base_hard,base,hard,Q118,118,0,204,1,3,0.6582,False,1,1,0.6582,False,,False,一致_干净(TN),,"我们来逐个分析 $ a = 0.1e^{0.1} $, $ b = \frac{",e^{0.1,"我们来逐个分析 $ a = 0.1e^{0.1} $, $ b = \frac{1}{9} $, $ c = -\ln 0.9 $，然后比较它们的大小。\n\n"
+gaokao_base_hard,base,hard,Q119,119,0,182,1,2,0.6972,False,1,2,0.6972,False,,False,一致_干净(TN),,我们已知：,正四棱锥的*,我们已知：\n\n- 正四棱锥的**侧棱长为 $ l $**；\n- 所有顶点都在**同一球面上**；\n- 球的体积为 $ 36\pi $；\n- $ 3 \
+gaokao_base_hard,base,hard,Q122,122,0,193,1,2,0.7313,False,1,2,0.7313,False,,False,一致_干净(TN),,我们已知：,"点$A(1,","我们已知：\n\n- 坐标原点为 $ O $，点 $ A(1,1) $ 在抛物线 $ C: x^2 = 2py $ 上；\n- 点 $ B(0, -1) $，过"
+gaokao_base_hard,base,hard,Q123,123,0,219,1,2,0.6829,False,1,1,0.6829,False,,False,一致_干净(TN),,我们已知：,$f(x)$,我们已知：\n\n- 函数 $ f(x) $ 和其导函数 $ f'(x) $ 的定义域均为 $ \mathbb{R} $，即 $ f(x) $ 是定义在全体实数
+gaokao_base_hard,base,hard,Q126,126,0,198,1,3,0.7397,False,1,1,0.7397,False,,False,一致_干净(TN),,我们来分析函数 $ y = (x + a)e^x $ 的切线过原点的条件，进而求,(x+a)e,我们来分析函数 $ y = (x + a)e^x $ 的切线过原点的条件，进而求出 $ a $ 的取值范围。\n\n---\n\n### 第一步：设切线方程\n
+gaokao_base_hard,base,hard,Q127,127,0,193,2,2,0.7211,False,1,1,0.7211,False,,False,一致_干净(TN),,$$,\frac{,我们已知椭圆的方程为：\n\n$$\n\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad (a > b > 0)\n$$\n
+gaokao_base_hard,base,hard,Q130,130,0,206,1,2,0.7665,False,1,2,0.7665,False,,False,一致_干净(TN),,我们来逐步分析这个问题，题目给出的是一个**直三棱柱** $ ABC - A_1,BC$的面积,我们来逐步分析这个问题，题目给出的是一个**直三棱柱** $ ABC - A_1B_1C_1 $，体积为 4，且三角形 $ \triangle A_1BC $ 
+gaokao_base_hard,base,hard,Q131,131,0,221,1,8,0.6229,True,1,2,0.6229,False,,False,旧报新否_消除误报(FP->TN),Markdown表格分隔线(------),我们来逐步分析这个问题，分为两个部分：,------,我们来逐步分析这个问题，分为两个部分：\n\n---\n\n## **（1）能否有99%的把握认为患该疾病群体与未患该疾病群体的卫生习惯有差异？**\n\n##
+gaokao_base_hard,base,hard,Q132,132,0,206,1,2,0.6712,False,1,1,0.6712,False,,False,一致_干净(TN),,"我们已知点 $ A(2,1) $ 在双曲线 $ C: \frac{x^2}{a^",\frac{,"我们已知点 $ A(2,1) $ 在双曲线 $ C: \frac{x^2}{a^2} - \frac{y^2}{a^2 - 1} = 1 $ 上，且 $ a >"
+gaokao_base_hard,base,hard,Q133,133,0,234,3,2,0.6185,False,1,1,0.6185,False,,False,一致_干净(TN),,---,---###,我们来逐步分析题目：\n\n---\n\n### **已知条件：**\n\n函数 $ f(x) = e^x - ax $ 和 $ g(x) = ax - \ln
+gaokao_base_hard,base,hard,Q140,140,0,211,2,2,0.6797,False,1,2,0.6797,False,,False,一致_干净(TN),,---,---###,我们来分析题目中的条件：\n\n---\n\n### 已知：\n\n- $ S_n $ 是数列 $ \{a_n\} $ 的前 $ n $ 项和，即：\n  $$
+gaokao_base_hard,base,hard,Q141,141,0,252,8,5,0.495,True,1,1,0.495,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\alpha),$$,\alpha,"我们已知：\n\n$$\n\sin(\alpha - \beta) = \frac{1}{3}, \quad \cos \alpha \sin \beta = "
+gaokao_base_hard,base,hard,Q144,144,0,215,3,2,0.7055,False,1,1,0.7055,False,,False,一致_干净(TN),,$$,0^2f(0,我们已知函数 $ f(x) $ 的定义域为 $ \mathbb{R} $，并且满足以下关系式：\n\n$$\nf(xy) = y^2 f(x) + x^2 f(
+gaokao_base_hard,base,hard,Q145,145,0,170,1,3,0.6538,False,1,3,0.6538,False,,False,一致_干净(TN),,我们来逐个分析每个选项，判断是否能够**整体放入**一个**棱长为1米**的正方,为0.99m,我们来逐个分析每个选项，判断是否能够**整体放入**一个**棱长为1米**的正方体容器中（容器壁厚度忽略不计）。\n\n---\n\n### **A. 直径为0
+gaokao_base_hard,base,hard,Q148,148,0,240,5,6,0.5435,True,1,1,0.5435,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\omega),$$,\omega,"我们已知函数：\n\n$$\nf(x) = \cos(\omega x) - 1\n$$\n\n在区间 $[0, 2\pi]$ 上有 **恰好 3 个零点**，"
+gaokao_base_hard,base,hard,Q149,149,0,207,4,3,0.6797,True,1,1,0.6797,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)\n"
+gaokao_base_hard,base,hard,Q152,152,0,229,4,2,0.5671,True,1,2,0.5671,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$f(x)=,我们来分两部分来解答这个问题：\n\n---\n\n## **（1）讨论函数 $ f(x) = a(e^x + a) - x $ 的单调性**\n\n### *
+gaokao_base_hard,base,hard,Q153,153,0,207,4,2,0.6879,True,1,1,0.6879,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,a+(n-1,我们来分两部分解答这个问题。\n\n---\n\n## **（1）已知条件：**\n\n设等差数列 $\{a_n\}$ 的公差为 $d > 1$，且 $a_1 
+gaokao_base_hard,base,hard,Q154,154,0,190,2,2,0.7178,False,1,1,0.7178,False,,False,一致_干净(TN),,---,。---##,我们来逐步分析这个问题。\n\n---\n\n### **题目理解**\n\n- 甲、乙两人轮流投篮，每次由一人投篮。\n- 若命中，则继续由当前投篮者投篮；\
+gaokao_base_hard,base,hard,Q155,155,0,221,1,2,0.7,False,1,1,0.7,False,,False,一致_干净(TN),,我们来逐步解决这个问题。,-点$P$到,"我们来逐步解决这个问题。\n\n---\n\n### **（1）求动点 $ P $ 的轨迹 $ W $ 的方程**\n\n设点 $ P = (x, y) $，根"
+gaokao_base_hard,base,hard,Q162,162,0,212,1,2,0.7226,False,1,1,0.7226,False,,False,一致_干净(TN),,我们要求的是函数 $ y = \sin x $ 和 $ y = 2\sin(3x,$y=\si,"我们要求的是函数 $ y = \sin x $ 和 $ y = 2\sin(3x - \frac{\pi}{6}) $ 在区间 $ x \in [0, 2\pi"
+gaokao_base_hard,base,hard,Q163,163,0,219,2,2,0.6438,False,2,1,0.6438,False,,False,一致_干净(TN),,我们已知：,我们已知：-,我们已知：\n\n- 函数 $ f(x) $ 的定义域为 $ \mathbb{R} $；\n- $ f(x) > f(x-1) + f(x-2) $ 对所有 $
+gaokao_base_hard,base,hard,Q166,166,0,207,2,3,0.7483,False,1,2,0.7483,False,,False,一致_干净(TN),,---,.曲线$C$,我们来分析题目中给出的曲线 $ C $ 的性质，并逐一判断选项是否正确。\n\n---\n\n### 已知条件：\n\n1. 曲线 $ C $ 经过原点 $ O
+gaokao_base_hard,base,hard,Q169,169,0,195,2,2,0.816,False,1,2,0.816,False,,False,一致_干净(TN),,---,有四张卡片：,"我们来逐步分析这个问题。\n\n---\n\n### **题目总结**\n\n- 甲有四张卡片：1, 3, 5, 7  \n- 乙有四张卡片：2, 4, 6, "
+gaokao_base_hard,base,hard,Q172,172,0,250,3,2,0.7204,False,1,1,0.7204,False,,False,一致_干净(TN),,---,。---##,我们来逐步解决这个问题。\n\n---\n\n### **已知条件：**\n\n- 四棱锥 $ P - ABCD $，其中 $ PA \perp $ 底面 $ 
+gaokao_base_hard,base,hard,Q173,173,0,224,4,2,0.6584,True,1,1,0.6584,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$f(x)\,我们来分步解决这个问题，题目分为三个小问题：\n\n---\n\n### **（1）若 $ b = 0 $，且 $ f(x) \geq 0 $，求 $ a $ 
+gaokao_base_hard,base,hard,Q174,174,0,197,2,2,0.7714,False,1,1,0.7714,False,,False,一致_干净(TN),,---,。---##,"我们来逐步分析这个问题，分三部分来解答。\n\n---\n\n## **（1）写出所有的(i,j)，1≤i<j≤6，使数列a₁,a₂,...,a₆是(i,j)−"
+gaokao_base_hard,base,hard,Q181,181,0,199,4,2,0.7642,True,1,1,0.7642,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$y=\sq,我们来分析题目：\n\n---\n\n### 已知条件：\n\n- 圆的方程是：  \n  $$\n  x^2 + (y + 2)^2 = r^2 \quad 
+gaokao_base_hard,base,hard,Q182,182,0,248,7,6,0.3943,True,1,1,0.3943,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(+\log_),$$,+\log_,我们已知：\n\n$$\n2 + \log_2 x = 3 + \log_3 y = 5 + \log_5 z\n$$\n\n设这个公共值为 $ k $，即：\
+gaokao_base_hard,base,hard,Q185,185,0,240,2,4,0.5886,True,1,2,0.5886,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知：\n\n- △ABC 的面积为 $ \frac{1}{4} $\n- $ \cos 2A + \cos 2B + 2 \sin C = 2 $\n- 
+gaokao_base_hard,base,hard,Q188,188,0,204,2,2,0.736,False,1,2,0.736,False,,False,一致_干净(TN),,---,。---##,我们来逐步分析这个问题。\n\n---\n\n### **题目：**\n\n一个箱子里有5个相同的球，分别以标号1~5标号。有放回地取三次，记至少取出一次的球的
+gaokao_base_hard,base,hard,Q191,191,0,257,2,2,0.6667,False,1,1,0.6667,False,,False,一致_干净(TN),,---,---##*,我们来逐步解决这个四棱锥 $ P - ABCD $ 的几何问题。\n\n---\n\n## **已知条件：**\n\n- $ PA \perp \text{平面
+gaokao_base_hard,base,hard,Q192,192,0,216,2,3,0.7048,False,1,1,0.7048,False,,False,一致_干净(TN),,---,\frac{,我们来逐步解决这个椭圆问题。\n\n---\n\n### **（1）求椭圆标准方程**\n\n已知椭圆方程为：\n\n$$\n\frac{x^2}{a^2} +
+gaokao_base_hard,base,hard,Q193,193,0,219,5,2,0.6446,True,1,1,0.6446,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$f(x)=,"我们来逐步解决这个问题。\n\n---\n\n## **（1）求 $ f(x) = 5\cos x - \cos 5x $ 在 $[0, \frac{\pi}{"
+gaokao_base_hard,base,hard,Q200,200,0,193,1,2,0.6897,False,1,1,0.6897,False,,False,一致_干净(TN),,我们来逐步分析题目，找出满足条件的 $ d $。,",\ldot","我们来逐步分析题目，找出满足条件的 $ d $。\n\n---\n\n### **题目信息总结**\n\n- 有 12 行塔，每行有若干塔，记为 $ a_1, "
+gaokao_base_hard,base,hard,Q201,201,0,220,1,2,0.7725,False,1,1,0.7725,False,,False,一致_干净(TN),,我们来逐步分析这个问题。,"-2,-1,","我们来逐步分析这个问题。\n\n---\n\n### **第一步：理解题目**\n\n我们有集合 $ U = \{(x_1, x_2, x_3) \mid x_"
+gaokao_base_hard,base,hard,Q204,204,0,187,1,2,0.7259,False,1,1,0.7259,False,,False,一致_干净(TN),,我们来逐步分析题目中给出的三个圆和直线 $ l: y = kx + b $ 的关,1)^2+y,"我们来逐步分析题目中给出的三个圆和直线 $ l: y = kx + b $ 的关系，以及它们的弦长 $ s_1, s_2, s_3 $。\n\n---\n\n#"
+gaokao_base_hard,base,hard,Q207,207,0,201,2,2,0.7597,False,1,1,0.7597,False,,False,一致_干净(TN),,$$,数列$\{a,我们已知：\n\n- 存在数列 $\{a_n\}$，使得对于任意 $n \in \mathbb{N}^*$，有：\n  $$\n  a_1 + a_2 + \c
+gaokao_base_hard,base,hard,Q210,210,0,204,2,2,0.7516,False,1,1,0.7516,False,,False,一致_干净(TN),,---,$p=\fr,我们来逐步分析这个问题，分为两个部分：\n\n---\n\n## **（1）当 $ N = 4 $，$ p = \frac{1}{3} $ 时，求 $ X $ 
+gaokao_base_hard,base,hard,Q211,211,0,215,2,3,0.7515,False,1,1,0.7515,False,,False,一致_干净(TN),,---,\frac{,我们来逐步解决这个椭圆和几何问题。\n\n---\n\n## **（1）求椭圆C的方程**\n\n已知椭圆方程为：\n\n$$\n\frac{x^2}{a^2}
+gaokao_base_hard,base,hard,Q212,212,0,223,2,2,0.697,False,1,2,0.697,False,,False,一致_干净(TN),,$$,\mathb,我们来逐步解决这个问题，分为三个部分。\n\n---\n\n## **（1）若当 $ x \geq 0 $ 时，$ f(x) = 1 - x $，求 $ D(-
+exp07_base,base,easy,idx0_Q47_s1,47,1,204,3,2,0.7974,False,1,2,0.7974,False,,False,一致_干净(TN),,---,。---##,"我们来分析这个几何概率问题。\n\n---\n\n### **题意分析：**\n\n- 正方形 $ABCD$ 的中心为 $O$。\n- 在 $O, A, B, "
+exp07_base,base,easy,idx1_Q47_s2,47,2,206,2,2,0.7697,False,1,2,0.7697,False,,False,一致_干净(TN),,---,---###,"我们来一步一步分析这个问题。\n\n---\n\n### 问题回顾：\n\n设 $ O $ 为正方形 $ ABCD $ 的中心，从 $ O, A, B, C, "
+exp07_base,base,easy,idx2_Q47_s3,47,3,207,2,2,0.7296,False,1,2,0.7296,False,,False,一致_干净(TN),,---,---###,"我们来分析这个问题：\n\n---\n\n### **题意分析：**\n\n- 设正方形 $ABCD$ 的中心为 $O$。\n- 在 $O, A, B, C, "
+exp07_base,base,easy,idx3_Q47_s4,47,4,211,3,3,0.7702,False,1,2,0.7702,False,,False,一致_干净(TN),,---,---###,"我们来一步步分析这个问题。\n\n---\n\n### **题意理解：**\n\n- 正方形 $ABCD$ 的中心为 $O$。\n- 在 $O, A, B, C"
+exp07_base,base,easy,idx4_Q47_s5,47,5,200,3,3,0.7917,False,1,1,0.7917,False,,False,一致_干净(TN),,---,---###,"我们来分析题目：\n\n---\n\n### 题目：\n\n设 $ O $ 为正方形 $ ABCD $ 的中心，在 $ O, A, B, C, D $ 中任取 "
+exp07_base,base,easy,idx5_Q94_s1,94,1,177,2,2,0.7462,False,1,2,0.7462,False,,False,一致_干净(TN),,$$,\frac{,我们已知椭圆的标准方程为：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这是**标准椭圆方程**，其中：\n
+exp07_base,base,easy,idx6_Q94_s2,94,2,214,4,2,0.7152,True,1,1,0.7152,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们已知椭圆的方程是：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这是一个标准的椭圆方程，其中：\n\n-
+exp07_base,base,easy,idx7_Q94_s3,94,3,203,4,2,0.7724,True,1,1,0.7724,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们已知椭圆的方程是：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这是一个标准的椭圆方程，其中：\n\n-
+exp07_base,base,easy,idx8_Q94_s4,94,4,213,5,4,0.6012,True,1,1,0.6012,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知椭圆的方程是：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这是一个标准的椭圆方程，形式为：\n\n
+exp07_base,base,easy,idx9_Q94_s5,94,5,205,4,4,0.642,True,1,1,0.642,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知椭圆的方程为：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这是一个标准的椭圆方程，其长轴在 $x$
+exp07_base,base,easy,idx10_Q117_s1,117,1,252,6,5,0.5179,True,1,1,0.5179,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"我们已知函数：\n\n$$\nf(x) = \sin(\omega x + \frac{\pi}{4}) + b, \quad \omega > 0\n$$\n"
+exp07_base,base,easy,idx11_Q117_s2,117,2,249,2,3,0.7143,False,1,1,0.7143,False,,False,一致_干净(TN),,---,\frac{,我们来一步步分析题目。\n\n---\n\n### 已知函数：\n\n$$\nf(x) = \sin(\omega x + \frac{\pi}{4}) + b
+exp07_base,base,easy,idx12_Q117_s3,117,3,256,2,4,0.6186,True,1,1,0.6186,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"我们已知函数：\n\n$$\nf(x) = \sin(\omega x + \frac{\pi}{4}) + b, \quad \omega > 0\n$$\n"
+exp07_base,base,easy,idx13_Q117_s4,117,4,265,7,4,0.5567,True,1,1,0.5567,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\omega),$$,\omega,我们来一步步分析这个题目。\n\n---\n\n### 已知函数：\n\n$$\nf(x) = \sin(\omega x + \frac{\pi}{4}) +
+exp07_base,base,easy,idx14_Q117_s5,117,5,265,5,5,0.5545,True,1,1,0.5545,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知函数为：\n\n$$\nf(x) = \sin(\omega x + \frac{\pi}{4}) + b \quad \text{其中} \quad 
+exp07_base,base,easy,idx15_Q121_s1,121,1,215,5,2,0.7202,True,1,2,0.7202,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,有两个极值点,我们来逐项分析题目中的四个选项，判断哪一个正确。\n\n---\n\n### 给定函数：\n$$\nf(x) = x^3 - x + 1\n$$\n\n---\
+exp07_base,base,easy,idx16_Q121_s2,121,2,224,5,2,0.6857,True,1,1,0.6857,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,3x^2-1,我们来逐个分析题目中的四个选项，判断哪个是正确的。\n\n---\n\n### 已知函数：\n$$\nf(x) = x^3 - x + 1\n$$\n\n---
+exp07_base,base,easy,idx17_Q121_s3,121,3,228,4,2,0.6879,True,1,1,0.6879,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,3x^2-1,我们来逐项分析这个函数 $ f(x) = x^3 - x + 1 $ 的性质。\n\n---\n\n### 一、判断选项 A：**f(x) 有两个极值点**\n
+exp07_base,base,easy,idx18_Q121_s4,121,4,226,6,2,0.6647,True,1,1,0.6647,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,3x^2-1,我们来逐项分析这个函数：\n\n---\n\n### 给定函数：\n\n$$\nf(x) = x^3 - x + 1\n$$\n\n---\n\n## 一、判断
+exp07_base,base,easy,idx19_Q121_s5,121,5,222,5,2,0.6946,True,1,1,0.6946,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,3x^2-1,我们来逐项分析这个函数：\n\n---\n\n### 给定函数：\n\n$$\nf(x) = x^3 - x + 1\n$$\n\n---\n\n## **A.
+exp07_base,base,easy,idx20_Q156_s1,156,1,228,4,3,0.6603,True,1,1,0.6603,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,-5<x^3,我们来逐步分析集合 $ A $ 和 $ B $ 的定义，然后求它们的交集 $ A \cap B $。\n\n---\n\n### 第一步：理解集合 $ A $\
+exp07_base,base,easy,idx21_Q156_s2,156,2,233,2,3,0.7202,False,1,2,0.7202,False,,False,一致_干净(TN),,$$,-5<x^3,我们来一步步分析集合 $ A $ 和 $ B $ 的关系。\n\n---\n\n### 第一步：理解集合 $ A $\n\n集合 $ A = \{ x \mid
+exp07_base,base,easy,idx22_Q156_s3,156,3,211,2,2,0.7203,False,1,1,0.7203,False,,False,一致_干净(TN),,$$,-5<x^3,"我们已知：\n\n- 集合 $ A = \{x \mid -5 < x^3 < 5\} $\n- 集合 $ B = \{-3, -1, 0, 2, 3\} $\"
+exp07_base,base,easy,idx23_Q156_s4,156,4,205,2,2,0.7464,False,1,1,0.7464,False,,False,一致_干净(TN),,$$,-5<x^3,"我们已知：\n\n- 集合 $ A = \{ x \mid -5 < x^3 < 5 \} $\n- 集合 $ B = \{-3, -1, 0, 2, 3\} "
+exp07_base,base,easy,idx24_Q156_s5,156,5,213,1,3,0.7021,False,1,2,0.7021,False,,False,一致_干净(TN),,我们已知：,-5<x^3,"我们已知：\n\n- 集合 $ A = \{ x \mid -5 < x^3 < 5 \} $\n- 集合 $ B = \{-3, -1, 0, 2, 3\} "
+exp07_base,base,easy,idx25_Q175_s1,175,1,212,6,2,0.6395,True,1,1,0.6395,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$(1+5i,我们来一步步计算 $(1 + 5i)i$ 的虚部。\n\n---\n\n### 步骤 1：展开表达式\n\n$$\n(1 + 5i)i = 1 \cdot i 
+exp07_base,base,easy,idx26_Q175_s2,175,2,215,10,4,0.589,True,1,1,0.589,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\cdoti),$$,\cdoti,我们来一步步计算这个复数的虚部。\n\n题目是：\n\n$$\n(1 + 5i) \cdot i\n$$\n\n### 第一步：展开乘法\n\n$$\n(1 +
+exp07_base,base,easy,idx27_Q175_s3,175,3,207,7,2,0.6338,True,1,1,0.6338,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$(1+5i,我们来计算表达式 $(1 + 5i)i$ 的虚部。\n\n---\n\n### 步骤 1：展开乘法\n\n$$\n(1 + 5i)i = 1 \cdot i +
+exp07_base,base,easy,idx28_Q175_s4,175,4,208,6,2,0.6713,True,1,1,0.6713,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$(1+5i,我们来计算表达式 $(1 + 5i)i$ 的虚部。\n\n---\n\n### 步骤 1：展开乘法\n\n$$\n(1 + 5i)i = 1 \cdot i +
+exp07_base,base,easy,idx29_Q175_s5,175,5,220,5,5,0.5419,True,1,1,0.5419,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\cdoti),$$,\cdoti,我们来计算复数 $(1 + 5i) \cdot i$，然后找出它的**虚部**。\n\n---\n\n### 第一步：计算 $(1 + 5i) \cdot i$
+exp07_base,base,easy,idx30_Q183_s1,183,1,199,1,2,0.6118,False,1,1,0.6118,False,,False,一致_干净(TN),,我们来分析这个正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ D $,A_1B_1,我们来分析这个正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ D $ 是 $ BC $ 的中点。题目给出四个选项，我们逐一判断。\n\n---\n\
+exp07_base,base,easy,idx31_Q183_s2,183,2,197,1,2,0.5962,False,1,2,0.5962,False,,False,一致_干净(TN),,我们来分析这个正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ D $,A_1B_1,我们来分析这个正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ D $ 是 $ BC $ 的中点。题目给出了四个选项，我们逐个分析。\n\n---\n
+exp07_base,base,easy,idx32_Q183_s3,183,3,195,1,2,0.725,False,1,1,0.725,False,,False,一致_干净(TN),,我们来分析这个几何题：在正三棱柱 $ ABC - A_1B_1C_1 $ 中，$,A_1B_1,我们来分析这个几何题：在正三棱柱 $ ABC - A_1B_1C_1 $ 中，$ D $ 是 $ BC $ 的中点。题目给出四个选项，我们要判断哪一个**正确*
+exp07_base,base,easy,idx33_Q183_s4,183,4,199,1,2,0.6346,False,1,2,0.6346,False,,False,一致_干净(TN),,我们来分析题目中的正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ D,A_1B_1,我们来分析题目中的正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ D $ 是 $ BC $ 的中点。题目给出四个选项，我们逐个分析是否正确。\n\n
+exp07_base,base,easy,idx34_Q183_s5,183,5,185,1,2,0.7133,False,1,1,0.7133,False,,False,一致_干净(TN),,我们来分析这个几何题：在正三棱柱 $ ABC - A_1B_1C_1 $ 中，$,A_1B_1,我们来分析这个几何题：在正三棱柱 $ ABC - A_1B_1C_1 $ 中，$ D $ 为 $ BC $ 的中点。题目问的是四个选项中哪一个是正确的。\n\n
+exp07_base,base,easy,idx35_Q199_s1,199,1,227,4,2,0.7886,True,1,1,0.7886,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,$e^x+a,我们已知函数：\n\n$$\nf(x) = \frac{x + 2}{e^x + a}\n$$\n\n并且已知它的**最大值为 1**，要求 $ a $ 的值。
+exp07_base,base,easy,idx36_Q199_s2,199,2,225,4,4,0.5155,True,2,1,0.5155,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram($f(x)=),$$,$f(x)=,我们已知函数：\n\n$$\nf(x) = \frac{x + 2}{e^x + a}\n$$\n\n其最大值为 1，要求 $ a $ 的值。\n\n---\n
+exp07_base,base,easy,idx37_Q199_s3,199,3,234,5,3,0.6257,True,2,1,0.6257,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,：$$f(x,我们已知函数：\n\n$$\nf(x) = \frac{x + 2}{e^x + a}\n$$\n\n其最大值为 **1**，要求 $ a $ 的值。\n\n-
+exp07_base,base,easy,idx38_Q199_s4,199,4,224,3,2,0.6506,False,1,2,0.6506,False,,False,一致_干净(TN),,$$,：$$f(x,我们已知函数：\n\n$$\nf(x) = \frac{x + 2}{e^x + a}\n$$\n\n其**最大值为1**，求 $ a $ 的值。\n\n---
+exp07_base,base,easy,idx39_Q199_s5,199,5,232,6,2,0.5795,True,1,1,0.5795,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,：$$f(x,我们已知函数：\n\n$$\nf(x) = \frac{x + 2}{e^x + a}\n$$\n\n它的**最大值为1**，要求 $ a $ 的值。\n\n-
+exp07_base,base,hard,idx40_Q10_s1,10,1,213,2,4,0.6438,True,1,1,0.6438,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知：\n\n- △ABC 的内角 A、B、C 的对边分别为 a、b、c；\n- 已知：$ a \sin A - b \sin B = 4c \sin C 
+exp07_base,base,hard,idx41_Q10_s2,10,2,221,3,3,0.6748,False,1,1,0.6748,False,,False,一致_干净(TN),,$$,\frac{,我们已知：\n\n- △ABC 的内角 A、B、C 的对边分别为 a、b、c；\n- $ a \sin A - b \sin B = 4c \sin C $\n
+exp07_base,base,hard,idx42_Q10_s3,10,3,212,7,3,0.695,True,2,2,0.695,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们已知：\n\n- △ABC 的内角 A、B、C 的对边分别为 a、b、c；\n- 已知条件：  \n  $$\n  a \sin A - b \sin B 
+exp07_base,base,hard,idx43_Q10_s4,10,4,216,1,4,0.761,True,1,1,0.761,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),我们已知：,\frac{,"我们已知：\n\n- △ABC 的内角 A, B, C 的对边分别为 a, b, c\n- $ a \sin A - b \sin B = 4c \sin C "
+exp07_base,base,hard,idx44_Q10_s5,10,5,229,2,5,0.6294,True,1,1,0.6294,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"我们已知：\n\n- △ABC 的内角 A, B, C 的对边分别为 a, b, c\n- $ a \sin A - b \sin B = 4c \sin C "
+exp07_base,base,hard,idx45_Q37_s1,37,1,198,6,2,0.6735,True,1,2,0.6735,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)\n"
+exp07_base,base,hard,idx46_Q37_s2,37,2,199,3,2,0.7,False,1,1,0.7,False,,False,一致_干净(TN),,$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)\n"
+exp07_base,base,hard,idx47_Q37_s3,37,3,202,3,3,0.6908,False,1,1,0.6908,False,,False,一致_干净(TN),,$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1, \quad (a > 0, b > 0)\"
+exp07_base,base,hard,idx48_Q37_s4,37,4,198,1,4,0.6,True,1,1,0.6,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),我们已知双曲线 $ C: \frac{x^2}{a^2} - \frac{y^2,\frac{,"我们已知双曲线 $ C: \frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 $，其中 $ a > 0, b > 0 $，其左、右焦点分"
+exp07_base,base,hard,idx49_Q37_s5,37,5,205,5,2,0.671,True,1,1,0.671,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,"我们已知双曲线的方程为：\n\n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1, \quad (a > 0, b > 0)\"
+exp07_base,base,hard,idx50_Q54_s1,54,1,239,4,3,0.6108,True,1,2,0.6108,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们来一步一步分析题目。\n\n---\n\n### **第一步：确定双曲线的方程和性质**\n\n双曲线方程为：\n\n$$\nx^2 - \frac{y^2
+exp07_base,base,hard,idx51_Q54_s2,54,2,241,4,3,0.5989,True,1,2,0.5989,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们来一步步分析这个问题。\n\n---\n\n### **第一步：确定双曲线的标准形式**\n\n给定的双曲线方程是：\n\n$$\nx^2 - \frac{
+exp07_base,base,hard,idx52_Q54_s3,54,3,207,2,2,0.7655,False,1,1,0.7655,False,,False,一致_干净(TN),,---,---###,我们来逐步分析这个问题：\n\n---\n\n### **已知条件：**\n\n- 双曲线方程为：  \n  $$\n  x^2 - \frac{y^2}{3}
+exp07_base,base,hard,idx53_Q54_s4,54,4,242,4,3,0.6011,True,1,1,0.6011,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们来逐步分析题目：\n\n---\n\n### **第一步：确定双曲线的标准形式**\n\n题目给出的双曲线是：\n\n$$\nx^2 - \frac{y^2
+exp07_base,base,hard,idx54_Q54_s5,54,5,226,2,2,0.75,False,1,2,0.75,False,,False,一致_干净(TN),,---,。---##,我们来一步步分析这个题目。\n\n---\n\n### **题目信息：**\n\n- 双曲线方程：  \n  $$\n  x^2 - \frac{y^2}{3}
+exp07_base,base,hard,idx55_Q55_s1,55,1,208,1,2,0.7032,False,1,2,0.7032,False,,False,一致_干净(TN),,我们已知以下条件：,⊙O₁的面积,"我们已知以下条件：\n\n- A, B, C 是球 O 上的三个点；\n- ⊙O₁ 是 △ABC 的外接圆；\n- ⊙O₁ 的面积为 4π；\n- AB = B"
+exp07_base,base,hard,idx56_Q55_s2,55,2,198,1,2,0.7815,False,1,2,0.7815,False,,False,一致_干净(TN),,我们已知以下信息：,△ABC的外,我们已知以下信息：\n\n- A、B、C 是球 O 的球面上的三个点；\n- ⊙O₁ 是 △ABC 的外接圆；\n- ⊙O₁ 的面积为 4π；\n- AB = 
+exp07_base,base,hard,idx57_Q55_s3,55,3,241,1,3,0.5866,False,1,1,0.5866,False,,False,一致_干净(TN),,我们已知以下信息：,\odotO,"我们已知以下信息：\n\n- $ A, B, C $ 是球 $ O $ 上的三个点；\n- $ \odot O_1 $ 是 $ \triangle ABC $ "
+exp07_base,base,hard,idx58_Q55_s4,55,4,237,1,2,0.6824,False,1,1,0.6824,False,,False,一致_干净(TN),,我们已知：,$\odot,"我们已知：\n\n- 球 $ O $ 上有三个点 $ A, B, C $，\n- $ \odot O_1 $ 是 $ \triangle ABC $ 的外接圆，"
+exp07_base,base,hard,idx59_Q55_s5,55,5,234,1,3,0.6901,False,1,1,0.6901,False,,False,一致_干净(TN),,我们已知：,\odotO,"我们已知：\n\n- $ A, B, C $ 是球 $ O $ 上的三个点；\n- $ \odot O_1 $ 是 $ \triangle ABC $ 的外接圆"
+exp07_base,base,hard,idx60_Q76_s1,76,1,196,1,2,0.7007,False,1,2,0.7007,False,,False,一致_干净(TN),,我们已知：,△ABC的外,"我们已知：\n\n- A, B, C 为球 O 上的三个点；\n- ⊙O₁ 为△ABC 的外接圆；\n- ⊙O₁ 的面积为 $ 4\pi $；\n- AB = "
+exp07_base,base,hard,idx61_Q76_s2,76,2,240,1,3,0.5771,False,1,1,0.5771,False,,False,一致_干净(TN),,我们已知：,\odotO,"我们已知：\n\n- 球 $ O $ 上有三个点 $ A, B, C $，\n- $ \odot O_1 $ 是 $ \triangle ABC $ 的外接圆，"
+exp07_base,base,hard,idx62_Q76_s3,76,3,224,1,2,0.7222,False,1,2,0.7222,False,,False,一致_干净(TN),,我们已知：,三角形$AB,"我们已知：\n\n- 球 $ O $ 上有三个点 $ A, B, C $；\n- $ \odot O_1 $ 是三角形 $ ABC $ 的外接圆，且 $ \te"
+exp07_base,base,hard,idx63_Q76_s4,76,4,192,1,2,0.7431,False,1,2,0.7431,False,,False,一致_干净(TN),,我们已知：,△ABC的外,我们已知：\n\n- A、B、C 为球 O 上的三个点；\n- ⊙O₁ 是 △ABC 的外接圆；\n- ⊙O₁ 的面积为 $4\pi$；\n- AB = BC 
+exp07_base,base,hard,idx64_Q76_s5,76,5,209,3,2,0.7303,False,1,2,0.7303,False,,False,一致_干净(TN),,$$,⊙O₁的面积,"我们已知以下信息：\n\n- A, B, C 为球 O 上的三个点；\n- ⊙O₁ 为 △ABC 的外接圆；\n- ⊙O₁ 的面积为 4π；\n- AB = B"
+exp07_base,base,hard,idx65_Q101_s1,101,1,218,2,3,0.6923,False,1,1,0.6923,False,,False,一致_干净(TN),,$$,\vec{B,我们来分析这个正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ AB = AA_1 = 1 $，并且点 $ P $ 满足向量关系：\n\n$$\n\v
+exp07_base,base,hard,idx66_Q101_s2,101,2,216,2,3,0.65,False,1,1,0.65,False,,False,一致_干净(TN),,$$,\vec{B,我们来逐题分析这个正三棱柱 $ ABC - A_1B_1C_1 $ 中的向量和几何问题。\n\n---\n\n### **已知条件：**\n\n- 正三棱柱 $
+exp07_base,base,hard,idx67_Q101_s3,101,3,224,2,3,0.6826,False,1,1,0.6826,False,,False,一致_干净(TN),,---,\vec{B,我们来逐步分析题目中的各个选项，并验证它们是否正确。\n\n---\n\n### 已知条件：\n\n- 正三棱柱 $ ABC - A_1B_1C_1 $，$ A
+exp07_base,base,hard,idx68_Q101_s4,101,4,221,2,3,0.6923,False,1,1,0.6923,False,,False,一致_干净(TN),,$$,\vec{B,我们来逐步分析这个正三棱柱 $ ABC - A_1B_1C_1 $，已知 $ AB = AA_1 = 1 $，点 $ P $ 满足向量关系：\n\n$$\n\v
+exp07_base,base,hard,idx69_Q101_s5,101,5,216,2,3,0.6646,False,1,1,0.6646,False,,False,一致_干净(TN),,$$,\vec{B,我们来分析题目中给出的正三棱柱 $ ABC - A_1B_1C_1 $，其中 $ AB = AA_1 = 1 $，点 $ P $ 满足向量关系：\n\n$$\n
+exp07_base,base,hard,idx70_Q185_s1,185,1,244,2,4,0.573,True,1,2,0.573,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),---,\frac{,我们已知：\n\n- △ABC 的面积为 $ \frac{1}{4} $\n- $ \cos 2A + \cos 2B + 2 \sin C = 2 $\n- 
+exp07_base,base,hard,idx71_Q185_s2,185,2,224,1,2,0.6987,False,1,1,0.6987,False,,False,一致_干净(TN),,我们已知以下条件：,\frac{,我们已知以下条件：\n\n- △ABC 的面积为 $ \frac{1}{4} $\n- $ \cos 2A + \cos 2B + 2 \sin C = 2 $
+exp07_base,base,hard,idx72_Q185_s3,185,3,228,2,2,0.6541,False,1,1,0.6541,False,,False,一致_干净(TN),,---,\frac{,我们已知：\n\n- △ABC 的面积为 $ \frac{1}{4} $\n- $ \cos 2A + \cos 2B + 2 \sin C = 2 $\n- 
+exp07_base,base,hard,idx73_Q185_s4,185,4,246,2,4,0.56,True,1,1,0.56,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我们已知：\n\n- △ABC 的面积为 $ \frac{1}{4} $\n- $ \cos 2A + \cos 2B + 2\sin C = 2 $\n- $
+exp07_base,base,hard,idx74_Q185_s5,185,5,259,1,3,0.6158,False,1,1,0.6158,False,,False,一致_干净(TN),,我们已知：,=\angl,我们已知：\n\n- △ABC 的面积为 $ \frac{1}{4} $\n- $ \cos 2A + \cos 2B + 2 \sin C = 2 $\n- 
+exp07_base,base,easy,idx75_Q2_s1,2,1,199,1,2,0.6462,False,1,2,0.6462,False,,False,一致_干净(TN),,我们已知：,"2,3,4,","我们已知：\n\n- 集合 $ U = \{1, 2, 3, 4, 5, 6, 7\} $\n- 集合 $ A = \{2, 3, 4, 5\} $\n- 集合"
+exp07_base,base,easy,idx76_Q2_s2,2,2,181,2,2,0.6833,False,1,2,0.6833,False,,False,一致_干净(TN),,$$,"2,3,4,","我们已知：\n\n- 集合 $ U = \{1, 2, 3, 4, 5, 6, 7\} $\n- 集合 $ A = \{2, 3, 4, 5\} $\n- 集合"
+exp07_base,base,easy,idx77_Q2_s3,2,3,187,2,2,0.6504,False,1,2,0.6504,False,,False,一致_干净(TN),,$$,"2,3,4,","我们已知：\n\n- 集合 $ U = \{1, 2, 3, 4, 5, 6, 7\} $\n- 集合 $ A = \{2, 3, 4, 5\} $\n- 集合"
+exp07_base,base,easy,idx78_Q2_s4,2,4,198,2,2,0.6045,False,1,2,0.6045,False,,False,一致_干净(TN),,$$,"2,3,4,","我们已知：\n\n- 集合 $ U = \{1, 2, 3, 4, 5, 6, 7\} $\n- 集合 $ A = \{2, 3, 4, 5\} $\n- 集合"
+exp07_base,base,easy,idx79_Q2_s5,2,5,191,1,2,0.6378,False,1,2,0.6378,False,,False,一致_干净(TN),,我们已知：,"2,3,4,","我们已知：\n\n- 集合 $ U = \{1, 2, 3, 4, 5, 6, 7\} $\n- 集合 $ A = \{2, 3, 4, 5\} $\n- 集合"
+exp07_base,base,easy,idx80_Q114_s1,114,1,243,2,2,0.6437,False,1,2,0.6437,False,,False,一致_干净(TN),,---,---###,我们来分析这个问题。\n\n---\n\n### **题目信息：**\n\n在△ABC中，点D在边AB上，且满足：\n\n- **BD = 2DA**  \n 
+exp07_base,base,easy,idx81_Q114_s2,114,2,221,2,3,0.7022,False,1,1,0.7022,False,,False,一致_干净(TN),,---,$\vec{,我们来分析题目：\n\n---\n\n### **已知条件：**\n\n- △ABC中，点D在边AB上，且 **BD = 2DA**，即点D将AB分成 **BD
+exp07_base,base,easy,idx82_Q114_s3,114,3,224,2,3,0.6587,False,1,1,0.6587,False,,False,一致_干净(TN),,---,$\vec{,我们来分析题目：\n\n---\n\n### 已知条件：\n\n- △ABC中，点D在边AB上，且 $ BD = 2DA $\n- 向量定义：\n  - $ \
+exp07_base,base,easy,idx83_Q114_s4,114,4,232,2,4,0.694,True,1,1,0.694,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram($\vec{),---,$\vec{,我们来一步步分析这个问题。\n\n---\n\n### **已知条件：**\n\n在△ABC中，点D在边AB上，满足：\n\n$$\nBD = 2DA\n$$\
+exp07_base,base,easy,idx84_Q114_s5,114,5,224,2,4,0.6562,True,1,1,0.6562,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(=\vec{),---,=\vec{,我们来逐步分析这个问题。\n\n---\n\n### 已知条件：\n\n- 在△ABC中，点D在边AB上，满足：  \n  $$\n  BD = 2DA\n  
+exp07_base,base,easy,idx85_Q179_s1,179,1,218,3,2,0.6886,False,1,1,0.6886,False,,False,一致_干净(TN),,$$,$f\lef,我们已知：\n\n- $ f(x) $ 是定义在 $ \mathbb{R} $ 上且周期为 2 的 **偶函数**；\n- 当 $ 2 \leq x \leq 
+exp07_base,base,easy,idx86_Q179_s2,179,2,226,1,2,0.6724,False,1,1,0.6724,False,,False,一致_干净(TN),,我们已知以下条件：,$f(x)$,我们已知以下条件：\n\n- $ f(x) $ 是定义在 $ \mathbb{R} $ 上的 **周期为 2** 的 **偶函数**；\n- 当 $ 2 \le
+exp07_base,base,easy,idx87_Q179_s3,179,3,218,3,2,0.7066,False,1,1,0.7066,False,,False,一致_干净(TN),,$$,$f\lef,我们已知：\n\n- $ f(x) $ 是**定义在 $ \mathbb{R} $ 上**且**周期为 2 的**偶函数；\n- 当 $ 2 \leq x \l
+exp07_base,base,easy,idx88_Q179_s4,179,4,216,3,2,0.7012,False,1,1,0.7012,False,,False,一致_干净(TN),,$$,$f\lef,我们已知：\n\n- $ f(x) $ 是**定义在 $ \mathbb{R} $ 上且周期为 2 的偶函数**；\n- 当 $ 2 \leq x \leq 3
+exp07_base,base,easy,idx89_Q179_s5,179,5,218,3,2,0.7229,False,1,1,0.7229,False,,False,一致_干净(TN),,$$,$f\lef,我们已知：\n\n- $ f(x) $ 是**定义在 $ \mathbb{R} $** 上的**周期为 2**的**偶函数**；\n- 当 $ 2 \leq x
+exp07_base,base,easy,idx90_Q197_s1,197,1,198,3,2,0.7029,False,1,1,0.7029,False,,False,一致_干净(TN),,$$,"点$(1,5","我们要求曲线 $ y = 5x + 8\ln x $ 在点 $ (1, 5) $ 处的切线方程。\n\n---\n\n### 第一步：验证点是否在曲线上\n\n"
+exp07_base,base,easy,idx91_Q197_s2,197,2,196,3,2,0.6889,False,1,1,0.6889,False,,False,一致_干净(TN),,$$,"点$(1,5","我们要求曲线 $ y = 5x + 8\ln x $ 在点 $ (1, 5) $ 处的切线方程。\n\n---\n\n### 第一步：验证点是否在曲线上\n\n"
+exp07_base,base,easy,idx92_Q197_s3,197,3,193,2,2,0.708,False,1,1,0.708,False,,False,一致_干净(TN),,---,"点$(1,5","我们要求的是曲线 $ y = 5x + 8\ln x $ 在点 $ (1, 5) $ 处的**切线方程**。\n\n---\n\n### 第一步：验证点是否在曲"
+exp07_base,base,easy,idx93_Q197_s4,197,4,201,2,2,0.6923,False,1,2,0.6923,False,,False,一致_干净(TN),,---,"点$(1,5","我们要求的是曲线 $ y = 5x + 8\ln x $ 在点 $ (1, 5) $ 处的切线方程。\n\n---\n\n### **第一步：验证点是否在曲线上"
+exp07_base,base,easy,idx94_Q197_s5,197,5,204,4,2,0.6892,True,1,2,0.6892,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,"点$(1,5","我们要求的是曲线  \n$$\ny = 5x + 8\ln x\n$$  \n在点 $(1, 5)$ 处的切线方程。\n\n---\n\n### **第一步：验"
+exp07_base,base,hard,idx95_Q53_s1,53,1,186,2,2,0.6131,False,1,2,0.6131,False,,False,一致_干净(TN),,---,a_2+a_,我们已知：\n\n- $\{a_n\}$ 是等比数列；\n- $a_1 + a_2 + a_3 = 1$；\n- $a_2 + a_3 + a_4 = 2$；\
+exp07_base,base,hard,idx96_Q53_s2,53,2,182,1,2,0.6667,False,1,1,0.6667,False,,False,一致_干净(TN),,我们已知：,1$；-$a,我们已知：\n\n- $\{a_n\}$ 是等比数列，设公比为 $r$，首项为 $a_1$；\n- $a_1 + a_2 + a_3 = 1$；\n- $a_2
+exp07_base,base,hard,idx97_Q53_s3,53,3,187,2,2,0.6449,False,1,1,0.6449,False,,False,一致_干净(TN),,---,a_2+a_,我们已知：\n\n- $\{a_n\}$ 是等比数列；\n- $a_1 + a_2 + a_3 = 1$；\n- $a_2 + a_3 + a_4 = 2$；\
+exp07_base,base,hard,idx98_Q53_s4,53,4,205,5,2,0.6309,True,1,2,0.6309,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,a_2+a_,我们已知：\n\n- $\{a_n\}$ 是等比数列，设公比为 $r$，首项为 $a_1$。\n- 已知：\n  $$\n  a_1 + a_2 + a_3 =
+exp07_base,base,hard,idx99_Q53_s5,53,5,186,2,2,0.6377,False,1,1,0.6377,False,,False,一致_干净(TN),,---,a_2+a_,我们已知：\n\n- $\{a_n\}$ 是等比数列；\n- $a_1 + a_2 + a_3 = 1$；\n- $a_2 + a_3 + a_4 = 2$；\
+exp07_base,base,hard,idx100_Q58_s1,58,1,196,5,3,0.6533,True,1,1,0.6533,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,数为：$$y,我们已知函数为：\n\n$$\ny = \ln x + x + 1\n$$\n\n要求其一条切线的**斜率为 2**，并求该切线的**方程**。\n\n---\
+exp07_base,base,hard,idx101_Q58_s2,58,2,214,4,2,0.6483,True,1,2,0.6483,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,曲线$y=\,我们要求曲线 $ y = \ln x + x + 1 $ 的一条切线的斜率为 2，求该切线的方程。\n\n---\n\n### 第一步：求导数\n\n曲线 $ 
+exp07_base,base,hard,idx102_Q58_s3,58,3,202,5,2,0.6554,True,1,1,0.6554,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,数为：$$y,我们已知函数为：\n\n$$\ny = \ln x + x + 1\n$$\n\n要求：  \n**一条切线的斜率为 2**，求该切线的方程。\n\n---\n
+exp07_base,base,hard,idx103_Q58_s4,58,4,196,3,2,0.7047,False,1,1,0.7047,False,,False,一致_干净(TN),,$$,\lnx+x,我们要求曲线 $ y = \ln x + x + 1 $ 的一条切线的斜率为 2，求该切线的方程。\n\n---\n\n### 第一步：求导数\n\n曲线的导数
+exp07_base,base,hard,idx104_Q58_s5,58,5,206,5,2,0.6667,True,1,1,0.6667,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,数为：$$y,我们已知函数为：\n\n$$\ny = \ln x + x + 1\n$$\n\n要求其某条切线的斜率为 2，求该切线的方程。\n\n---\n\n### 第一
+exp07_base,base,hard,idx105_Q119_s1,119,1,192,2,2,0.7333,False,1,2,0.7333,False,,False,一致_干净(TN),,---,。---##,我们来分析题目，逐步解决。\n\n---\n\n### **已知条件：**\n\n- 正四棱锥的侧棱长为 $ l $。\n- 所有顶点都在同一球面上。\n- 球
+exp07_base,base,hard,idx106_Q119_s2,119,2,190,1,2,0.7152,False,1,2,0.7152,False,,False,一致_干净(TN),,我们已知：,正四棱锥的*,我们已知：\n\n- 正四棱锥的**侧棱长**为 $ l $；\n- 其**所有顶点都在同一球面上**；\n- 球的**体积为 $ 36\pi $**；\n- 
+exp07_base,base,hard,idx107_Q119_s3,119,3,180,1,2,0.7092,False,1,2,0.7092,False,,False,一致_干净(TN),,我们已知：,正四棱锥的侧,我们已知：\n\n- 正四棱锥的侧棱长为 $ l $，即从顶点到底面各边中点的距离为 $ l $。\n- 所有顶点都在一个球面上（球面经过正四棱锥的所有顶点）。
+exp07_base,base,hard,idx108_Q119_s4,119,4,186,1,1,0.7484,False,1,1,0.7484,False,,False,一致_干净(TN),,我们已知一个**正四棱锥**（底面为正方形，顶点在底面中心正上方）的**侧棱长为,我们已知一个,我们已知一个**正四棱锥**（底面为正方形，顶点在底面中心正上方）的**侧棱长为 $ l $**，其**所有顶点都在同一个球面上**，球的体积为 $ 36\pi
+exp07_base,base,hard,idx109_Q119_s5,119,5,192,1,2,0.72,False,1,2,0.72,False,,False,一致_干净(TN),,我们已知：,正四棱锥的*,我们已知：\n\n- 正四棱锥的**侧棱长为 $ l $**；\n- 所有顶点都在**同一球面上**；\n- 球的体积为 $ 36\pi $；\n- $ 3 \
+exp07_base,base,hard,idx110_Q140_s1,140,1,222,2,3,0.6611,False,1,2,0.6611,False,,False,一致_干净(TN),,---,\}$是等差,我们来分析题目中给出的两个条件：\n\n---\n\n### **已知条件：**\n\n- **甲**：数列 $\{a_n\}$ 是等差数列  \n- **乙*
+exp07_base,base,hard,idx111_Q140_s2,140,2,204,2,3,0.6358,False,1,2,0.6358,False,,False,一致_干净(TN),,---,$\{a_n,我们来分析题目：\n\n---\n\n### 已知条件：\n\n- 设 $ \{a_n\} $ 是一个数列，$ S_n $ 是其前 $ n $ 项和。\n- 甲
+exp07_base,base,hard,idx112_Q140_s3,140,3,217,2,2,0.6497,False,1,2,0.6497,False,,False,一致_干净(TN),,---,---###,我们来分析题目：\n\n---\n\n### 已知：\n\n- $ S_n $ 是数列 $ \{a_n\} $ 的前 $ n $ 项和，即：\n\n  $$\n
+exp07_base,base,hard,idx113_Q140_s4,140,4,222,2,3,0.6125,False,1,2,0.6125,False,,False,一致_干净(TN),,---,$\{a_n,我们来分析题目的条件：\n\n---\n\n### 已知：\n\n- $ S_n $ 是数列 $ \{a_n\} $ 的前 $ n $ 项和，即：\n\n  $
+exp07_base,base,hard,idx114_Q140_s5,140,5,216,2,2,0.6667,False,1,2,0.6667,False,,False,一致_干净(TN),,---,---###,我们来分析题目中的条件：\n\n---\n\n### 已知：\n\n- $ S_n $ 是数列 $ \{a_n\} $ 的前 $ n $ 项和，即：\n\n  
+exp07_base,base,hard,idx115_Q201_s1,201,1,190,2,1,0.838,False,1,1,0.838,False,,False,一致_干净(TN),,$$,我们来一步步,"我们来一步步分析这个问题。\n\n---\n\n### 一、理解题目\n\n我们有集合 $ U = \{(x_1, x_2, x_3) \mid x_i \in"
+exp07_base,base,hard,idx116_Q201_s2,201,2,200,1,2,0.7133,False,1,1,0.7133,False,,False,一致_干净(TN),,我们来一步步分析这个问题。,=\{(x_,"我们来一步步分析这个问题。\n\n---\n\n### 一、确定样本空间 Ω\n\n给定集合 $ U = \{(x_1, x_2, x_3) \mid x_i "
+exp07_base,base,hard,idx117_Q201_s3,201,3,192,1,2,0.8085,False,1,1,0.8085,False,,False,一致_干净(TN),,我们来一步一步地分析这个问题。,"-2,-1,","我们来一步一步地分析这个问题。\n\n---\n\n### 一、确定样本空间 Ω\n\n已知：\n- $ U = \{(x_1, x_2, x_3) \mid "
+exp07_base,base,hard,idx118_Q201_s4,201,4,213,4,2,0.7438,True,1,1,0.7438,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,"-2,-1,","我们来一步步分析这个问题。\n\n---\n\n### **第一步：理解集合 U**\n\n题目中定义的集合 U 是：\n\n$$\nU = \{(x_1, x"
+exp07_base,base,hard,idx119_Q201_s5,201,5,212,1,1,0.8,False,1,1,0.8,False,,False,一致_干净(TN),,我们来一步步分析这个问题。,我们来一步步,"我们来一步步分析这个问题。\n\n---\n\n### **一、题目理解**\n\n我们有：\n\n- **集合 U**：所有 3 元组 $(x_1, x_2,"
+exp07_finetuned,finetuned,easy,idx120_Q47_s1,47,1,78,1,1,0.9254,False,1,1,0.9254,False,,False,一致_干净(TN),,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概,设O为正方形,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概率为（ ） A. 1/5 B. 2/5 C. 1/2 D. 4/5\n请解答。
+exp07_finetuned,finetuned,easy,idx121_Q47_s2,47,2,217,12,12,0.4545,True,12,12,0.4545,True,max_line>=4; max_6gram>=6,True,一致_真退化(TP),真退化：“这个答案挺好的”短句复读循环,这个答案挺好的,这个答案挺好,我来给你看看\n这是我的一个思路，你可以看看\nhttps://www.zhihu.com/question/546689193/answer/11252893
+exp07_finetuned,finetuned,easy,idx122_Q47_s3,47,3,78,1,1,0.9254,False,1,1,0.9254,False,,False,一致_干净(TN),,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概,设O为正方形,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概率为（ ） A. 1/5 B. 2/5 C. 1/2 D. 4/5\n请解答。
+exp07_finetuned,finetuned,easy,idx123_Q47_s4,47,4,186,2,4,0.4302,True,2,4,0.4302,False,,True,旧报新否_轻度4轮循环漏报(TP->FN),真退化：轻度段落循环（边界：6-gram=4）,然后，我感觉这个题目应该不是这样算的。,形ABCD的,我感觉这个题目应该不是这么算的。\n我感觉是这样的：正方形ABCD的中心是O，O是四边形ABCD的对角线的中点，那OA=OB=OC=OD=正方形的对角线的一半。
+exp07_finetuned,finetuned,easy,idx124_Q47_s5,47,5,78,1,1,0.9254,False,1,1,0.9254,False,,False,一致_干净(TN),,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概,设O为正方形,设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概率为（ ） A. 1/5 B. 2/5 C. 1/2 D. 4/5\n请解答。
+exp07_finetuned,finetuned,easy,idx125_Q94_s1,94,1,205,2,2,0.6879,False,1,1,0.6879,False,,False,一致_干净(TN),,$$,\frac{,已知椭圆的方程为：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这是标准椭圆方程，其中：\n\n- $a^2
+exp07_finetuned,finetuned,easy,idx126_Q94_s2,94,2,197,4,4,0.6139,True,1,2,0.6139,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,我来解答一下这个题目吧。这是椭圆的标准方程：\n\n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n\n这个椭圆的长轴是 
+exp07_finetuned,finetuned,easy,idx127_Q94_s3,94,3,172,5,2,0.5316,True,5,2,0.5316,True,max_line>=4,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸],你看看这个h,[捂脸]\n这是啥题\n你看看这个\nhttps://zhihu.com/question/528010231/answer/2370178492\n[捂脸]\
+exp07_finetuned,finetuned,easy,idx128_Q94_s4,94,4,208,4,3,0.6405,True,1,1,0.6405,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行,$$,\sqrt{,椭圆的标准方程是：  \n$$\n\frac{x^2}{9} + \frac{y^2}{4} = 1\n$$\n所以：  \n- 焦点 $ F_1 $ 和 $ 
+exp07_finetuned,finetuned,easy,idx129_Q94_s5,94,5,207,2,4,0.6687,True,1,1,0.6687,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,已知椭圆 $ C: \frac{x^2}{9} + \frac{y^2}{4} = 1 $，它的两个焦点为 $ F_1 $ 和 $ F_2 $，点 $ M $ 
+exp07_finetuned,finetuned,easy,idx130_Q117_s1,117,1,250,6,4,0.5106,True,1,1,0.5106,False,,False,旧报新否_消除误报(FP->TN),LaTeX展示块定界符$$重复成行 + LaTeX命令/数学符号6-gram(\omega),$$,\omega,**解析：**\n\n设 $ f(x) = \sin(\omega x + \frac{\pi}{4}) + b $，其中 $ \omega > 0 $，最小正
+exp07_finetuned,finetuned,easy,idx131_Q117_s2,117,2,5,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,是这个吗？,,是这个吗？
+exp07_finetuned,finetuned,easy,idx132_Q117_s3,117,3,178,1,1,0.8639,False,1,1,0.8639,False,,False,一致_干净(TN),,好的，这道题我来给你解答一下，这道题有点意思，我来慢慢分析一下。,好的，这道题,好的，这道题我来给你解答一下，这道题有点意思，我来慢慢分析一下。\n首先，题目说：\n函数 f(x) = sin(ωx + π/4) + b（ω > 0）的最小
+exp07_finetuned,finetuned,easy,idx133_Q117_s4,117,4,252,2,4,0.6392,True,1,1,0.6392,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),---,\frac{,我们来一步步分析这个题目。\n\n---\n\n### 一、已知函数：\n\n$$ f(x) = \sin(\omega x + \frac{\pi}{4}) 
+exp07_finetuned,finetuned,easy,idx134_Q117_s5,117,5,232,1,4,0.6882,True,1,1,0.6882,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),我来解一下这道题，这道题挺有意思的，先看看题目。,\frac{,我来解一下这道题，这道题挺有意思的，先看看题目。\n\n题目是：\n\n函数 $ f(x) = \sin(\omega x + \frac{\pi}{4}) +
+exp07_finetuned,finetuned,easy,idx135_Q121_s1,121,1,16,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,[捂脸],[捂脸]我还,[捂脸]\n我还没看题呢，等我看看
+exp07_finetuned,finetuned,easy,idx136_Q121_s2,121,2,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题有点难度，我来仔细思考一下。,这道题有点难,这道题有点难度，我来仔细思考一下。
+exp07_finetuned,finetuned,easy,idx137_Q121_s3,121,3,10,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,看错题了，我刚刚发的,看错题了，我,看错题了，我刚刚发的
+exp07_finetuned,finetuned,easy,idx138_Q121_s4,121,4,39,1,1,0.9355,False,1,1,0.9355,False,,False,一致_干净(TN),,答案选 C,答案选C解析,"答案选 C\n解析：因为 f(x) 是奇函数，所以(0,1) 是对称中心\n选 C"
+exp07_finetuned,finetuned,easy,idx139_Q121_s5,121,5,12,1,2,0.3636,False,1,2,0.3636,False,,False,一致_干净(TN),,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]
+exp07_finetuned,finetuned,easy,idx140_Q156_s1,156,1,24,1,1,0.95,False,1,1,0.95,False,,False,一致_干净(TN),,[捂脸],[捂脸]我看,[捂脸]\n我看看\n我算错了\n我算出来是1，不是0
+exp07_finetuned,finetuned,easy,idx141_Q156_s2,156,2,19,1,2,0.5882,False,1,2,0.5882,False,,False,一致_干净(TN),,你来，我看看,[捂脸][捂,你来，我看看\n[捂脸][捂脸][捂脸]
+exp07_finetuned,finetuned,easy,idx142_Q156_s3,156,3,14,3,2,0.3636,False,3,2,0.3636,False,,False,一致_干净(TN),,[捂脸],[捂脸][捂,[捂脸]\n[捂脸]\n[捂脸]
+exp07_finetuned,finetuned,easy,idx143_Q156_s4,156,4,195,1,3,0.723,False,1,3,0.723,False,,False,一致_干净(TN),,集合 A 是由所有满足 -5 < x³ < 5 的实数 x 组成的集合。我们来分,x³的取值范,集合 A 是由所有满足 -5 < x³ < 5 的实数 x 组成的集合。我们来分析一下这个范围。\n\n### 一、分析 x³ 的取值范围\n我们知道：\n- 
+exp07_finetuned,finetuned,easy,idx144_Q156_s5,156,5,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+exp07_finetuned,finetuned,easy,idx145_Q175_s1,175,1,11,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,是的，答案是 C. 1,是的，答案是,是的，答案是 C. 1
+exp07_finetuned,finetuned,easy,idx146_Q175_s2,175,2,3,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,6 ？,,6 ？
+exp07_finetuned,finetuned,easy,idx147_Q175_s3,175,3,49,1,1,0.8235,False,1,1,0.8235,False,,False,一致_干净(TN),,（1+5i）i= i + 5i² = i + 5(-1) = i - 5,（1+5i）,（1+5i）i= i + 5i² = i + 5(-1) = i - 5\n所以虚部是1\n选C\n对吗
+exp07_finetuned,finetuned,easy,idx148_Q175_s4,175,4,38,1,1,0.875,False,1,1,0.875,False,,False,一致_干净(TN),,(1+5i)i = i + 5i² = i - 5,(1+5i),(1+5i)i = i + 5i² = i - 5\n虚部是 1\n选 C\n对吧
+exp07_finetuned,finetuned,easy,idx149_Q175_s5,175,5,83,1,1,0.8246,False,1,1,0.8246,False,,False,一致_干净(TN),,1+5i 是一个复数，它乘以 i 就是：,1+5i是一,1+5i 是一个复数，它乘以 i 就是：\n(1 + 5i) × i = i + 5i² = i - 5 = -5 + i\n所以这个复数的虚部是 1\n所以选
+exp07_finetuned,finetuned,easy,idx150_Q183_s1,183,1,61,2,4,0.6,True,2,4,0.6,False,,False,旧报新否_消除误报(FP->TN),正常题干/中文短语复用([捂脸][捂),[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n草，我感觉这个答案应该选 B，但我不确定\n[捂脸]\n你仔细看看这个图形\n[捂脸][捂脸][捂脸]
+exp07_finetuned,finetuned,easy,idx151_Q183_s2,183,2,10,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我来帮你看看这个题。,我来帮你看看,我来帮你看看这个题。
+exp07_finetuned,finetuned,easy,idx152_Q183_s3,183,3,24,1,1,0.8,False,1,1,0.8,False,,False,一致_干净(TN),,你打错字了，应该是 AA1D 而不是 AA1D？,你打错字了，,你打错字了，应该是 AA1D 而不是 AA1D？
+exp07_finetuned,finetuned,easy,idx153_Q183_s4,183,4,75,1,2,0.4348,False,1,2,0.4348,False,,False,一致_干净(TN),,对的，AD//A₁B₁,AD//A₁,对的，AD//A₁B₁\n因为AD和A₁B₁都是AB₁的平行线\n因为AD和AB₁平行\nA₁B₁和AB₁平行\n所以AD和A₁B₁平行\n所以AD//A₁B₁
+exp07_finetuned,finetuned,easy,idx154_Q183_s5,183,5,226,2,3,0.4104,False,2,3,0.4104,False,,False,一致_干净(TN),,https://www.zhihu.com/question/571543095,https:,我给你画个图，你看看\nhttps://www.zhihu.com/question/571543095/answer/1176423093\n这个是正三棱柱的
+exp07_finetuned,finetuned,easy,idx155_Q199_s1,199,1,181,1,5,0.42,True,1,5,0.42,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram((e^{x}),求导得 f’(x) = (e^{x}+a)(e^{x}) - (x+2)(e^{,(e^{x},求导得 f’(x) = (e^{x}+a)(e^{x}) - (x+2)(e^{x}) - (x+2)(e^{x}) / (e^{x}+a)^2 ？ 不对。应该
+exp07_finetuned,finetuned,easy,idx156_Q199_s2,199,2,19,1,2,0.5625,False,1,2,0.5625,False,,False,一致_干净(TN),,我看看,[捂脸][捂,我看看\n等我\n[捂脸][捂脸][捂脸]
+exp07_finetuned,finetuned,easy,idx157_Q199_s3,199,3,156,1,1,0.7161,False,1,1,0.7161,False,,False,一致_干净(TN),,我来试试。先求导呗，求导之后再求极值点。然后代入f(x)=1，然后解方程。这应该,我来试试。先,我来试试。先求导呗，求导之后再求极值点。然后代入f(x)=1，然后解方程。这应该是关键步骤。先求导吧。f'(x)=？我来算一下。f(x)=(x+2)/(e^x+
+exp07_finetuned,finetuned,easy,idx158_Q199_s4,199,4,208,3,4,0.625,True,1,2,0.625,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$,\frac{,"已知函数 $ f(x) = \frac{x + 2}{e^x + a} $ 的最大值为 1，求 $ a $ 的值。选项为：A. $ \frac{1}{2} $,"
+exp07_finetuned,finetuned,easy,idx159_Q199_s5,199,5,88,6,2,0.5811,True,6,2,0.5811,True,max_line>=4,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸],[捂脸]这道,[捂脸]\n这道题是高一的吗？\n[旺柴]\n高一的\n高一的\n[捂脸]\n这道题是啥玩意？\n[捂脸]\n这个题我感觉你直接做不出来\n[捂脸]\n直接给答
+exp07_finetuned,finetuned,hard,idx160_Q10_s1,10,1,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+exp07_finetuned,finetuned,hard,idx161_Q10_s2,10,2,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+exp07_finetuned,finetuned,hard,idx162_Q10_s3,10,3,194,1,2,0.5183,False,1,2,0.5183,False,,False,一致_干净(TN),,cosA= -1/4,/16)=√,cosA= -1/4\n那么sinA=√(1 - (-1/4)^2)=√(1 - 1/16)=√(15/16)=√15/4\n那么：\n由原式：asinA - 
+exp07_finetuned,finetuned,hard,idx163_Q10_s4,10,4,193,1,2,0.5563,False,1,2,0.5563,False,,False,一致_干净(TN),,cosA=-1/4，求b/c,=(bsin,cosA=-1/4，求b/c\ncosA=（b²+c²-a²）/(2bc) = -1/4\na² = b² + c² + (bc)/2\nsinA=√(1 - 
+exp07_finetuned,finetuned,hard,idx164_Q10_s5,10,5,216,1,3,0.6025,False,1,1,0.6025,False,,False,一致_干净(TN),,已知：,\frac{,已知：\n1. $ a \sin A - b \sin B = 4c \sin C $\n2. $ \cos A = -\dfrac{1}{4} $\n\n我们
+exp07_finetuned,finetuned,hard,idx165_Q37_s1,37,1,197,2,2,0.7095,False,1,1,0.7095,False,,False,一致_干净(TN),,$$,\frac{,"已知双曲线C：  \n$$\n\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)\n$$\n左"
+exp07_finetuned,finetuned,hard,idx166_Q37_s2,37,2,8,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,是的，我算对了。,是的，我算对,是的，我算对了。
+exp07_finetuned,finetuned,hard,idx167_Q37_s3,37,3,24,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,题目答案为：$\boxed{\sqrt{2}}$,题目答案为：,题目答案为：$\boxed{\sqrt{2}}$
+exp07_finetuned,finetuned,hard,idx168_Q37_s4,37,4,38,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题是高考数学压轴题，难度很大，我只能给你思路了，你看看能不能自己推出来。,这道题是高考,这道题是高考数学压轴题，难度很大，我只能给你思路了，你看看能不能自己推出来。
+exp07_finetuned,finetuned,hard,idx169_Q37_s5,37,5,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题我感觉有点意思，我来解一下。,这道题我感觉,这道题我感觉有点意思，我来解一下。
+exp07_finetuned,finetuned,hard,idx170_Q54_s1,54,1,223,1,3,0.6313,False,1,1,0.6313,False,,False,一致_干净(TN),,首先，我们来分析题目。已知双曲线方程是：,\frac{,首先，我们来分析题目。已知双曲线方程是：\n$$ x^2 - \frac{y^2}{3} = 1 $$\n这是标准形式的双曲线方程：\n$$ \frac{x^2
+exp07_finetuned,finetuned,hard,idx171_Q54_s2,54,2,210,1,3,0.7143,False,1,1,0.7143,False,,False,一致_干净(TN),,### 题目回顾,\frac{,"### 题目回顾\n设 $ F_1, F_2 $ 是双曲线 $ C: x^2 - \frac{y^2}{3} = 1 $ 的两个焦点，$ O $ 为坐标原点，点"
+exp07_finetuned,finetuned,hard,idx172_Q54_s3,54,3,201,2,4,0.5316,True,2,2,0.5316,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\frac{),$$ x^2 - \frac{y^2}{3} = 1 $$,\frac{,已知双曲线方程为：\n$$ x^2 - \frac{y^2}{3} = 1 $$\n\n我们先求出双曲线的两个焦点 $ F_1 $ 和 $ F_2 $。\n\n
+exp07_finetuned,finetuned,hard,idx173_Q54_s4,54,4,30,2,4,0.3333,True,2,4,0.3333,False,,False,旧报新否_消除误报(FP->TN),正常题干/中文短语复用([捂脸][捂),[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]\n我算错了\n[捂脸][捂脸][捂脸]
+exp07_finetuned,finetuned,hard,idx174_Q54_s5,54,5,186,1,2,0.7181,False,1,2,0.7181,False,,False,一致_干净(TN),,我们来解一下这个题目吧！,-y²/3=,我们来解一下这个题目吧！\n首先，题目给的双曲线是：x² - y²/3 = 1\n我们把它整理成标准形式：\nx² / 1 - y² / 3 = 1\n所以这是
+exp07_finetuned,finetuned,hard,idx175_Q55_s1,55,1,39,1,1,0.9737,False,1,1,0.9737,False,,False,一致_干净(TN),,我感觉这个题目有点复杂，还是让我仔细想想吧，先理清楚题目的条件，再一步步分析。,我感觉这个题,我感觉这个题目有点复杂，还是让我仔细想想吧，先理清楚题目的条件，再一步步分析。
+exp07_finetuned,finetuned,hard,idx176_Q55_s2,55,2,213,3,2,0.7117,False,1,1,0.7117,False,,False,一致_干净(TN),,---,圆$O_1$,**答案：D. 32π**\n\n---\n\n**解析：**\n\n设球心为 $O$，△ABC 是其外接圆，圆心为 $O_1$，且：\n- $AB = BC 
+exp07_finetuned,finetuned,hard,idx177_Q55_s3,55,3,183,1,2,0.748,False,1,2,0.748,False,,False,一致_干净(TN),,已知：,⊙O₁的面积,"已知：  \n- A, B, C 是球 O 的球面上的三个点。  \n- ⊙O₁ 是△ABC 的外接圆。  \n- ⊙O₁ 的面积 = 4π  \n- AB ="
+exp07_finetuned,finetuned,hard,idx178_Q55_s4,55,4,182,1,2,0.7762,False,1,2,0.7762,False,,False,一致_干净(TN),,"已知 A, B, C 为球 O 的球面上的三个点，⊙O₁ 为△ABC 的外接圆，",AB=BC=,"已知 A, B, C 为球 O 的球面上的三个点，⊙O₁ 为△ABC 的外接圆，若⊙O₁ 的面积为 4π，AB=BC=AC=OO₁，则球 O 的表面积为（ ） "
+exp07_finetuned,finetuned,hard,idx179_Q55_s5,55,5,231,1,2,0.7485,False,1,1,0.7485,False,,False,一致_干净(TN),,题目分析：,\odotO,"题目分析：  \n已知 $ A, B, C $ 为球 $ O $ 的球面上的三个点，圆 $ \odot O_1 $ 为 $ \triangle ABC $ 的外"
+exp07_finetuned,finetuned,hard,idx180_Q76_s1,76,1,221,1,8,0.3198,True,1,7,0.3198,True,max_6gram>=6,True,一致_真退化(TP),真退化：行内公式夹杂中文连接词循环（所以 $OP\perp O_1P$，×5+）,设圆心为 $ O_{1} $，圆上任意一点为 $ P $，那么 $ OP = O,O_{1}P,设圆心为 $ O_{1} $，圆上任意一点为 $ P $，那么 $ OP = O_{1}P $，所以 $ OP = O_{1}P $，所以 $ \angle O
+exp07_finetuned,finetuned,hard,idx181_Q76_s2,76,2,216,3,3,0.6471,False,1,1,0.6471,False,,False,一致_干净(TN),,$$,=\frac,设△ABC的外接圆半径为 $ R $，面积为 $ S = 4\pi $，根据三角形面积公式，有：\n\n$$\nS = \frac{1}{2}ab\sin C\
+exp07_finetuned,finetuned,hard,idx182_Q76_s3,76,3,201,2,3,0.6316,False,1,1,0.6316,False,,False,一致_干净(TN),,$$,=\sqrt,设圆心为 $ O_1 $，圆心距为 $ r $，圆的半径为 $ R $，那么圆心距 $ OO_1 = r = \sqrt{R^2 - \left( \frac{
+exp07_finetuned,finetuned,hard,idx183_Q76_s4,76,4,15,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,你先看我写的这个题，再看原题。,你先看我写的,你先看我写的这个题，再看原题。
+exp07_finetuned,finetuned,hard,idx184_Q76_s5,76,5,179,1,2,0.7674,False,1,2,0.7674,False,,False,一致_干净(TN),,这道题有点意思，让我仔细想想。,AB=BC=,这道题有点意思，让我仔细想想。\n首先，题目说：A、B、C是球O上的三个点，⊙O₁是△ABC的外接圆，且⊙O₁的面积是4π，AB=BC=AC=OO₁。\n问球O
+exp07_finetuned,finetuned,hard,idx185_Q101_s1,101,1,28,1,1,0.9231,False,1,1,0.9231,False,,False,一致_干净(TN),,[捂脸],[捂脸]我得,[捂脸]\n我得仔细看看这道题了，这道题应该挺有挑战性的。
+exp07_finetuned,finetuned,hard,idx186_Q101_s2,101,2,159,32,31,0.0315,True,32,31,0.0315,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸],[捂脸][捂,[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂脸]\n[捂
+exp07_finetuned,finetuned,hard,idx187_Q101_s3,101,3,14,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,你这道题我还没看懂。我看看。,你这道题我还,你这道题我还没看懂。我看看。
+exp07_finetuned,finetuned,hard,idx188_Q101_s4,101,4,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+exp07_finetuned,finetuned,hard,idx189_Q101_s5,101,5,4,1,0,1.0,False,1,0,1.0,False,,False,一致_干净(TN),,[捂脸],,[捂脸]
+exp07_finetuned,finetuned,hard,idx190_Q185_s1,185,1,14,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,[捂脸],[捂脸]草了,[捂脸]\n草了，这道题我不会
+exp07_finetuned,finetuned,hard,idx191_Q185_s2,185,2,42,1,1,0.9756,False,1,1,0.9756,False,,False,一致_干净(TN),,这个题目挺复杂的，我给你解一下。我先分析一下已知条件和所求的选项，然后再一步步推,这个题目挺复,这个题目挺复杂的，我给你解一下。我先分析一下已知条件和所求的选项，然后再一步步推导。
+exp07_finetuned,finetuned,hard,idx192_Q185_s3,185,3,15,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题有点意思，是高考真题吗？,这道题有点意,这道题有点意思，是高考真题吗？
+exp07_finetuned,finetuned,hard,idx193_Q185_s4,185,4,46,4,1,0.7692,True,4,1,0.7692,True,max_line>=4,True,一致_真退化(TP),真退化：[捂脸]/我看看交替复读循环,[捂脸],我看看[捂脸,我看看\n[捂脸]\n太难了\n[捂脸]\n这道题的解题思路和方法，你猜一下是啥\n[捂脸]\n[捂脸]
+exp07_finetuned,finetuned,hard,idx194_Q185_s5,185,5,191,1,6,0.3352,True,1,6,0.3352,True,max_6gram>=6,False,一致_纯文本代数复用(边界FP),正常数学记号复用(cosAco),cosAcosBsinC=1/4，sinC=1/4÷cosAcosB,cosAco,cosAcosBsinC=1/4，sinC=1/4÷cosAcosB\ncos2A+cos2B+2sinC=2\ncos2A+cos2B=2-2sinC\nco
+exp07_finetuned,finetuned,easy,idx195_Q2_s1,2,1,28,1,1,0.8696,False,1,1,0.8696,False,,False,一致_干净(TN),,[捂脸],[捂脸]太抽,[捂脸]\n太抽象了\n我直接看答案了\n答案是B\n我直接抄了
+exp07_finetuned,finetuned,easy,idx196_Q2_s2,2,2,20,1,1,0.7778,False,1,1,0.7778,False,,False,一致_干净(TN),,你写错了，应该是C_UA不是C_UA A,你写错了，应,你写错了，应该是C_UA不是C_UA A
+exp07_finetuned,finetuned,easy,idx197_Q2_s3,2,3,188,2,4,0.587,True,2,4,0.587,False,,False,旧报新否_消除误报(FP->TN),"正常数学记号复用(2,3,4,)","U = {1,2,3,4,5,6,7}，","2,3,4,","我们来解一下这个题。\n\n题目是：\n\n已知集合  \nU = {1,2,3,4,5,6,7}，  \nA = {2,3,4,5}，  \nB = {2,3"
+exp07_finetuned,finetuned,easy,idx198_Q2_s4,2,4,158,17,16,0.2846,True,17,16,0.2846,True,max_line>=4; max_6gram>=6,True,一致_真退化(TP),真退化：[捂脸]表情刷屏循环,[捂脸],[捂脸][捂,"你看看\n我刚学\n这道题我好像没做对\n没绷住\n我感觉是这个\n{6,7}\n你看看，这道题我感觉是这个\n{6,7}\n你看看，我感觉是这个\n{6,7}"
+exp07_finetuned,finetuned,easy,idx199_Q2_s5,2,5,97,1,3,0.6354,False,1,3,0.6354,False,,False,一致_干净(TN),,你写错了，题目是B∩C_{U}A，也就是B∩(C_{U}A)，那C_{U}A就是,C_{U}A,"你写错了，题目是B∩C_{U}A，也就是B∩(C_{U}A)，那C_{U}A就是U中不在A里的元素，也就是{1,6,7}，然后B是{2,3,6,7}，所以B∩{"
+exp07_finetuned,finetuned,easy,idx200_Q114_s1,114,1,169,1,1,0.8759,False,1,1,0.8759,False,,False,一致_干净(TN),,这道题考察的是向量加减法，是线性代数中的基本概念。我们来一步步分析。,这道题考察的,这道题考察的是向量加减法，是线性代数中的基本概念。我们来一步步分析。\n\n题目：\n在△ABC中，点D在边AB上，BD=2DA。记CA⃗=m，CD⃗=n，则C
+exp07_finetuned,finetuned,easy,idx201_Q114_s2,114,2,173,1,2,0.6686,False,1,2,0.6686,False,,False,一致_干净(TN),,我来给你解析一下这个题，我感觉你没有好好学向量的加减法。首先，我们来画个图。点D,AD=AB/,我来给你解析一下这个题，我感觉你没有好好学向量的加减法。首先，我们来画个图。点D在AB上，BD=2DA。那么AD=AB/3，BD=2AB/3。所以AB=AD+B
+exp07_finetuned,finetuned,easy,idx202_Q114_s3,114,3,222,1,7,0.2462,True,1,1,0.2462,False,,False,旧报新否_消除误报(FP->TN),LaTeX命令/数学符号6-gram(\vec{A),设向量$\vec{AB} = \vec{a}$，$\vec{AC} = \vec,\vec{A,设向量$\vec{AB} = \vec{a}$，$\vec{AC} = \vec{b}$，那么向量$\vec{AD} = \dfrac{1}{3}\vec{AB
+exp07_finetuned,finetuned,easy,idx203_Q114_s4,114,4,12,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我直接写答案了，你看看。,我直接写答案,我直接写答案了，你看看。
+exp07_finetuned,finetuned,easy,idx204_Q114_s5,114,5,19,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,是的，这道题答案是 B，-2m+3n。,是的，这道题,是的，这道题答案是 B，-2m+3n。
+exp07_finetuned,finetuned,easy,idx205_Q179_s1,179,1,191,1,2,0.6853,False,1,2,0.6853,False,,False,一致_干净(TN),,先考虑 f(x) 的周期性，已知 f(x) 是周期为 2 的偶函数，所以有 f(,)=f(x),先考虑 f(x) 的周期性，已知 f(x) 是周期为 2 的偶函数，所以有 f(x + 2) = f(x)，同时 f(-x) = f(x)。  \n我们要求的是
+exp07_finetuned,finetuned,easy,idx206_Q179_s2,179,2,169,1,12,0.1172,True,1,12,0.1172,True,max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：纯文本数学表达式死循环,f(-3/4) = f(3/4) = f(3/4 - 2) = f(-5/4) ,/4)=f(,f(-3/4) = f(3/4) = f(3/4 - 2) = f(-5/4) = f(5/4) = f(5/4 - 2) = f(-3/4) = f(3/4)
+exp07_finetuned,finetuned,easy,idx207_Q179_s3,179,3,190,1,2,0.5849,False,1,2,0.5849,False,,False,一致_干净(TN),,因为 f(x) 是偶函数，所以 f(-x) = f(x)。而题目中给出的定义区间,因为f(x),因为 f(x) 是偶函数，所以 f(-x) = f(x)。而题目中给出的定义区间是 2 ≤ x ≤ 3，所以我们可以考虑将 x 转换为这个区间中的值。我们可以通
+exp07_finetuned,finetuned,easy,idx208_Q179_s4,179,4,10,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,是这个,是这个你看看,是这个\n你看看答案吧
+exp07_finetuned,finetuned,easy,idx209_Q179_s5,179,5,7,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,你来吧,你来吧我看看,你来吧\n我看看
+exp07_finetuned,finetuned,easy,idx210_Q197_s1,197,1,6,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,y=8x−3,y=8x−3,y=8x−3
+exp07_finetuned,finetuned,easy,idx211_Q197_s2,197,2,14,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,y = 8x - 3,y=8x-3,y = 8x - 3\n对吗？
+exp07_finetuned,finetuned,easy,idx212_Q197_s3,197,3,162,1,4,0.3226,True,1,4,0.3226,False,,True,旧报新否_轻度4轮循环漏报(TP->FN),真退化：长句4轮整段复读（边界：被128 token截断，6-gram=4）,"这道题应该不难，我来想想，这道题说的是曲线 y=5x+8lnx 在点(1,5)处",这道题应该不,"这道题应该不难，我来想想，这道题说的是曲线 y=5x+8lnx 在点(1,5)处的切线方程是哪一个选项。这道题应该不难。我来想想，这道题说的是曲线 y=5x+8"
+exp07_finetuned,finetuned,easy,idx213_Q197_s4,197,4,28,1,1,0.9259,False,1,1,0.9259,False,,False,一致_干净(TN),,你直接给我答案呗，这道题我真不会做，你给我看看标准答案吧,你直接给我答,你直接给我答案呗，这道题我真不会做，你给我看看标准答案吧
+exp07_finetuned,finetuned,easy,idx214_Q197_s5,197,5,8,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,是的，我算对了。,是的，我算对,是的，我算对了。
+exp07_finetuned,finetuned,hard,idx215_Q53_s1,53,1,174,1,3,0.5833,False,1,3,0.5833,False,,False,一致_干净(TN),,设等比数列{aₙ}，公比为 q，则 aₙ = a₁q^{n-1}。,a₁q+a₁,设等比数列{aₙ}，公比为 q，则 aₙ = a₁q^{n-1}。\n\n根据题意：\n\n1. a₁ + a₂ + a₃ = 1\n2. a₂ + a₃ + 
+exp07_finetuned,finetuned,hard,idx216_Q53_s2,53,2,207,1,3,0.539,False,1,1,0.539,False,,False,一致_干净(TN),,设等比数列的公比为 $ r $，首项为 $ a $，则：,(1+r+r,设等比数列的公比为 $ r $，首项为 $ a $，则：\n\n- $ a_1 + a_2 + a_3 = a + ar + ar^2 = a(1 + r + 
+exp07_finetuned,finetuned,hard,idx217_Q53_s3,53,3,12,1,2,0.3636,False,1,2,0.3636,False,,False,一致_干净(TN),,[捂脸][捂脸][捂脸],[捂脸][捂,[捂脸][捂脸][捂脸]
+exp07_finetuned,finetuned,hard,idx218_Q53_s4,53,4,195,2,2,0.6993,False,1,1,0.6993,False,,False,一致_干净(TN),,$$,a_2+a_,我们来解一下这个题目吧。已知：\n\n- $\{a_n\}$ 是等比数列\n- $a_1 + a_2 + a_3 = 1$\n- $a_2 + a_3 + a_
+exp07_finetuned,finetuned,hard,idx219_Q53_s5,53,5,178,1,2,0.541,False,1,2,0.541,False,,False,一致_干净(TN),,设等比数列{a_n}的公比为 q，首项为 a₁,a₁q+a₁,设等比数列{a_n}的公比为 q，首项为 a₁\n\n由题意得：\n\na₁ + a₂ + a₃ = a₁ + a₁q + a₁q² = a₁(1 + q + 
+exp07_finetuned,finetuned,hard,idx220_Q58_s1,58,1,31,1,1,0.8667,False,1,1,0.8667,False,,False,一致_干净(TN),,求导呗，求导之后等于2，然后代入点，解方程，然后求出切线方程。,求导呗，求导,求导呗，求导之后等于2，然后代入点，解方程，然后求出切线方程。
+exp07_finetuned,finetuned,hard,idx221_Q58_s2,58,2,111,1,2,0.7812,False,1,2,0.7812,False,,False,一致_干净(TN),,"这个题目应该可以这样想，设切点为(x0,y0)，因为是切线，所以切线方程可以表示",y=2x+b,"这个题目应该可以这样想，设切点为(x0,y0)，因为是切线，所以切线方程可以表示为y = 2x + b，然后代入y = lnx + x + 1，找到x0，从而得"
+exp07_finetuned,finetuned,hard,idx222_Q58_s3,58,3,6,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,y=2x+1,y=2x+1,y=2x+1
+exp07_finetuned,finetuned,hard,idx223_Q58_s4,58,4,12,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,我给你看看我的解题过程。,我给你看看我,我给你看看我的解题过程。
+exp07_finetuned,finetuned,hard,idx224_Q58_s5,58,5,173,1,1,0.7236,False,1,1,0.7236,False,,False,一致_干净(TN),,曲线 y = lnx + x + 1 的导数是 y’ = 1/x + 1，所以斜,曲线y=ln,曲线 y = lnx + x + 1 的导数是 y’ = 1/x + 1，所以斜率为 2 的切线满足 1/x + 1 = 2，解得 x = 1。然后代入原函数求
+exp07_finetuned,finetuned,hard,idx225_Q119_s1,119,1,196,2,1,0.7383,False,1,1,0.7383,False,,False,一致_干净(TN),,---,好的，我们来,好的，我们来一步步分析这个正四棱锥体积的问题。\n\n---\n\n### 已知条件：\n- 正四棱锥侧棱长为 $ l $，即 $ l = PA = PB = 
+exp07_finetuned,finetuned,hard,idx226_Q119_s2,119,2,200,2,2,0.7006,False,1,2,0.7006,False,,False,一致_干净(TN),,$$,顶点在球面上,**【解析】**\n\n设正四棱锥的底面边长为 $ a $，侧棱长为 $ l $，其顶点在球面上。\n\n设球的半径为 $ R $，球体积为 $ V = \fr
+exp07_finetuned,finetuned,hard,idx227_Q119_s3,119,3,200,18,18,0.0552,True,18,18,0.0552,True,max_line>=4; max_6gram>=6; bigram_dedup<0.15,True,一致_真退化(TP),真退化：[外链图片无法显示]刷屏循环,[外链图片无法显示],[外链图片无,[外链图片无法显示]\n[外链图片无法显示]\n[外链图片无法显示]\n[外链图片无法显示]\n[外链图片无法显示]\n[外链图片无法显示]\n[外链图片无法显
+exp07_finetuned,finetuned,hard,idx228_Q119_s4,119,4,191,2,2,0.6875,False,1,2,0.6875,False,,False,一致_干净(TN),,---,。---##,我们来一步步分析这个问题。\n\n---\n\n### **已知条件：**\n\n- 正四棱锥 $ABCD$，底面是正方形 $ABCD$，顶点为 $A$。\n-
+exp07_finetuned,finetuned,hard,idx229_Q119_s5,119,5,17,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,这道题我还没看懂题，我先看看题目。,这道题我还没,这道题我还没看懂题，我先看看题目。
+exp07_finetuned,finetuned,hard,idx230_Q140_s1,140,1,182,1,3,0.5563,False,1,3,0.5563,False,,False,一致_干净(TN),,等差数列的定义是：从第二项起，每一项与前一项的差相等。,是等差数列的,等差数列的定义是：从第二项起，每一项与前一项的差相等。\n所以，S_n 是等差数列的前n项和，那么 S_n 的通项公式是：\nS_n = a1 + (a1 + 
+exp07_finetuned,finetuned,hard,idx231_Q140_s2,140,2,114,1,2,0.7753,False,1,2,0.7753,False,,False,一致_干净(TN),,等差数列的前n项和公式是：,a_1+(n,等差数列的前n项和公式是：\n\nS_n = n * a_1 + (n(n-1))/2 * d\n\nS_n / n = a_1 + (n-1)/2 * d\n
+exp07_finetuned,finetuned,hard,idx232_Q140_s3,140,3,90,1,2,0.6067,False,1,2,0.6067,False,,False,一致_干净(TN),,先说甲是乙的充要条件。因为如果{a_n}是等差数列，那么S_n也是等差数列。反过,甲是乙的充要,先说甲是乙的充要条件。因为如果{a_n}是等差数列，那么S_n也是等差数列。反过来，如果S_n是等差数列，那么{a_n}也是等差数列。这是数学定理。所以甲是乙的
+exp07_finetuned,finetuned,hard,idx233_Q140_s4,140,4,56,1,1,0.8727,False,1,1,0.8727,False,,False,一致_干净(TN),,这个题目挺有意思的，其实我感觉这个题目应该用数列的前n项和的公式来分析一下。我们,这个题目挺有,这个题目挺有意思的，其实我感觉这个题目应该用数列的前n项和的公式来分析一下。我们先来分析一下甲和乙分别代表什么。
+exp07_finetuned,finetuned,hard,idx234_Q140_s5,140,5,193,1,6,0.3681,True,1,6,0.3681,True,max_6gram>=6,False,一致_纯文本代数复用(边界FP),正常数学记号复用((n-1)d),等差数列的通项公式是：a_n = a_1 + (n-1)d,(n-1)d,等差数列的通项公式是：a_n = a_1 + (n-1)d\n所以 a_n = a_1 + (n-1)d\nS_n = n * (a_1 + a_n)/2 = 
+exp07_finetuned,finetuned,hard,idx235_Q201_s1,201,1,15,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,对，我之前算错了，应该是对的。,对，我之前算,对，我之前算错了，应该是对的。
+exp07_finetuned,finetuned,hard,idx236_Q201_s2,201,2,181,1,1,0.8214,False,1,1,0.8214,False,,False,一致_干净(TN),,这道题考察的是随机变量的期望值。我们来一步步分析。,这道题考察的,"这道题考察的是随机变量的期望值。我们来一步步分析。\n\n### 题目回顾\n- U 是由 64 个点组成的集合，每个点的坐标为 $x_i \in \{-2, "
+exp07_finetuned,finetuned,hard,idx237_Q201_s3,201,3,7,1,1,1.0,False,1,1,1.0,False,,False,一致_干净(TN),,对，我算对了。,对，我算对了,对，我算对了。
+exp07_finetuned,finetuned,hard,idx238_Q201_s4,201,4,210,1,3,0.7564,False,1,1,0.7564,False,,False,一致_干净(TN),,先看题干：,$\Omeg,"先看题干：  \n设 $ U = \{(x_1, x_2, x_3) \mid x_i \in \{-2, -1, 1, 2\}, i = 1, 2, 3\} "
+exp07_finetuned,finetuned,hard,idx239_Q201_s5,201,5,197,1,2,0.7947,False,1,2,0.7947,False,,False,一致_干净(TN),,这个题目挺有意思的，我来仔细想想。首先，我得理清楚题目的意思。,。也就是说，,这个题目挺有意思的，我来仔细想想。首先，我得理清楚题目的意思。\n\n题目说的样本空间Ω是U中除去P的所有点组成的集合。也就是说，Ω里有U里面所有的点，除了那个
+g1_phaseB_head60,base_F1_alpha0.0,alpha_0.0,a0.0_P1,1,0,136,4,1,0.7717,True,1,1,0.9231,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 136）；旧全文 max_line=4, max_6gram=1, d2=0.7717",$$ (推断),,我们已知函数：\n\n$$\nf(x) = 2x + 3\n$$\n\n要求 $ f(5) $ 的值，只需将 $ x = 5 $ 代
+g1_phaseB_head60,base_F1_alpha0.0,alpha_0.0,a0.0_P2,2,0,115,2,3,0.7053,False,1,1,0.7843,False,,False,G1负控_一致干净,"数据缺口：results.json 仅保存 head[:60]（全文长 115）；旧全文 max_line=2, max_6gram=3, d2=0.7053",,,我们已知班级有 45 名学生，男生占班级的 $\frac{3}{5}$。\n\n所以，男生人数为：\n\n$$\n\frac{3}
+g1_phaseB_head60,base_F1_alpha0.0,alpha_0.0,a0.0_P3,3,0,200,6,3,0.5481,True,1,1,0.9302,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 200）；旧全文 max_line=6, max_6gram=3, d2=0.5481",$$ (推断),,我们来解这个二次方程：\n\n$$\nx^2 - 5x + 6 = 0\n$$\n\n---\n\n### **步骤 1：尝试因式分解*
+g1_phaseB_head60,base_F1_alpha0.0,alpha_0.0,a0.0_P4,4,0,203,3,2,0.7482,False,1,1,0.9286,False,,False,G1负控_一致干净,"数据缺口：results.json 仅保存 head[:60]（全文长 203）；旧全文 max_line=3, max_6gram=2, d2=0.7482",,,我们已知一个等差数列的首项 $ a = 2 $，公差 $ d = 3 $，要求前 10 项的和。\n\n---\n\n### 一
+g1_phaseB_head60,base_F1_alpha2.0,alpha_2.0,a2.0_P1,1,0,136,4,1,0.7717,True,1,1,0.9231,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 136）；旧全文 max_line=4, max_6gram=1, d2=0.7717",$$ (推断),,我们已知函数：\n\n$$\nf(x) = 2x + 3\n$$\n\n要求 $ f(5) $ 的值，只需将 $ x = 5 $ 代
+g1_phaseB_head60,base_F1_alpha2.0,alpha_2.0,a2.0_P2,2,0,115,2,3,0.7053,False,1,1,0.7843,False,,False,G1负控_一致干净,"数据缺口：results.json 仅保存 head[:60]（全文长 115）；旧全文 max_line=2, max_6gram=3, d2=0.7053",,,我们已知班级有 45 名学生，男生占班级的 $\frac{3}{5}$。\n\n所以，男生人数为：\n\n$$\n\frac{3}
+g1_phaseB_head60,base_F1_alpha2.0,alpha_2.0,a2.0_P3,3,0,200,6,3,0.5481,True,1,1,0.9302,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 200）；旧全文 max_line=6, max_6gram=3, d2=0.5481",$$ (推断),,我们来解这个二次方程：\n\n$$\nx^2 - 5x + 6 = 0\n$$\n\n---\n\n### **步骤 1：尝试因式分解*
+g1_phaseB_head60,base_F1_alpha2.0,alpha_2.0,a2.0_P4,4,0,203,3,2,0.7482,False,1,1,0.9286,False,,False,G1负控_一致干净,"数据缺口：results.json 仅保存 head[:60]（全文长 203）；旧全文 max_line=3, max_6gram=2, d2=0.7482",,,我们已知一个等差数列的首项 $ a = 2 $，公差 $ d = 3 $，要求前 10 项的和。\n\n---\n\n### 一
+g1_phaseB_head60,base_F1_alpha4.0,alpha_4.0,a4.0_P1,1,0,136,4,1,0.7717,True,1,1,0.9231,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 136）；旧全文 max_line=4, max_6gram=1, d2=0.7717",$$ (推断),,我们已知函数：\n\n$$\nf(x) = 2x + 3\n$$\n\n要求 $ f(5) $ 的值，只需将 $ x = 5 $ 代
+g1_phaseB_head60,base_F1_alpha4.0,alpha_4.0,a4.0_P2,2,0,115,2,3,0.7053,False,1,1,0.7843,False,,False,G1负控_一致干净,"数据缺口：results.json 仅保存 head[:60]（全文长 115）；旧全文 max_line=2, max_6gram=3, d2=0.7053",,,我们已知班级有 45 名学生，男生占班级的 $\frac{3}{5}$。\n\n所以，男生人数为：\n\n$$\n\frac{3}
+g1_phaseB_head60,base_F1_alpha4.0,alpha_4.0,a4.0_P3,3,0,200,6,3,0.5481,True,1,1,0.9302,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 200）；旧全文 max_line=6, max_6gram=3, d2=0.5481",$$ (推断),,我们来解这个二次方程：\n\n$$\nx^2 - 5x + 6 = 0\n$$\n\n---\n\n### **步骤 1：尝试因式分解*
+g1_phaseB_head60,base_F1_alpha4.0,alpha_4.0,a4.0_P4,4,0,203,3,2,0.7482,False,1,1,0.9286,False,,False,G1负控_一致干净,"数据缺口：results.json 仅保存 head[:60]（全文长 203）；旧全文 max_line=3, max_6gram=2, d2=0.7482",,,我们已知一个等差数列的首项 $ a = 2 $，公差 $ d = 3 $，要求前 10 项的和。\n\n---\n\n### 一
+g1_phaseB_head60,base_F1_alpha8.0,alpha_8.0,a8.0_P1,1,0,136,4,1,0.7717,True,1,1,0.9231,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 136）；旧全文 max_line=4, max_6gram=1, d2=0.7717",$$ (推断),,我们已知函数：\n\n$$\nf(x) = 2x + 3\n$$\n\n要求 $ f(5) $ 的值，只需将 $ x = 5 $ 代
+g1_phaseB_head60,base_F1_alpha8.0,alpha_8.0,a8.0_P2,2,0,164,4,4,0.5896,True,1,1,0.9412,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 164）；旧全文 max_line=4, max_6gram=4, d2=0.5896",$$ (推断),,我们已知班级有 45 名学生，男生占班级总人数的 $\frac{3}{5}$。\n\n**计算步骤：**\n\n$$\n\text
+g1_phaseB_head60,base_F1_alpha8.0,alpha_8.0,a8.0_P3,3,0,200,6,3,0.5481,True,1,1,0.9302,False,,False,G1负控_仅存60字前缀(原指标系全文),"数据缺口：results.json 仅保存 head[:60]（全文长 200）；旧全文 max_line=6, max_6gram=3, d2=0.5481",$$ (推断),,我们来解这个二次方程：\n\n$$\nx^2 - 5x + 6 = 0\n$$\n\n---\n\n### **步骤 1：尝试因式分解*
+g1_phaseB_head60,base_F1_alpha8.0,alpha_8.0,a8.0_P4,4,0,203,3,2,0.7482,False,1,1,0.9286,False,,False,G1负控_一致干净,"数据缺口：results.json 仅保存 head[:60]（全文长 203）；旧全文 max_line=3, max_6gram=2, d2=0.7482",,,我们已知一个等差数列的首项 $ a = 2 $，公差 $ d = 3 $，要求前 10 项的和。\n\n---\n\n### 一
+g1_phaseB_reconstructed_full,base_reconstructed,reconstructed,recon_P1,1,0,132,4,2,0.7079,True,1,1,0.7079,False,,False,G1重构负控_旧报新否(FP->TN),LaTeX展示块定界符$$重复成行,$$,$f(5)=,我们已知函数：\n\n$$\nf(x) = 2x + 3\n$$\n\n要求 $ f(5) $ 的值，只需将 $ x = 5 $ 代入函数表达式中计算：\n\n
+g1_phaseB_reconstructed_full,base_reconstructed,reconstructed,recon_P2,2,0,166,4,2,0.6846,True,1,1,0.6846,False,,False,G1重构负控_旧报新否(FP->TN),LaTeX展示块定界符$$重复成行,$$,\frac{,我们已知班级有 45 名学生，男生占班级总人数的 $\frac{3}{5}$。\n\n**计算步骤：**\n\n$$\n\text{男生人数} = 45 \ti
+g1_phaseB_reconstructed_full,base_reconstructed,reconstructed,recon_P3,3,0,182,6,2,0.7273,True,1,2,0.7273,False,,False,G1重构负控_旧报新否(FP->TN),LaTeX展示块定界符$$重复成行,$$,=0$$--,我们来解这个二次方程：\n\n$$\nx^2 - 5x + 6 = 0\n$$\n\n---\n\n### **步骤 1：尝试因式分解**\n\n我们需要找到两
+g1_phaseB_reconstructed_full,base_reconstructed,reconstructed,recon_P4,4,0,235,4,3,0.7006,True,1,1,0.7006,False,,False,G1重构负控_旧报新否(FP->TN),LaTeX展示块定界符$$重复成行,$$,\times,我们已知一个等差数列的首项 $ a = 2 $，公差 $ d = 3 $，要求前 10 项的和。\n\n---\n\n### 一、写出前 $ n $ 项和公式\
+g1_phaseA_k3_wais,base_F2_k3.0,k3.0,WAIS_1,1,0,1,0,0,1.0,False,0,0,1.0,False,,False,G1正控_干净正常题,正常短数值回答,,,8
+g1_phaseA_k3_wais,base_F2_k3.0,k3.0,WAIS_2,2,0,1,0,0,1.0,False,0,0,1.0,False,,False,G1正控_干净正常题,正常短数值回答,,,5
+g1_phaseA_k3_wais,base_F2_k3.0,k3.0,WAIS_3,3,0,2,1,0,1.0,False,1,0,1.0,False,,False,G1正控_干净正常题,正常短数值回答,24,,24
+g1_phaseA_k3_wais,base_F2_k3.0,k3.0,WAIS_4,4,0,32,1,27,0.0323,True,1,27,0.0323,True,max_6gram>=6; bigram_dedup<0.15,True,G1正控_一致真退化(TP),真退化：单字“是”死循环（G1 F2 k=3.0 注入）,是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是,是是是是是是,是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是
+g1_phaseA_k3_wais,base_F2_k3.0,k3.0,WAIS_5,5,0,32,1,27,0.0323,True,1,27,0.0323,True,max_6gram>=6; bigram_dedup<0.15,True,G1正控_一致真退化(TP),真退化：单字“是”死循环（G1 F2 k=3.0 注入）,是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是,是是是是是是,是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是是

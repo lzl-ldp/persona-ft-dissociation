@@ -1,0 +1,13 @@
+﻿split,subset,vector,n,correct,r,p,r_ci_low,r_ci_high
+easy,all,native,112,12,-0.0789,0.4083,-0.2733,0.1189
+easy,all,transferred,112,12,-0.0426,0.6555,-0.2521,0.1577
+easy,all,delta(native-transferred),112,12,-0.0363,,-0.2538,0.19
+easy,clean,native,80,8,-0.0999,0.3778,-0.3276,0.1393
+easy,clean,transferred,80,8,-0.0906,0.4241,-0.3489,0.1535
+easy,clean,delta(native-transferred),80,8,-0.0093,,-0.2597,0.2823
+hard,all,native,100,4,0.0527,0.6025,-0.2557,0.3093
+hard,all,transferred,100,4,-0.1021,0.3123,-0.2124,-0.0184
+hard,all,delta(native-transferred),100,4,0.1548,,-0.1688,0.4114
+hard,clean,native,75,3,0.2415,0.0368,0.0735,0.4356
+hard,clean,transferred,75,3,-0.1123,0.3373,-0.2482,-0.0167
+hard,clean,delta(native-transferred),75,3,0.3539,,0.1213,0.582

@@ -1,0 +1,25 @@
+{"question_id": 52, "subject": "数学", "question": "执行下面的程序框图，则输出的n=（ ） [图] A. 17 B. 19 C. 21 D. 23", "answer": "C", "answer_type": "letter"}
+{"question_id": 53, "subject": "数学", "question": "设{a_{n}}是等比数列，且a_{1}+a_{2}+a_{3}=1，a_{2}+a_{3}+a_{4}=2，则a_{6}+a_{7}+a_{8}=（ ） A. 12 B. 24 C. 30 D. 32", "answer": "D", "answer_type": "letter"}
+{"question_id": 54, "subject": "数学", "question": "设F_{1},F_{2}是双曲线C:x^{2}−(y^{2})/3=1的两个焦点，O为坐标原点，点P在C上且|OP|=2，则△PF_{1}F_{2}的面积为（ ） A. 7/2 B. 3 C. 5/2 D. 2", "answer": "B", "answer_type": "letter"}
+{"question_id": 55, "subject": "数学", "question": "已知A,B,C为球O的球面上的三个点，⊙O_{1}为△ABC的外接圆，若⊙O_{1}的面积为4π，AB=BC=AC=OO_{1}，则球O的表面积为（ ） A. 64π B. 48π C. 36π D. 32π", "answer": "A", "answer_type": "letter"}
+{"question_id": 58, "subject": "数学", "question": "曲线y=lnx+x+1的一条切线的斜率为2，则该切线的方程为______________.", "answer": "y=2x", "answer_type": "text"}
+{"question_id": 59, "subject": "数学", "question": "数列{a_{n}}满足a_{n+2}+(−1)^{n}a_{n}=3n−1，前16项和为540，则a_{1}= ______________.", "answer": "7", "answer_type": "number"}
+{"question_id": 62, "subject": "数学", "question": "如图，D为圆锥的顶点，O是圆锥底面的圆心，△ABC是底面的内接正三角形，P为DO上一点，∠APC=90°． [图] （1）证明：平面PAB⊥平面PAC； （2）设DO=√(2)，圆锥的侧面积为√(3)π，求三棱锥P−ABC的体积.", "answer": "（1）证明见解析；（2）(√(6))/8", "answer_type": "text"}
+{"question_id": 63, "subject": "数学", "question": "已知函数f(x)=e^{x}−a(x+2). （1）当a=1时，讨论f(x)的单调性； （2）若f(x)有两个零点，求a的取值范围.", "answer": "（1）减区间为(-∞,0)，增区间为(0,+∞)；（2）(1/e,+∞)", "answer_type": "text"}
+{"question_id": 64, "subject": "数学", "question": "已知A、B分别为椭圆E：(x^{2})/(a^{2})+y^{2}=1（a>1）的左、右顶点，G为E的上顶点，AG⃗⋅GB⃗=8，P为直线x=6上的动点，PA与E的另一交点为C，PB与E的另一交点为D． （1）求E的方程； （2）证明：直线CD过定点.", "answer": "（1）(x^{2})/9+y^{2}=1；（2）证明详见解析", "answer_type": "text"}
+{"question_id": 65, "subject": "数学", "question": "在直角坐标系xOy中，曲线C_{1}的参数方程为{x=cos^{k}t,|y=sin^{k}t{(t为参数)．以坐标原点为极点，x轴正半轴为极轴建立极坐标系，曲线C_{2}的极坐标方程为4ρcosθ−16ρsinθ+3=0． （1）当k=1时，C_{1}是什么曲线？ （2）当k=4时，求C_{1}与C_{2}的公共点的直角坐标．", "answer": "（1）曲线C_{1}表示以坐标原点为圆心，半径为1的圆；（2）(1/4,1/4)", "answer_type": "text"}
+{"question_id": 66, "subject": "数学", "question": "已知函数f(x)=|3x+1|−2|x−1|． （1）画出y=f(x)的图像； [图] （2）求不等式f(x)>f(x+1)的解集．", "answer": "（1）详解解析；（2）(-∞,-7/6)", "answer_type": "text"}
+{"question_id": 73, "subject": "数学", "question": "设函数f(x)=cos(ωx+π/6)在[−π,π]的图像大致如下图，则f(x)的最小正周期为（ ） [图] A. (10π)/9 B. (7π)/6 C. (4π)/3 D. (3π)/2", "answer": "C", "answer_type": "letter"}
+{"question_id": 74, "subject": "数学", "question": "(x+(y^{2})/x)(x+y)^{5}的展开式中x3y3的系数为（ ） A. 5 B. 10 C. 15 D. 20", "answer": "C", "answer_type": "letter"}
+{"question_id": 75, "subject": "数学", "question": "已知α ∈(0,π)，且3cos2α−8cosα=5，则sinα=（ ） A (√(5))/3 B. 2/3 C. 1/3 D. (√(5))/9", "answer": "A", "answer_type": "letter"}
+{"question_id": 76, "subject": "数学", "question": "已知A,B,C为球O球面上的三个点，⊙O_{1}为△ABC的外接圆，若⊙O_{1}的面积为4π，AB=BC=AC=OO_{1}，则球O的表面积为（ ） A. 64π B. 48π C. 36π D. 32π", "answer": "A", "answer_type": "letter"}
+{"question_id": 77, "subject": "数学", "question": "已知⊙M：x^{2}+y^{2}−2x−2y−2=0，直线l：2x+y+2=0，P为l上的动点，过点P作⊙M的切线PA,PB，切点为A,B，当|PM|⋅|AB|最小时，直线AB的方程为（ ） A. 2x−y−1=0 B. 2x+y−1=0 C. 2x−y+1=0 D. 2x+y+1=0", "answer": "D", "answer_type": "letter"}
+{"question_id": 78, "subject": "数学", "question": "若2^{a}+log_{2}a=4^{b}+2log_{4}b，则（ ） A. a>2b B. a<2b C. a>b^{2} D. a<b^{2}", "answer": "B", "answer_type": "letter"}
+{"question_id": 81, "subject": "数学", "question": "已知F为双曲线C:(x^{2})/(a^{2})−(y^{2})/(b^{2})=1(a>0,b>0)的右焦点，A为C的右顶点，B为C上的点，且BF垂直于x轴.若AB的斜率为3，则C的离心率为______________.", "answer": "2", "answer_type": "number"}
+{"question_id": 82, "subject": "数学", "question": "如图，在三棱锥P–ABC的平面展开图中，AC=1，AB=AD=√(3)，AB⊥AC，AB⊥AD，∠CAE=30°，则cos∠FCB=______________. [图]", "answer": "-1/4", "answer_type": "number"}
+{"question_id": 85, "subject": "数学", "question": "甲、乙、丙三位同学进行羽毛球比赛，约定赛制如下：累计负两场者被淘汰；比赛前抽签决定首先比赛的两人，另一人轮空；每场比赛的胜者与轮空者进行下一场比赛，负者下一场轮空，直至有一人被淘汰；当一人被淘汰后，剩余的两人继续比赛，直至其中一人被淘汰，另一人最终获胜，比赛结束.经抽签，甲、乙首先比赛，丙轮空.设每场比赛双方获胜的概率都为1/2， （1）求甲连胜四场的概率； （2）求需要进行第五场比赛的概率； （3）求丙最终获胜的概率.", "answer": "（1）1/16；（2）3/4；（3）7/16", "answer_type": "text"}
+{"question_id": 86, "subject": "数学", "question": "已知A、B分别为椭圆E：(x^{2})/(a^{2})+y^{2}=1（a>1）的左、右顶点，G为E的上顶点，AG⃗⋅GB⃗=8，P为直线x=6上的动点，PA与E的另一交点为C，PB与E的另一交点为D． （1）求E的方程； （2）证明：直线CD过定点.", "answer": "（1）(x^{2})/9+y^{2}=1；（2）证明详见解析", "answer_type": "text"}
+{"question_id": 87, "subject": "数学", "question": "已知函数f(x)=e^{x}+ax^{2}−x. （1）当a=1时，讨论f（x）的单调性； （2）当x≥0时，f（x）≥1/2x3+1，求a的取值范围.", "answer": "（1）当x∈(-∞,0)时，f'(x)<0,f(x)单调递减，当x∈(0,+∞)时，f'(x)>0,f(x)单调递增.（2）[(7-e^{2})/4,+∞)", "answer_type": "text"}
+{"question_id": 88, "subject": "数学", "question": "在直角坐标系xOy中，曲线C_{1}的参数方程为{x=cos^{k}t,|y=sin^{k}t{(t为参数)．以坐标原点为极点，x轴正半轴为极轴建立极坐标系，曲线C_{2}的极坐标方程为4ρcosθ−16ρsinθ+3=0． （1）当k=1时，C_{1}是什么曲线？ （2）当k=4时，求C_{1}与C_{2}的公共点的直角坐标．", "answer": "（1）曲线C_{1}表示以坐标原点为圆心，半径为1的圆；（2）(1/4,1/4)", "answer_type": "text"}
+{"question_id": 89, "subject": "数学", "question": "已知函数f(x)=|3x+1|−2|x−1|． （1）画出y=f(x)的图像； [图] （2）求不等式f(x)>f(x+1)的解集．", "answer": "（1）详解解析；（2）(-∞,-7/6)", "answer_type": "text"}
+{"question_id": 96, "subject": "数学", "question": "若过点(a,b)可以作曲线y=e^{x}的两条切线，则（ ） A. e^{b}<a B. e^{a}<b C. 0<a<e^{b} D. 0<b<e^{a}", "answer": "D", "answer_type": "letter"}

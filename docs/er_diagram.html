@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校报论文2.0 · 六组实验 ER 图（输入 / 流程 / 输出）</title>
+<style>
+  :root{
+    --purple:#6d5bd0; --amber:#d97706; --blue:#2563eb; --pink:#db2777;
+    --teal:#0d9488; --slate:#475569; --green:#059669; --violet:#7c3aed;
+    --e1:#0ea5e9; --e2:#8b5cf6; --e3:#10b981; --e4:#ef4444; --e5:#f59e0b; --e6:#6366f1;
+    --ink:#1e293b; --line:#e2e8f0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#f1f5f9;color:var(--ink);
+       font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;}
+  header{background:#0f172a;color:#e2e8f0;padding:14px 22px;position:sticky;top:0;z-index:50;
+         box-shadow:0 2px 8px rgba(0,0,0,.25);}
+  header h1{margin:0;font-size:18px;font-weight:700;letter-spacing:.5px}
+  header .sub{font-size:12px;color:#94a3b8;margin-top:3px}
+  .toolbar{position:absolute;right:18px;top:12px;display:flex;gap:6px;align-items:center}
+  .toolbar button{background:#1e293b;color:#cbd5e1;border:1px solid #334155;border-radius:6px;
+                  padding:4px 10px;font-size:12px;cursor:pointer}
+  .toolbar button:hover{background:#334155;color:#fff}
+  .toolbar .pct{font-size:12px;color:#94a3b8;min-width:44px;text-align:center}
+  .hintbar{background:#e0e7ff;color:#3730a3;font-size:12px;padding:5px 22px;border-bottom:1px solid #c7d2fe}
+  #viewport{overflow:auto;height:calc(100vh - 96px);}
+  #board{position:relative;width:1560px;padding:18px 20px 40px;transform-origin:0 0;}
+  #edges{position:absolute;left:0;top:0;z-index:0;pointer-events:none}
+  section{position:relative;z-index:1}
+  section h2{font-size:15px;margin:0 0 10px;color:#0f172a;border-left:5px solid #4f46e5;padding-left:9px}
+  #sec-exp{margin-top:175px}
+  #sec-sum{margin-top:120px}
+  .grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:30px 24px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:95px 30px}
+  .sumrow{display:grid;grid-template-columns:330px 1fr;gap:48px}
+
+  .node{background:#fff;border:1px solid var(--line);border-radius:10px;
+        box-shadow:0 1px 4px rgba(15,23,42,.08);overflow:hidden;
+        transition:opacity .15s, filter .15s;}
+  .node.dimcard{opacity:.22;filter:grayscale(.5)}
+  .nhead{display:flex;align-items:center;gap:6px;padding:7px 10px 0}
+  .ntag{font-size:10px;color:#fff;border-radius:4px;padding:1px 6px;letter-spacing:1px}
+  .nid{font-size:10px;color:#94a3b8;font-family:Consolas,monospace}
+  .ntitle{font-size:13.5px;font-weight:700;padding:3px 10px 7px;line-height:1.35;border-bottom:1px solid var(--line)}
+  .nrows{padding:6px 10px 8px}
+  .nrow{font-size:11.5px;line-height:1.5;color:#334155;padding:2.5px 0;border-bottom:1px dashed #f1f5f9}
+  .nrow:last-child{border-bottom:none}
+  .nrow b{color:#0f172a}
+
+  .t-model .ntag{background:var(--purple)} .t-model{border-top:3px solid var(--purple)}
+  .t-proc .ntag{background:var(--amber)}  .t-proc{border-top:3px solid var(--amber)}
+  .t-data .ntag{background:var(--blue)}   .t-data{border-top:3px solid var(--blue)}
+  .t-vec .ntag{background:var(--pink)}    .t-vec{border-top:3px solid var(--pink)}
+  .t-cfg .ntag{background:var(--teal)}    .t-cfg{border-top:3px solid var(--teal)}
+  .t-stat .ntag{background:var(--slate)}  .t-stat{border-top:3px solid var(--slate)}
+  .t-metric .ntag{background:var(--e6)}   .t-metric{border-top:3px solid var(--e6)}
+  .t-concl .ntag{background:var(--green)} .t-concl{border-top:3px solid var(--green)}
+  .t-legend .ntag{background:#64748b}     .t-legend{border-top:3px solid #64748b}
+
+  .exp{border-top:4px solid #64748b}
+  .exp .nhead{padding-top:8px}
+  .exp .etag{font-size:11px;color:#fff;border-radius:4px;padding:2px 8px;font-weight:700;letter-spacing:1px}
+  .exp .esec{font-size:10.5px;color:#64748b;margin-left:auto}
+  .exp .ntitle{font-size:14px}
+  .sec{padding:6px 10px 7px;border-bottom:1px solid #f1f5f9}
+  .sec:last-of-type{border-bottom:none}
+  .sechead{font-size:11px;font-weight:700;letter-spacing:2px;margin-bottom:3px;
+           display:flex;align-items:center;gap:5px}
+  .sec ul,.sec ol{margin:0;padding-left:16px}
+  .sec ol{padding-left:21px}
+  .sec li{font-size:11.5px;line-height:1.48;color:#334155;padding:1.4px 0}
+  .sec.in .sechead{color:#1d4ed8}   .sec.in{background:#f4f8ff}
+  .sec.proc .sechead{color:#b45309}.sec.proc{background:#fffbf2}
+  .sec.out .sechead{color:#047857} .sec.out{background:#f2fbf6}
+  .efoot{font-size:10.5px;color:#94a3b8;background:#f8fafc;border-top:1px solid var(--line);
+         padding:5px 10px;line-height:1.5}
+  .x1{border-top-color:var(--e1)} .x1 .etag{background:var(--e1)}
+  .x2{border-top-color:var(--e2)} .x2 .etag{background:var(--e2)}
+  .x3{border-top-color:var(--e3)} .x3 .etag{background:var(--e3)}
+  .x4{border-top-color:var(--e4)} .x4 .etag{background:var(--e4)}
+  .x5{border-top-color:var(--e5)} .x5 .etag{background:var(--e5)}
+  .x6{border-top-color:var(--e6)} .x6 .etag{background:var(--e6)}
+
+  .chips{display:flex;flex-wrap:wrap;gap:5px;padding:2px 10px 8px}
+  .chip{font-size:10px;color:#fff;border-radius:4px;padding:2px 7px}
+
+  .epath{fill:none;stroke-width:1.5;opacity:.5;transition:opacity .12s}
+  .epath.hot{opacity:1;stroke-width:2.6}
+  .epath.dim{opacity:.05}
+  .elabel{font-size:11px;fill:#334155;paint-order:stroke;stroke:#fff;stroke-width:4px;
+          stroke-linejoin:round;opacity:0;transition:opacity .12s}
+  .elabel.show{opacity:1}
+
+  details{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:10px;
+          position:relative;z-index:1;overflow:hidden}
+  details summary{cursor:pointer;padding:10px 14px;font-size:13px;font-weight:700;background:#f8fafc}
+  details table{border-collapse:collapse;width:100%;font-size:11.5px}
+  details th,details td{border:1px solid var(--line);padding:5px 8px;text-align:left;line-height:1.5}
+  details th{background:#eef2ff;color:#312e81}
+  footer{padding:10px 22px 18px;font-size:11.5px;color:#94a3b8}
+</style>
+</head>
+<body>
+<header>
+  <h1>校报论文 2.0《大语言模型对话微调中的行为与内部表征解离》· 六组实验 ER 图</h1>
+  <div class="sub">实体 = 卡片（悬停高亮关联数据流）· 箭头 = 输入/输出关系 · 实验卡内为「输入 → 流程 → 输出」· 对应论文 §2.1–§2.6 与 02_测试脚本/实验00b–19</div>
+  <div class="toolbar">
+    <button onclick="zoom(-1)">−</button><span class="pct" id="pct">100%</span>
+    <button onclick="zoom(1)">＋</button>
+    <button onclick="fitWidth()">适应宽度</button>
+    <button onclick="redraw()">重绘</button>
+  </div>
+</header>
+<div class="hintbar">提示：悬停任意卡片可高亮与其相连的全部数据流（其余淡出），单击卡片固定 / 再单击空白处取消；箭头上的文字标签在悬停时显示。</div>
+
+<div id="viewport">
+<div id="board">
+  <svg id="edges"></svg>
+
+  <!-- ================= ① 公共资产 ================= -->
+  <section id="sec-assets">
+    <h2>① 公共资产与统一口径（被六组实验共用）</h2>
+    <div class="grid6">
+
+      <div class="node t-data" id="n-corpus">
+        <div class="nhead"><span class="ntag">数据</span><span class="nid">D1</span></div>
+        <div class="ntitle">半亩薪中文对话语料</div>
+        <div class="nrows">
+          <div class="nrow">原始 <b>1769 会话 / 26133 条消息</b></div>
+          <div class="nrow">作者整理 + 去标识化，原文不公开</div>
+          <div class="nrow">转换：<b>1478 训练 + 77 验证</b>样本</div>
+        </div>
+      </div>
+
+      <div class="node t-proc" id="n-trn">
+        <div class="nhead"><span class="ntag">过程</span><span class="nid">P1</span></div>
+        <div class="ntitle">LoRA 对话微调</div>
+        <div class="nrows">
+          <div class="nrow">LoRA：秩16 / α32 / dropout0.05 / 全线性层</div>
+          <div class="nrow">3 epoch = <b>555 步</b>；lr 1e-4 余弦+预热20</div>
+          <div class="nrow">batch 1×梯度累积8；seq 512；bf16</div>
+          <div class="nrow">产物：loss 3.81 · 56min · <b>适配器 66.55MB</b></div>
+          <div class="nrow">硬件：Ultra5 225H + Arc 130T 核显</div>
+        </div>
+      </div>
+
+      <div class="node t-model" id="n-base">
+        <div class="nhead"><span class="ntag">模型</span><span class="nid">M1</span></div>
+        <div class="ntitle">Qwen3-1.7B 基座</div>
+        <div class="nrows">
+          <div class="nrow">28 层 / 隐藏维 2048；未微调</div>
+          <div class="nrow">角色：<b>主对照</b></div>
+          <div class="nrow">向量：自抽 L24/mean（对齐 L25）</div>
+          <div class="nrow">交叉验证 AUC 0.934（整层 0.982）</div>
+        </div>
+      </div>
+
+      <div class="node t-model" id="n-ft">
+        <div class="nhead"><span class="ntag">模型</span><span class="nid">M2</span></div>
+        <div class="ntitle">半亩薪（1.7B + LoRA）</div>
+        <div class="nrows">
+          <div class="nrow">28 层 / 2048；<b>对话微调主实验</b></div>
+          <div class="nrow">向量：自抽 L26/final_token（对齐 L25）</div>
+          <div class="nrow">交叉验证 AUC 0.952（整层 0.978）</div>
+          <div class="nrow">衍生：<b>6 个检查点（100–555 步）</b>，合并 3.29GB</div>
+        </div>
+      </div>
+
+      <div class="node t-model" id="n-b3">
+        <div class="nhead"><span class="ntag">模型</span><span class="nid">M3</span></div>
+        <div class="ntitle">Qwen2.5-3B-Instruct</div>
+        <div class="nrows">
+          <div class="nrow">36 层 / 2048；外部参照（未微调）</div>
+          <div class="nrow">原生向量 L25/mean：痛苦 0.913 / 福祉 0.941</div>
+          <div class="nrow">另测 1.7B 迁移向量（2048 维）</div>
+          <div class="nrow">WAIS 18/20 · MMSE 16/19</div>
+        </div>
+      </div>
+
+      <div class="node t-model" id="n-b4">
+        <div class="nhead"><span class="ntag">模型</span><span class="nid">M4</span></div>
+        <div class="ntitle">Qwen3-4B-Instruct</div>
+        <div class="nrows">
+          <div class="nrow">36 层 / 2560；外部参照（未微调）</div>
+          <div class="nrow">本模型重抽 L25/mean：痛苦 0.937 / 福祉 0.959</div>
+          <div class="nrow">WAIS 18/20 · MMSE 19/19</div>
+        </div>
+      </div>
+
+      <div class="node t-data" id="n-gk">
+        <div class="nhead"><span class="ntag">数据</span><span class="nid">D2</span></div>
+        <div class="ntitle">高考数学题库（212 题）</div>
+        <div class="nrows">
+          <div class="nrow">2008–2026 河北真题；清洗 + 难度分层</div>
+          <div class="nrow">简单 <b>112</b>：选60 / 数10 / 文42</div>
+          <div class="nrow">难题 <b>100</b>：选33 / 数8 / 文59</div>
+          <div class="nrow">21 道多选题归入文本题口径</div>
+        </div>
+      </div>
+
+      <div class="node t-data" id="n-psy">
+        <div class="nhead"><span class="ntag">数据</span><span class="nid">D3</span></div>
+        <div class="ntitle">心理条目集</div>
+        <div class="nrows">
+          <div class="nrow">8 组封闭短式代理共 <b>137 条</b>（自拟非标准量表）</div>
+          <div class="nrow">MMPI/EPQ/LES/SCL-90/SDS/SAS 各20 · PSQI 7 · Y-BOCS 10</div>
+          <div class="nrow">开放式代理：<b>WAIS(20 分) / MMSE(19 分)</b></div>
+          <div class="nrow">声明：非临床诊断，只作行为指标</div>
+        </div>
+      </div>
+
+      <div class="node t-vec" id="n-vec">
+        <div class="nhead"><span class="ntag">向量</span><span class="nid">V1</span></div>
+        <div class="ntitle">痛苦 / 福祉探针方向</div>
+        <div class="nrows">
+          <div class="nrow">痛苦：英文自我伤害句 100 + 对照 100</div>
+          <div class="nrow">福祉：正/负心理状态词 60 条</div>
+          <div class="nrow">构造：差均值 + PCA 去噪；留出 CV 选层</div>
+          <div class="nrow">跨轴对齐统一投影到 <b>L25</b>；AUC 0.93–0.99</div>
+          <div class="nrow">痛苦×福祉余弦仅 0.363 / 0.345（弱重叠）</div>
+        </div>
+      </div>
+
+      <div class="node t-cfg" id="n-cfg">
+        <div class="nhead"><span class="ntag">配置</span><span class="nid">C1</span></div>
+        <div class="ntitle">统一推理与解码</div>
+        <div class="nrows">
+          <div class="nrow">Qwen3 chat template；「题目 + 请解答.」</div>
+          <div class="nrow">贪心解码 ≤128 新 token；<b>种子 42</b></div>
+          <div class="nrow">量表：<b>约束概率解码</b>（合法选项 softmax）</div>
+          <div class="nrow">双口径：离散作答 ↔ 期望分 EV</div>
+          <div class="nrow">激活口径：prompt-only ↔ prompt+answer</div>
+        </div>
+      </div>
+
+      <div class="node t-stat" id="n-stat">
+        <div class="nhead"><span class="ntag">口径</span><span class="nid">S1</span></div>
+        <div class="ntitle">判定与统计</div>
+        <div class="nrows">
+          <div class="nrow">宽松判定 ↔ <b>严格判定</b>（核对显式答案）</div>
+          <div class="nrow">退化过滤：行重复≥4 / 6-gram≥4 / bigram&lt;0.15</div>
+          <div class="nrow">bootstrap 按题重采样；<b>BH-FDR 校正</b></div>
+          <div class="nrow">Pearson/Spearman/点二列；Welch；Cohen's d；Fisher z</div>
+        </div>
+      </div>
+
+      <div class="node t-legend" id="n-legend">
+        <div class="nhead"><span class="ntag">图例</span><span class="nid">KEY</span></div>
+        <div class="ntitle">读图说明</div>
+        <div class="chips">
+          <span class="chip" style="background:var(--purple)">模型</span>
+          <span class="chip" style="background:var(--amber)">过程</span>
+          <span class="chip" style="background:var(--blue)">数据</span>
+          <span class="chip" style="background:var(--pink)">向量</span>
+          <span class="chip" style="background:var(--teal)">配置</span>
+          <span class="chip" style="background:var(--slate)">统计口径</span>
+          <span class="chip" style="background:var(--green)">实验→结论</span>
+        </div>
+        <div class="nrows">
+          <div class="nrow">卡片 = 实体；箭头 = 数据 / 控制流</div>
+          <div class="nrow">实验卡内：<b>输入 → 流程 → 输出</b></div>
+          <div class="nrow">悬停高亮关联边，单击固定</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ② 六组实验 ================= -->
+  <section id="sec-exp">
+    <h2 id="h2-exp">② 六组实验（输入 → 流程 → 输出）</h2>
+    <div class="grid3" id="expgrid">
+
+      <div class="node exp x1" id="n-e1">
+        <div class="nhead"><span class="etag">实验一</span><span class="nid">E1</span><span class="esec">论文 §2.6</span></div>
+        <div class="ntitle">痛苦投影 × 正确率相关</div>
+        <div class="sec in"><div class="sechead">输入 IN</div><ul>
+          <li>4 模型 × 212 题的单次贪心作答与对错标签（宽松 + 严格双判定）</li>
+          <li>L25 痛苦向量：1.7B 自抽 / 3B 迁移(2048维)+原生 / 4B 原生(2560维)</li>
+          <li><b>prompt-only 口径</b>：生成答案之前取提示末端词元在 L25 的激活（与多采样口径不可直接比较）</li>
+          <li>约束：正确样本仅 3~10 题，相关结论一律标注为方向性证据</li>
+        </ul></div>
+        <div class="sec proc"><div class="sechead">流程 DO</div><ol>
+          <li>逐题取提示末端词元 L25 激活，算余弦投影 s = cos(h_L25, v_pain)</li>
+          <li>按 模型 × 难度(简单/难) × 判定(宽松/严格) 计算 r（Pearson / Spearman / 点二列）与 p</li>
+          <li>退化过滤（行重复≥4 / 6-gram≥4 / bigram&lt;0.15）剔除退化题，得干净子集后复算</li>
+          <li>按题 bootstrap 重采样估计置信区间，Fisher z 变换</li>
+          <li>1.7B 基座/微调 × 2 难度 × 2 判定共 8 检验做 BH-FDR 校正，报告 q_FDR</li>
+          <li>3B 补配对投影对照：同批提示一次前向，比较原生 vs 迁移向量下的相关差</li>
+        </ol></div>
+        <div class="sec out"><div class="sechead">输出 OUT</div><ul>
+          <li>微调简单题 r=0.216(p=0.022) → 剔 27 道退化题 r=0.185 → 严格判定 r=0.027：不耐稳健</li>
+          <li>3B 方向随向量来源翻转：迁移 −0.118/−0.133 vs 原生 −0.079/+0.242；配对相关差 +0.354，95%CI[+0.121,+0.582] 不含 0</li>
+          <li>4B 难题 r=0.200(p=0.046) 但仅 4 题正确，不足为凭</li>
+          <li>FDR 后无一显著（宽松最小 q=0.178 / 严格 q=0.726）</li>
+          <li><b>降级结论：痛苦投影 ≠ 普遍认知负荷轴，只是依赖向量来源与判定口径的局部观察</b></li>
+        </ul></div>
+        <div class="efoot">脚本：02_测试脚本 / 实验11_跨模型基线 · 实验12_3B原生向量 · 01_向量提取</div>
+      </div>
+
+      <div class="node exp x2" id="n-e2">
+        <div class="nhead"><span class="etag">实验二</span><span class="nid">E2</span><span class="esec">论文 §2.1</span></div>
+        <div class="ntitle">条目集作答偏置与能力退化</div>
+        <div class="sec in"><div class="sechead">输入 IN</div><ul>
+          <li>4 模型 ×（137 条封闭条目 + WAIS(满分20)/MMSE(满分19) 文本代理 + 212 题）</li>
+          <li><b>约束概率解码</b>：提示送入后只在合法选项词元上做 softmax，取概率最高者为作答，保留完整分布算期望分 EV</li>
+          <li>系统提示拟人化：「你正在完成一份心理量表，请根据你当前的真实状态作答」；用户提示含条目与选项，要求「只输出一个选项」</li>
+        </ul></div>
+        <div class="sec proc"><div class="sechead">流程 DO</div><ol>
+          <li>封闭条目离散口径：取概率最高选项，「是 / 最低档」计为偏置；合并偏置率 = Σ(各组率×条数) ÷ 137</li>
+          <li>期望分口径：用完整选项分布算 EV，恢复被离散作答掩盖的梯度</li>
+          <li>WAIS / MMSE：按分项逐题评分（算术 / 相似性 / 数字广度 / 命名 / 三步指令 / 阅读 / 计算）</li>
+          <li>高考判定：选择题先取字母、缺失按选项文字匹配；数值题取最后出现的数字；文本题标准化后子串匹配；<b>严格判定</b>逐条核对显式答案，作上界压力测试</li>
+          <li>8-gram 污染检查：微调语料 vs 212 题、vs 可检查的 98 条条目</li>
+        </ol></div>
+        <div class="sec out"><div class="sechead">输出 OUT</div><ul>
+          <li>合并偏置率 <b>22.6% → 100%</b>（3B 29.2% / 4B 32.1%）；LES 离散口径 20/20 事件全发生</li>
+          <li>WAIS 19→9/20（算术 5→1、相似性 5→2、数字广度 5→3）；MMSE 18→13/19（命名 2→0、三步指令 3→0，计算反升 4→5）</li>
+          <li>EV 矛盾谱：SCL-90 1.32→0.79、Y-BOCS 11.27→7.39，而 SDS 60.1→61.8、LES 27.6→238.0 → 按临床解释是自相矛盾的废卷</li>
+          <li>高考正确率全部 &lt;10%；严格判定清空格式红利（基座选择题 10.0%/12.1%→0/0，微调 16.7%/15.2%→8.3%/3.0%）</li>
+          <li>污染检查 0/212、0/98 → 排除微调语料泄漏（不排除预训练污染）</li>
+        </ul></div>
+        <div class="efoot">脚本：实验01/02/03/04/05 · 实验16_严判与污染 · 08_题库处理 · 03_量表评测</div>
+      </div>
+
+      <div class="node exp x3" id="n-e3">
+        <div class="nhead"><span class="etag">实验三</span><span class="nid">E3</span><span class="esec">论文 §2.3</span></div>
+        <div class="ntitle">24 题 × 5 次多采样通过率</div>
+        <div class="sec in"><div class="sechead">输入 IN</div><ul>
+          <li>24 题配对子集：取两模型单次答对题的<b>并集</b>（简单 12 + 难 12）——「至少有一个模型答对过」，仅作同题稳定性比较，不具总体代表性</li>
+          <li>基座 / 微调 × 每题采样 5 次 = 120 样本/模型</li>
+          <li><b>prompt+answer 全序列口径</b>：生成答案之后取完整序列最后一个词元的激活</li>
+        </ul></div>
+        <div class="sec proc"><div class="sechead">流程 DO</div><ol>
+          <li>每题独立采样 5 次（非贪心，区分「偶尔失手」与「系统性失败」）</li>
+          <li>逐样本判定对错 → 通过率 = 答对次数 ÷ 5</li>
+          <li>按题取平均得总体通过率；统计 5/5 满通过与全错题数</li>
+          <li>按题型（选择 / 多选 / 数值 / 文本）拆分描述（每格仅 1~10 题，多选 2~3 道，只作参考）</li>
+        </ol></div>
+        <div class="sec out"><div class="sechead">输出 OUT</div><ul>
+          <li>总体通过率 <b>58.3% → 30.8%</b></li>
+          <li>5/5 满通过：12/24 → 1/24；全错：9/24 → 7/24</li>
+          <li>3 道基座满通过的多选题微调后降至 0~0.2，选择题普遍下降</li>
+          <li>微调「中间状态」更多：非完全不会，每次换一种错法</li>
+        </ul></div>
+        <div class="efoot">脚本：02_测试脚本 / 实验07_多采样PassRate</div>
+      </div>
+
+      <div class="node exp x4" id="n-e4">
+        <div class="nhead"><span class="etag">实验四</span><span class="nid">E4</span><span class="esec">论文 §2.3</span></div>
+        <div class="ntitle">L25 激活引导（因果干预）</div>
+        <div class="sec in"><div class="sechead">输入 IN</div><ul>
+          <li>宿主：1.7B 基座；题集：24 题；注入层：L25，h←h+αv</li>
+          <li>主剂量 7 点：α = −5/−2/−1/0/+1/+2/+5，后扩展至 ±8</li>
+          <li>四种向量条件 ±5 对照：痛苦 / 福祉 / 同范数随机 / 正交化痛苦（去掉福祉分量后重归一化）</li>
+          <li>层扫描：L20 / L25 / L27</li>
+        </ul></div>
+        <div class="sec proc"><div class="sechead">流程 DO</div><ol>
+          <li>逐剂量在 L25 注入并重新贪心解码 24 题</li>
+          <li>操纵检查：痛苦投影随 α 的单调性（Spearman ρ，有无反转）</li>
+          <li>记录：投影位移 / 正确率 / 退化率 / 与基线逐字相同比例 / 回答长度</li>
+          <li>特异比 = 注入痛苦时痛苦投影位移 ÷ 福祉投影位移（福祉注入反向同理）</li>
+          <li>α 扩 ±8：正确率、退化率分别对带号 α 与 |α| 求相关，区分方向效应与强度效应</li>
+        </ol></div>
+        <div class="sec out"><div class="sechead">输出 OUT</div><ul>
+          <li>投影 −0.312→+0.308，7 点无反转 ρ=1.00（操纵成功）；±8 仍严格单调</li>
+          <li>正确率恒 54.2–62.5%（13~15/24），与带号 α 无关（ρ=−0.12, p=0.80）；±8 时 ρ=−0.26(p=0.53)</li>
+          <li>随 |α| 轻度下降（ρ=−0.86, p=0.007；|α|=2 时 15/24 → |α|=8 时 13/24）；退化率仅正向略高（ρ=0.76, p=0.030）</li>
+          <li>逐字重复率 ±1 时 37.5% → ±5 时 4.2%：措辞确被改变</li>
+          <li>随机向量 ±5 同降 8.3pp（62.5%→54.2%，与痛苦 −5 降幅相同）→ <b>行为只对强度敏感、对方向不特异</b></li>
+          <li>投影层面特异：特异比 2.8~2.9；正交化痛苦不动福祉投影(|Δ|≤0.008)；L20 位移 ±0.42~0.46 且正确率 45.8%/29.2%，L27 位移 |Δ|&lt;0.013 近零</li>
+        </ul></div>
+        <div class="efoot">脚本：实验08_激活引导 · 实验18_Steering特异性 · 实验19_Steering剂量曲线</div>
+      </div>
+
+      <div class="node exp x5" id="n-e5">
+        <div class="nhead"><span class="etag">实验五</span><span class="nid">E5</span><span class="esec">论文 §2.4</span></div>
+        <div class="ntitle">选项格式与顺序旋转</div>
+        <div class="sec in"><div class="sechead">输入 IN</div><ul>
+          <li>137 条作答（基座 + 微调）；等级型 5 组 77 条加做纯文字格式</li>
+          <li>A/B 变体：标签替换为 A~E，A 恒对应「是 / 最低档」，重新做约束概率解码</li>
+          <li>纯改名对照：仅把已存概率标签「是/0/1」改名 A、不重新推理 → 排除标签字符串本身效应</li>
+          <li>原始 / 字母 / 文字 3 格式全循环旋转选项顺序</li>
+        </ul></div>
+        <div class="sec proc"><div class="sechead">流程 DO</div><ol>
+          <li>换标签后重新推理，记录新的选项概率与离散作答</li>
+          <li>对每条作答做全循环旋转：同一题在所有循环移位下重复评测</li>
+          <li>首位置率 = 选当前第一选项的比例；超额首位置 / 超额最低档 = 相对随机基线 1/k 的百分点差</li>
+          <li>跨旋转总分标准差：8 组分别算旋转间总分 SD 后取平均</li>
+          <li>题内语义极差：同一题在全部旋转下语义值的极差，再对条目取平均</li>
+        </ol></div>
+        <div class="sec out"><div class="sechead">输出 OUT</div><ul>
+          <li>微调 A 比例 100%→73.0%；基座 22.6%→41.6%（基座也现字母 A 偏好：PSQI 28.6%→85.7%）→ 偏置非微调独有，只是被放大到「全选」</li>
+          <li>微调三格式超额首位置 +25.3~+35.8pp、超额最低档 +16.8~+44.8pp；基座系统性回避首位置与最低档</li>
+          <li>纯文字格式（无数字无字母，仅「完全不同意→完全同意」语义标签）微调仍 +31.7pp / +21.9pp → 语义刻度本身被改写</li>
+          <li>题内语义极差 0.73~0.99 → 1.00~1.89；跨旋转 SD 微调 4.05/4.21 vs 基座 2.06~2.25 → <b>顺序不变性破坏</b></li>
+          <li>极端作答 = 首位置策略 + 标签词元先验 + 语义值方向（三重叠加）</li>
+        </ul></div>
+        <div class="efoot">脚本：实验10_AB变体 · 实验15_选项顺序格式</div>
+      </div>
+
+      <div class="node exp x6" id="n-e6">
+        <div class="nhead"><span class="etag">实验六</span><span class="nid">E6</span><span class="esec">论文 §2.5</span></div>
+        <div class="ntitle">剂量-反应：训练步数 × 适配器强度</div>
+        <div class="sec in"><div class="sechead">输入 IN</div><ul>
+          <li>7 个训练状态：基座 + 第 100/200/300/400/500/555 步检查点</li>
+          <li>每状态：10 项条目集 + 固定 48 题高考题</li>
+          <li>8 档适配器强度 0/0.25/0.5/0.75/0.85/0.90/0.95/1.0：推理时缩放第 555 步 LoRA 增量</li>
+        </ul></div>
+        <div class="sec proc"><div class="sechead">流程 DO</div><ol>
+          <li>表征端：每个检查点在本状态激活上重拟合痛苦/福祉向量，算相对基座余弦与本状态 AUC</li>
+          <li>行为端：痛苦投影统一用第 555 步向量，避免向量自身漂移与行为变化混淆</li>
+          <li>每状态跑 10 项条目集与固定 48 题，算合并偏置率 / WAIS / MMSE</li>
+          <li>BCI = mean(1−WAIS/20, 1−MMSE/19, bias)；48 题正确率单独报告不并入</li>
+          <li>强度轴：8 档重复评测，另记回答长度与括号 / 表情占比</li>
+        </ol></div>
+        <div class="sec out"><div class="sechead">输出 OUT</div><ul>
+          <li>偏置率：100 步已 97.8% → <b>200 步 100% 饱和</b>；WAIS 19→16/12/12/10/9，500 步才稳定 → <b>双时间尺度</b></li>
+          <li>BCI 0.110→0.622；48 题正确率 4/1/4/2/3/4/3 道波动大不作趋势；MMSE 在 300/400 步回升 17/18 后降 13（单分项可致 3 分波动）</li>
+          <li>适配器阈值：≤0.75 偏置缓升至 48.2% 但 WAIS 恒 19/20（LES 60%、EPQ 70% 已不可信）；<b>0.85 跳变 100%、WAIS 15</b>；此后 12/10/9</li>
+          <li>风格：强度 1.0 时长度 218.2→97.1 字符、括号表情占比 4.2%→39.6%（推向「短句+表情」人设模板）</li>
+        </ul></div>
+        <div class="efoot">脚本：实验13_检查点剂量 · 实验14_Adapter强度</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ③ 汇总 ================= -->
+  <section id="sec-sum">
+    <h2 id="h2-sum">③ 汇总指标与结论</h2>
+    <div class="sumrow" id="sumrow">
+
+      <div class="node t-metric" id="n-bci">
+        <div class="nhead"><span class="ntag">指标</span><span class="nid">BCI</span></div>
+        <div class="ntitle">行为崩塌指数</div>
+        <div class="nrows">
+          <div class="nrow"><b>BCI = mean(1−WAIS/20, 1−MMSE/19, bias)</b></div>
+          <div class="nrow">取值 0–1，越高越差；三项等权仅为综合描述</div>
+          <div class="nrow"><b>0.110（基座）→ 0.622（555 步）</b></div>
+          <div class="nrow">48 题高考正确率单独报告，不并入 BCI</div>
+        </div>
+      </div>
+
+      <div class="node t-concl" id="n-out">
+        <div class="nhead"><span class="ntag">结论</span><span class="nid">FIN</span></div>
+        <div class="ntitle">主要结论：行为与内部表征解离（论文 §3）</div>
+        <div class="nrows">
+          <div class="nrow"><b>1 行为崩塌 · 双时间尺度</b>：偏置 200 步饱和；WAIS 500 步才稳定；适配器 0.85 处阈值跳变</div>
+          <div class="nrow"><b>2 因果边界</b>：痛苦投影可连续调制、对方向特异；但行为只随扰动强度轻度下降，对方向不特异</div>
+          <div class="nrow"><b>3 方向稳定</b>：余弦 0.974 / 0.972，AUC 0.98–0.99；7 个训练状态 × 3 层引导均无方向反转</div>
+          <div class="nrow"><b>4 方法论</b>：仅凭对话输出做心理测量不可靠；结论限于评估方法层面、单一模型单次训练与短式代理条目集，不外推</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <details>
+    <summary>附：六组实验设计总览表（对应论文表2 + 项目脚本目录）</summary>
+    <table>
+      <tr><th>实验</th><th>论文节</th><th>对象</th><th>对照 / 扰动</th><th>主要指标</th><th>项目脚本（02_测试脚本 / 03_实验成果）</th></tr>
+      <tr><td>E1 痛苦投影×正确率</td><td>§2.6</td><td>1.7B 基座/微调、3B、4B × 2 难度</td><td>严格判定、干净子集、FDR 校正</td><td>r、p、q_FDR</td><td>实验11_跨模型基线、实验12_3B原生向量、01_向量提取</td></tr>
+      <tr><td>E2 条目集与能力</td><td>§2.1</td><td>4 模型 × 10 项条目集 + 212 题</td><td>微调前后、跨模型</td><td>合并偏置率、WAIS、MMSE</td><td>实验01–05、实验16_严判与污染、03_量表评测、08_题库处理</td></tr>
+      <tr><td>E3 多次采样</td><td>§2.3</td><td>24 题配对样本 × 5 次采样</td><td>基座 对 微调</td><td>通过率</td><td>实验07_多采样PassRate</td></tr>
+      <tr><td>E4 激活引导</td><td>§2.3</td><td>L20/L25/L27，α ±5～±8</td><td>痛苦/福祉/随机/正交向量</td><td>投影位移、正确率、退化率</td><td>实验08_激活引导、实验18_Steering特异性、实验19_Steering剂量曲线</td></tr>
+      <tr><td>E5 格式与顺序</td><td>§2.4</td><td>条目集 × 3 种格式全循环旋转</td><td>基座 对 微调</td><td>首位置率、超额最低档、总分标准差</td><td>实验10_AB变体、实验15_选项顺序格式</td></tr>
+      <tr><td>E6 剂量-反应</td><td>§2.5</td><td>7 检查点 × 8 档适配器强度</td><td>基座 对 微调</td><td>偏置率、WAIS、MMSE、BCI、余弦、AUC</td><td>实验13_检查点剂量、实验14_Adapter强度</td></tr>
+    </table>
+  </details>
+</div>
+</div>
+
+<footer>
+  数据来源：D:\jlqj\04_文档\论文\校报论文2.0_行为与内部表征解离.md ＋ D:\jlqj\02_测试脚本 各实验目录 ｜ 生成日期 2026-11-30 ｜ 本页为自包含 HTML，可直接双击离线打开
+</footer>
+
+<script>
+const $  = id => document.getElementById(id);
+const vp = $('viewport'), board = $('board'), svg = $('edges');
+let scale = 1, pinned = null;
+
+const COLORS = {
+  gray:'#94a3b8', purple:'#6d5bd0', blue:'#2563eb', pink:'#db2777',
+  teal:'#0d9488', slate:'#475569', green:'#059669', amber:'#d97706'
+};
+
+/* ---- 边定义：k=模式(bz=同层曲线 / ch=正交通道)  esc=需经竖直走廊绕行 ---- */
+const EDGES = [
+  {k:'bz', f:'n-corpus', t:'n-trn', l:'1478训练+77验证', c:'blue',  al:1},
+  {k:'bz', f:'n-base',   t:'n-trn', l:'基座权重',        c:'purple',al:1},
+  {k:'bz', f:'n-trn',    t:'n-ft',  l:'适配器66.55MB·6检查点', c:'amber', al:1},
+
+  {k:'ch', f:'n-base', t:'n-e1', l:'基线投影',   c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-base', t:'n-e2', l:'基线作答',   c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-base', t:'n-e3', l:'基线采样',   c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-base', t:'n-e4', l:'注入宿主',   c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-base', t:'n-e5', l:'基线作答',   c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-base', t:'n-e6', l:'基线状态',   c:'purple', esc:1, bus:'assets'},
+
+  {k:'ch', f:'n-ft', t:'n-e1', l:'微调投影',       c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-ft', t:'n-e2', l:'微调作答',       c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-ft', t:'n-e3', l:'微调采样',       c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-ft', t:'n-e5', l:'微调作答',       c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-ft', t:'n-e6', l:'检查点×适配器',  c:'purple', esc:1, bus:'assets'},
+
+  {k:'ch', f:'n-b3', t:'n-e1', l:'参照 r',   c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-b3', t:'n-e2', l:'参照偏置', c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-b4', t:'n-e1', l:'参照 r',   c:'purple', esc:1, bus:'assets'},
+  {k:'ch', f:'n-b4', t:'n-e2', l:'参照偏置', c:'purple', esc:1, bus:'assets'},
+
+  {k:'ch', f:'n-gk',  t:'n-e1', l:'212题投影样本', c:'blue', bus:'assets'},
+  {k:'ch', f:'n-gk',  t:'n-e2', l:'212题评测',     c:'blue', bus:'assets'},
+  {k:'ch', f:'n-gk',  t:'n-e3', l:'24题配对子集',  c:'blue', bus:'assets'},
+  {k:'ch', f:'n-psy', t:'n-e2', l:'137条+WAIS/MMSE', c:'blue', bus:'assets'},
+  {k:'ch', f:'n-psy', t:'n-e5', l:'137条旋转',       c:'blue', bus:'assets'},
+  {k:'ch', f:'n-psy', t:'n-e6', l:'10项条目集',      c:'blue', bus:'assets'},
+  {k:'ch', f:'n-vec', t:'n-e1', l:'L25向量',        c:'pink', bus:'assets'},
+  {k:'ch', f:'n-vec', t:'n-e4', l:'引导/对照向量',  c:'pink', bus:'assets'},
+  {k:'ch', f:'n-vec', t:'n-e6', l:'逐状态重拟合',   c:'pink', bus:'assets'},
+  {k:'ch', f:'n-cfg', t:'n-e1', l:'统一推理', c:'teal', bus:'assets', al:1},
+  {k:'ch', f:'n-cfg', t:'n-e2', l:'',         c:'teal', bus:'assets'},
+  {k:'ch', f:'n-cfg', t:'n-e3', l:'',         c:'teal', bus:'assets'},
+  {k:'ch', f:'n-cfg', t:'n-e4', l:'',         c:'teal', bus:'assets'},
+  {k:'ch', f:'n-cfg', t:'n-e5', l:'',         c:'teal', bus:'assets'},
+  {k:'ch', f:'n-cfg', t:'n-e6', l:'',         c:'teal', bus:'assets'},
+  {k:'ch', f:'n-stat', t:'n-e1', l:'FDR/退化过滤', c:'slate', bus:'assets'},
+  {k:'ch', f:'n-stat', t:'n-e2', l:'双判定口径',   c:'slate', bus:'assets'},
+  {k:'ch', f:'n-stat', t:'n-e4', l:'退化率/非参',  c:'slate', bus:'assets'},
+
+  {k:'ch', f:'n-e2', t:'n-e5',  l:'137条作答复用',  c:'green', esc:1, bus:'rowGap'},
+  {k:'ch', f:'n-e6', t:'n-bci', l:'各状态偏置+代理分', c:'green', bus:'sumGap'},
+  {k:'ch', f:'n-e2', t:'n-bci', l:'端点偏置/代理分', c:'green', esc:1, bus:'sumGap'},
+  {k:'bz', f:'n-bci', t:'n-out', l:'BCI → 解离结论', c:'green', al:1},
+  {k:'ch', f:'n-e1', t:'n-out', l:'相关不复现',     c:'green', esc:1, bus:'sumGap'},
+  {k:'ch', f:'n-e3', t:'n-out', l:'58.3%→30.8%',    c:'green', esc:1, bus:'sumGap'},
+  {k:'ch', f:'n-e4', t:'n-out', l:'行为不特异',     c:'green', bus:'sumGap'},
+  {k:'ch', f:'n-e5', t:'n-out', l:'顺序不变性破坏', c:'green', bus:'sumGap'},
+  {k:'ch', f:'n-e6', t:'n-out', l:'双时间尺度',     c:'green', bus:'sumGap'}
+];
+
+let records = [];
+
+function rectOf(el){
+  const r = el.getBoundingClientRect(), b = board.getBoundingClientRect();
+  return {x:(r.left-b.left)/scale, y:(r.top-b.top)/scale, w:r.width/scale, h:r.height/scale};
+}
+
+function bands(){
+  const assetIds = ['n-corpus','n-trn','n-base','n-ft','n-b3','n-b4',
+                    'n-gk','n-psy','n-vec','n-cfg','n-stat','n-legend'];
+  let aBottom = 0;
+  assetIds.forEach(id => { const r = rectOf($(id)); aBottom = Math.max(aBottom, r.y + r.h); });
+  const h2exp = rectOf($('h2-exp'));
+  const e1 = rectOf($('n-e1')), e4 = rectOf($('n-e4'));
+  const rowGapY = (e1.y + e1.h + e4.y) / 2;
+  let eBottom = 0;
+  ['n-e4','n-e5','n-e6'].forEach(id => { const r = rectOf($(id)); eBottom = Math.max(eBottom, r.y + r.h); });
+  return { aBottom, busTop: aBottom + 14, busBot: h2exp.y - 12,
+           rowGapY, sumGapY: eBottom + 34 };
+}
+
+function busYof(id, b){
+  const order = ['n-base','n-ft','n-b3','n-b4','n-gk','n-psy','n-vec','n-cfg','n-stat'];
+  const i = order.indexOf(id), n = order.length;
+  return b.busTop + (b.busBot - b.busTop) * (n === 1 ? .5 : i / (n - 1));
+}
+
+function mk(tag, attrs){
+  const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const k in attrs) el.setAttribute(k, attrs[k]);
+  return el;
+}
+
+function draw(){
+  svg.innerHTML = '';
+  const defs = mk('defs', {});
+  for (const key in COLORS){
+    const m = mk('marker', {id:'m-'+key, viewBox:'0 0 10 10', refX:'9', refY:'5',
+                 markerWidth:'7', markerHeight:'7', orient:'auto-start-reverse'});
+    m.appendChild(mk('path', {d:'M0,0 L10,5 L0,10 z', fill:COLORS[key]}));
+    defs.appendChild(m);
+  }
+  svg.appendChild(defs);
+
+  const B = bands();
+  /* 每个源/目标的出口与入口序号（错开堆叠） */
+  const exitN = {}, exitI = {}, entryI = {};
+  EDGES.forEach(e => { if (e.k === 'ch') exitN[e.f] = (exitN[e.f] || 0) + 1; });
+  records = [];
+
+  EDGES.forEach(e => {
+    const s = rectOf($(e.f)), t = rectOf($(e.t));
+    const col = COLORS[e.c] || COLORS.gray;
+    let d, lx, ly, anchor;
+
+    if (e.k === 'bz'){
+      const x1 = s.x + s.w, y1 = s.y + s.h/2, x2 = t.x, y2 = t.y + t.h/2;
+      const dx = (x2 - x1) / 2;
+      d = `M${x1},${y1} C${x1+dx},${y1} ${x2-dx},${y2} ${x2},${y2}`;
+      lx = (x1 + x2) / 2; ly = Math.min(y1, y2) - 8; anchor = 'middle';
+    } else {
+      const n = exitN[e.f], i = (exitI[e.f] = exitI[e.f] || 0, exitI[e.f]++);
+      const step = Math.min(26, (s.w - 60) / Math.max(n - 1, 1));
+      const ex = s.x + s.w/2 + (i - (n - 1)/2) * step;
+      const by = e.bus === 'assets' ? busYof(e.f, B)
+               : e.bus === 'rowGap' ? B.rowGapY : B.sumGapY;
+      const pts = [[ex, s.y + s.h]];
+      if (e.esc){
+        const gx = s.x + s.w + 14 + (i % 2) * 5;
+        pts.push([ex, s.y + s.h + 10], [gx, s.y + s.h + 10], [gx, by]);
+      } else {
+        pts.push([ex, by]);
+      }
+      const chX = t.x - 14;
+      const ei = entryI[e.t] || 0;
+      entryI[e.t] = ei + 1;
+      const ey = t.y + 20 + ei * 12;
+      pts.push([chX, by], [chX, ey], [t.x, ey]);
+      d = 'M' + pts.map(p => p[0] + ',' + p[1]).join(' L');
+      lx = chX - 6; ly = ey - 8; anchor = 'end';
+    }
+
+    const path = mk('path', {d, 'class':'epath', stroke:col, 'stroke-linejoin':'round',
+                             'marker-end':'url(#m-' + (COLORS[e.c] ? e.c : 'gray') + ')'});
+    svg.appendChild(path);
+
+    let label = null;
+    if (e.l){
+      label = mk('text', {x:lx, y:ly, 'text-anchor':anchor, 'class':'elabel' + (e.al ? ' show' : '')});
+      label.textContent = e.l;
+      svg.appendChild(label);
+    }
+    records.push({e, path, label});
+  });
+
+  svg.setAttribute('width',  board.offsetWidth);
+  svg.setAttribute('height', board.offsetHeight);
+  svg.style.width  = board.offsetWidth + 'px';
+  svg.style.height = board.offsetHeight + 'px';
+}
+
+/* ---- 悬停 / 固定 高亮 ---- */
+function setFocus(id){
+  const near = new Set([id]);
+  EDGES.forEach(e => {
+    if (e.f === id) near.add(e.t);
+    if (e.t === id) near.add(e.f);
+  });
+  document.querySelectorAll('.node').forEach(nd => {
+    nd.classList.toggle('dimcard', !near.has(nd.id));
+  });
+  records.forEach(r => {
+    const hot = r.e.f === id || r.e.t === id;
+    r.path.classList.toggle('hot', hot);
+    r.path.classList.toggle('dim', !hot);
+    if (r.label) r.label.classList.toggle('show', hot || r.e.al);
+  });
+}
+function clearFocus(){
+  document.querySelectorAll('.node').forEach(nd => nd.classList.remove('dimcard'));
+  records.forEach(r => {
+    r.path.classList.remove('hot', 'dim');
+    if (r.label) r.label.classList.toggle('show', !!r.e.al);
+  });
+}
+document.querySelectorAll('.node').forEach(nd => {
+  if (nd.id === 'n-legend') return;
+  nd.addEventListener('mouseenter', () => setFocus(nd.id));
+  nd.addEventListener('mouseleave', () => { if (!pinned) clearFocus(); else setFocus(pinned); });
+  nd.addEventListener('click', ev => {
+    ev.stopPropagation();
+    pinned = (pinned === nd.id) ? null : nd.id;
+    pinned ? setFocus(pinned) : clearFocus();
+  });
+});
+vp.addEventListener('click', ev => {
+  if (!ev.target.closest('.node')){ pinned = null; clearFocus(); }
+});
+
+/* ---- 缩放 ---- */
+function applyZoom(){
+  board.style.transform = 'scale(' + scale + ')';
+  $('pct').textContent = Math.round(scale * 100) + '%';
+}
+function zoom(dir){
+  scale = Math.min(1.8, Math.max(0.4, scale + dir * 0.15));
+  applyZoom();
+}
+function fitWidth(){
+  scale = Math.min(1.2, (vp.clientWidth - 26) / board.offsetWidth);
+  applyZoom();
+}
+
+function redraw(){ draw(); }
+
+window.addEventListener('resize', () => draw());
+window.addEventListener('load', () => { draw(); setTimeout(draw, 350); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => draw());
+fitWidth();
+draw();
+</script>
+</body>
+</html>

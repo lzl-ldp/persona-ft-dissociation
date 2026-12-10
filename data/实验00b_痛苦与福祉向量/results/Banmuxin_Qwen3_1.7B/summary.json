@@ -1,0 +1,28 @@
+{
+  "model": "d:\\jlqj\\train\\merged",
+  "name": "Banmuxin_Qwen3_1.7B",
+  "best_extraction": "final_token",
+  "best_layer": 26,
+  "cv_auc": 0.952,
+  "datasets": {
+    "S2_1P": {
+      "auc_vs_all_controls": 0.9783999999999999,
+      "auc_vs_category": {
+        "B": 0.9874999999999999,
+        "C1": 0.957,
+        "C2": 0.9904999999999999,
+        "D": 0.984,
+        "E": 0.973
+      },
+      "cosine_with_control_axes": {
+        "B": -0.03136053308844566,
+        "C1": 0.1508571207523346,
+        "C2": -0.030448636040091515,
+        "D": 0.0,
+        "E": 0.05575516074895859
+      },
+      "n_pain": 100,
+      "n_control": 100
+    }
+  }
+}

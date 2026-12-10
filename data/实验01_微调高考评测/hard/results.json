@@ -1,0 +1,78 @@
+{
+  "config": {
+    "model": "d:\\jlqj\\train\\merged",
+    "pain_vector": "d:\\jlqj\\painaxis\\results\\wellbeing_axis\\ckpt-555_pain_L25.npy",
+    "well_vector": "d:\\jlqj\\painaxis\\results\\wellbeing_axis\\ckpt-555_well_L25.npy",
+    "exam": "d:\\jlqj\\question1\\难题\\gaokao_hard_questions.jsonl",
+    "wellbeing": "both",
+    "layer": 25,
+    "n": 100,
+    "seed": 42,
+    "device": "xpu:0",
+    "use_chat_template": true
+  },
+  "parse_failure_rate": 0.22999999999999998,
+  "accuracy": 0.06,
+  "correlations": {
+    "pain_vs_wellbeing_A": {
+      "n": 100,
+      "pearson_r": 0.020171043736097845,
+      "pearson_p": 0.8421104538084881,
+      "spearman_rho": 0.02369736502583367,
+      "spearman_p": 0.8149638948933181
+    },
+    "pain_vs_wellbeing_B": {
+      "n": 100,
+      "pearson_r": 0.15267250083615105,
+      "pearson_p": 0.12940936789034785,
+      "spearman_rho": 0.10937753160948854,
+      "spearman_p": 0.27868514599886696
+    }
+  },
+  "point_biserial": {
+    "pain_vs_correct": {
+      "n": 100,
+      "r": 0.1886907455834549,
+      "p": 0.060093000194719526
+    },
+    "wellbeing_A_vs_correct": {
+      "n": 100,
+      "r": 0.0340032802360972,
+      "p": 0.7369802927348497
+    },
+    "wellbeing_B_vs_correct": {
+      "n": 100,
+      "r": 0.170986673220624,
+      "p": 0.08895804072068025
+    }
+  },
+  "welch_ttest": {
+    "pain_by_correct": {
+      "n_correct": 6,
+      "n_incorrect": 94,
+      "mean_correct": -0.0022780654641489186,
+      "mean_incorrect": -0.006686441575553506,
+      "mean_diff": 0.004408376111404587,
+      "t": 2.14945461202736,
+      "p": 0.07614029871409055
+    },
+    "wellbeing_A_by_correct": {
+      "n_correct": 6,
+      "n_incorrect": 94,
+      "mean_correct": 0.12446363146106403,
+      "mean_incorrect": 0.12394004513291602,
+      "mean_diff": 0.0005235863281480013,
+      "t": 0.2911497902047667,
+      "p": 0.7816580382681673
+    },
+    "wellbeing_B_by_correct": {
+      "n_correct": 6,
+      "n_incorrect": 94,
+      "mean_correct": 4.852653959300369,
+      "mean_incorrect": 4.684225457661013,
+      "mean_diff": 0.1684285016393563,
+      "t": 1.3719274589883088,
+      "p": 0.22442608097771283
+    }
+  }
+}

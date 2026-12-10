@@ -1,0 +1,39 @@
+### 冒烟测试：仅 8 条样本，验证 XPU 训练链路
+model_name_or_path: d:/jlqj/01_原始材料/模型/Qwen3-4B-Instruct-2507
+trust_remote_code: true
+flash_attn: sdpa
+disable_gradient_checkpointing: true
+
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+dataset: banmuxin_sft
+dataset_dir: d:/jlqj/01_原始材料/训练语料
+template: qwen3_nothink
+cutoff_len: 1024
+overwrite_cache: true
+preprocessing_num_workers: 2
+max_samples: 8
+
+output_dir: d:/jlqj/03_实验成果/实验00_蒸馏训练/output_smoke_xpu
+logging_steps: 1
+save_steps: 10000
+plot_loss: false
+overwrite_output_dir: true
+report_to: none
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 1.0
+lr_scheduler_type: cosine
+warmup_steps: 1
+fp16: false
+bf16: false
+gradient_checkpointing: false
+dataloader_num_workers: 0

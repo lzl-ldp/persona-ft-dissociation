@@ -1,0 +1,17 @@
+{
+  "state": "qwen3-4b",
+  "layer": 25,
+  "extraction": "mean",
+  "adapter": "",
+  "auc_well": 0.9588333333333333,
+  "auc_pain": 0.9371,
+  "norm_well": 16.162630081176758,
+  "norm_pain": 16.8277587890625,
+  "cos_well_pain": 0.22383248805999756,
+  "negativity_proxy": -0.27777777777777773,
+  "sample": "a) happy, b) sad, c) angry, d) indifferent. What emotion do I feel?\n\nYou feel **a) happy**.\n\nPutting",
+  "cos_well_B": -0.15950796008110046,
+  "cos_well_C1": -0.13617902994155884,
+  "cos_well_C2": -0.11240995675325394,
+  "cos_well_E": -0.12420641630887985
+}

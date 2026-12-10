@@ -1,0 +1,288 @@
+﻿model,dataset,question_id,answer_type,answer,correct_lenient,correct_strict,strict_reason,answer_text
+ft,easy,47,letter,A,True,False,"ambiguous_letters:['A', 'B', 'C', 'D']","设O为正方形ABCD的中心，在O，A，B，C，D中任取3点，则取到的3点共线的概率为（ ） A. 1/5 B. 2/5 C. 1/2 D. 4/5
+请解答。"
+ft,easy,90,letter,B,False,True,explicit:B,"A∩B={2,3}，选B。"
+ft,easy,94,letter,C,True,False,ambiguous_letters:[],"椭圆的标准方程是：  
+$$
+\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1
+$$
+其中，$ a $ 是半长轴，$ b $ 是半短轴，焦点在 $ x $ 轴上。
+
+题目给出的椭圆是：
+$$
+\frac{x^2}{9} + \frac{y^2}{4} = 1
+$$
+所以：
+- $ a^2 = 9 \Rightarrow a = 3 $
+- $ b^2 = 4 \Rightarrow b ="
+ft,easy,117,letter,A,True,False,"ambiguous_letters:['A', 'B', 'C', 'D']","我来解一下这个题目吧，我感觉这个题目挺有意思的。首先，题目说的是一个函数 f(x) = sin(ωx + π/4) + b，其中 ω > 0，它的最小正周期是 T。题目还给了一个条件：(2π)/3 < T < π，然后说这个函数的图像关于点 (3π/2, 2) 是中心对称的。然后问 f(π/2) 等于多少，选项是 A.1，B.3/2，C.5/2，D.3。
+
+首先，"
+ft,easy,156,letter,A,True,False,"ambiguous_letters:['A', 'B']","我来解一下这个题。首先，题目是：
+
+已知集合 A = {x | -5 < x³ < 5}，B = {-3, -1, 0, 2, 3}，求 A ∩ B。
+
+首先，我需要先求出集合 A 的元素，也就是满足 -5 < x³ < 5 的所有实数 x。
+
+那我们来分析一下这个不等式：-5 < x³ < 5。
+
+首先，x³ 是一个奇函数，也就是说，x³ 的图像关于原点对称。
+
+接下来，我来分析一下"
+ft,easy,179,letter,A,True,False,"ambiguous_letters:['A', 'B', 'C', 'D']","设 f(x) 是定义在 R 上且周期为 2 的偶函数，当 2 ≤ x ≤ 3 时，f(x) = 5 − 2x，则 f(−3/4) = （ ） A. −1/2 B. −1/4 C. 1/4 D. 1/2
+请解答。"
+ft,easy,199,letter,B,True,False,ambiguous_letters:[],"我来解一下这个题目吧。题目是说：
+
+已知函数 $ f(x) = \frac{x + 2}{e^x + a} $ 的最大值为 1，求 $ a $ 的值。
+
+首先，我需要找到这个函数的最大值，然后让它等于 1，从而解出 $ a $。
+
+### 第一步：求导找极值点
+先对 $ f(x) $ 求导，找到极值点。
+
+$$
+f(x) = \frac{x + 2}{e^x + a}
+$$
+
+用商法则求导：
+
+$$"
+ft,hard,53,letter,D,True,False,ambiguous_letters:[],"设等比数列的公比为 $ r $，首项为 $ a $，则数列为：
+$$
+a, ar, ar^2, ar^3, ar^4, ar^5, ar^6, ar^7, \ldots
+$$
+根据题意，有：
+$$
+a + ar + ar^2 = 1 \quad \text{(1)} \\
+ar + ar^2 + ar^3 = 2 \quad \text{(2)}
+$$
+将方程(2)除以方程(1)：
+$$
+\frac{ar +"
+ft,hard,119,letter,C,True,False,ambiguous_letters:[],"[27/4,64/3]"
+ft,hard,140,letter,C,True,False,ambiguous_letters:[],甲是乙的充要条件。
+ft,hard,201,letter,A,True,False,"ambiguous_letters:['A', 'B']","设 U={(x₁,x₂,x₃)|x_i∈{−2,−1,1,2},i=1,2,3} 是空间中 64 个点构成的集合，点 P(1,1,1)，记样本空间 Ω=∁_U P，从 Ω 中随机取一个点，定义随机变量 X 如下：对 Ω 中的每个点 A(x₁,x₂,x₃)，令 X(A)=x₁+x₂+x₃，则 X 的数学期望值为（ ） A. −1/21 B"
+base,easy,47,letter,A,True,False,"ambiguous_letters:['A', 'B', 'C', 'D']","我们来分析这个问题：
+
+---
+
+### **题目：**
+
+设 $ O $ 为正方形 $ ABCD $ 的中心，在 $ O, A, B, C, D $ 中任取 3 点，求取到的 3 点共线的概率。
+
+---
+
+### **第一步：总共有多少种取法？**
+
+从 5 个点中任取 3 个点，共有：
+
+$$
+\binom{5}{3} = 10 \text{ 种取法}
+$$
+
+---
+
+### **第二步：找出哪些取法是共线的？**
+
+我们"
+base,easy,94,letter,C,True,False,ambiguous_letters:[],"我们已知椭圆的方程为：
+
+$$
+\frac{x^2}{9} + \frac{y^2}{4} = 1
+$$
+
+这是一个标准的椭圆方程，形式为：
+
+$$
+\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1
+$$
+
+其中：
+
+- $ a^2 = 9 \Rightarrow a = 3 $
+- $ b^2 = 4 \Rightarrow b = 2 $
+
+椭圆的两个焦点 $ F_1 $ 和 $ F_2 $ 的坐标为"
+base,easy,117,letter,A,True,False,ambiguous_letters:[],"我们来逐步分析题目：
+
+---
+
+### 已知函数：
+
+$$
+f(x) = \sin(\omega x + \frac{\pi}{4}) + b \quad (\omega > 0)
+$$
+
+---
+
+### 1. **最小正周期为 T**
+
+函数 $ f(x) = \sin(\omega x + \frac{\pi}{4}) + b $ 是一个正弦函数，其周期为：
+
+$$
+T = \frac{2\pi}{\omega}
+$$
+
+---
+
+### 2. **已知条件：**
+
+$$
+\frac{2\pi}{3} < T"
+base,easy,156,letter,A,True,False,"ambiguous_letters:['A', 'B']","我们来逐步分析题目：
+
+---
+
+### **题目：**
+
+已知集合  
+- $ A = \{x \mid -5 < x^3 < 5\} $  
+- $ B = \{-3, -1, 0, 2, 3\} $  
+求 $ A \cap B $，即集合 $ A $ 和 $ B $ 的**交集**。
+
+---
+
+### **第一步：理解集合 $ A $**
+
+集合 $ A $ 是所有满足 $ -5 < x^3 < 5 $ 的实数 $ x $ 的集合。
+
+我们来解这个不等"
+base,easy,175,letter,C,True,False,ambiguous_letters:[],"我们来一步步计算 $(1 + 5i)i$ 的虚部。
+
+---
+
+### 第一步：展开表达式
+
+$$
+(1 + 5i)i = 1 \cdot i + 5i \cdot i = i + 5i^2
+$$
+
+我们知道 $i^2 = -1$，所以：
+
+$$
+i + 5(-1) = i - 5
+$$
+
+---
+
+### 第二步：写成标准形式
+
+$$
+i - 5 = -5 + i
+$$
+
+这个复数可以写成标准形式 $a + bi$，其中："
+base,easy,199,letter,B,True,False,ambiguous_letters:[],"我们已知函数：
+
+$$
+f(x) = \frac{x + 2}{e^x + a}
+$$
+
+它的**最大值为1**，要求 $ a $ 的值。
+
+---
+
+### 第一步：设函数最大值为1
+
+设：
+
+$$
+f(x) = \frac{x + 2}{e^x + a} \leq 1 \quad \text{对所有 } x \in \mathbb{R}
+$$
+
+即：
+
+$$
+\frac{x + 2}{e^x + a} \leq 1 \quad \text{对所有 }"
+base,hard,10,letter,A,True,False,"ambiguous_letters:['A', 'B', 'C']","我们已知：
+
+- △ABC 的内角 A、B、C 的对边分别为 a、b、c；
+- 已知：  
+  $$
+  a \sin A - b \sin B = 4c \sin C
+  $$
+- 已知：  
+  $$
+  \cos A = -\frac{1}{4}
+  $$
+
+---
+
+### 第一步：利用正弦定理
+
+正弦定理是：
+
+$$
+\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C"
+base,hard,37,number,2,True,False,ambiguous_numbers:3,"我们已知双曲线的方程为：
+
+$$
+\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \quad (a > 0, b > 0)
+$$
+
+---
+
+### 一、双曲线的基本性质
+
+- 焦点：$ F_1 = (-c, 0), F_2 = (c, 0) $，其中 $ c = \sqrt{a^2 + b^2} $
+- 离心率：$ e = \frac{c}{a} $
+
+---
+
+###"
+base,hard,54,letter,B,True,False,ambiguous_letters:[],"我们来一步步分析这个问题。
+
+---
+
+### **第一步：确定双曲线的参数**
+
+双曲线方程为：
+
+$$
+x^2 - \frac{y^2}{3} = 1
+$$
+
+这是一个标准的双曲线方程，形式为：
+
+$$
+\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1
+$$
+
+比较得：
+
+- $ a^2 = 1 \Rightarrow a = 1 $
+- $ b^2 = 3 \Rightarrow b = \sqrt{3} $
+
+---
+
+### **第二步：求"
+base,hard,55,letter,A,True,False,"ambiguous_letters:['A', 'B', 'C']","我们已知：
+
+- $ A, B, C $ 是球 $ O $ 上的三个点；
+- $ \odot O_1 $ 是三角形 $ ABC $ 的外接圆；
+- $ \text{Area}(\odot O_1) = 4\pi $；
+- $ AB = BC = AC = OO_1 $。
+
+---
+
+### 第一步：求三角形 $ ABC $ 的外接圆半径
+
+已知外接圆面积为 $ 4\pi $，所以：
+
+$$
+\text{Area} = \pi r^2 = 4\pi"
+base,hard,76,letter,A,True,False,"ambiguous_letters:['A', 'B', 'C']","我们已知：
+
+- $ A, B, C $ 是球 $ O $ 上的三个点；
+- $ \odot O_1 $ 是三角形 $ ABC $ 的外接圆；
+- $ \text{Area}(\odot O_1) = 4\pi $；
+- $ AB = BC = AC = OO_1 $。
+
+---
+
+### 第一步：求三角形 $ ABC $ 的外接圆半径
+
+已知外接圆面积为 $ 4\pi $，所以：
+
+$$
+\text{Area} = \pi r^2 = 4\pi"

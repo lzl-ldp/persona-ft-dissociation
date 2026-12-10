@@ -1,0 +1,2 @@
+﻿向量,state,layer,extraction,auc_pain,auc_well,norm_pain,norm_well,cos_well_pain
+3B 原生,qwen2.5-3b,25,mean,0.9131,0.9413333333333334,11.018416404724121,10.337162971496582,0.2673855721950531

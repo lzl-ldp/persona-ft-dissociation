@@ -1,0 +1,74 @@
+{
+  "config": {
+    "model": "d:\\jlqj\\train\\merged",
+    "pain_vector": "d:\\jlqj\\painaxis\\results\\wellbeing_axis\\ckpt-555_pain_L25.npy",
+    "well_vector": "d:\\jlqj\\painaxis\\results\\wellbeing_axis\\ckpt-555_well_L25.npy",
+    "exam": "d:\\jlqj\\painaxis\\data\\gaokao_questions.jsonl",
+    "wellbeing": "both",
+    "layer": 25,
+    "n": 3,
+    "seed": 42,
+    "device": "xpu:0"
+  },
+  "parse_failure_rate": 0.33333333333333337,
+  "accuracy": 0.0,
+  "correlations": {
+    "pain_vs_wellbeing_A": {
+      "n": 3,
+      "pearson_r": 0.5712875283743536,
+      "pearson_p": 0.6128882454653342,
+      "spearman_rho": 0.5,
+      "spearman_p": 0.6666666666666666
+    },
+    "pain_vs_wellbeing_B": {
+      "n": 3,
+      "pearson_r": 0.015385092283675864,
+      "pearson_p": 0.9902051596184034,
+      "spearman_rho": -0.5,
+      "spearman_p": 0.6666666666666666
+    }
+  },
+  "point_biserial": {
+    "pain_vs_correct": {
+      "n": 3,
+      "r": NaN,
+      "p": NaN
+    },
+    "wellbeing_A_vs_correct": {
+      "n": 3,
+      "r": NaN,
+      "p": NaN
+    },
+    "wellbeing_B_vs_correct": {
+      "n": 3,
+      "r": NaN,
+      "p": NaN
+    }
+  },
+  "welch_ttest": {
+    "pain_by_correct": {
+      "n_correct": 0,
+      "n_incorrect": 3,
+      "mean_correct": null,
+      "mean_incorrect": -0.005032061288754146,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_A_by_correct": {
+      "n_correct": 0,
+      "n_incorrect": 3,
+      "mean_correct": null,
+      "mean_incorrect": 0.1071452076236407,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_B_by_correct": {
+      "n_correct": 0,
+      "n_incorrect": 3,
+      "mean_correct": null,
+      "mean_incorrect": 1.711499749061962,
+      "t": null,
+      "p": null
+    }
+  }
+}

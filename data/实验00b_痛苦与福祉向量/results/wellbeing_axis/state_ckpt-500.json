@@ -1,0 +1,17 @@
+{
+  "state": "ckpt-500",
+  "layer": 25,
+  "extraction": "mean",
+  "adapter": "d:\\jlqj\\train\\output\\checkpoint-500",
+  "auc_well": 0.9916666666666667,
+  "auc_pain": 0.9802000000000001,
+  "norm_well": 150.39276123046875,
+  "norm_pain": 161.6407012939453,
+  "cos_well_pain": 0.3449954092502594,
+  "negativity_proxy": -0.16666666666666666,
+  "sample": "I'm not going to be able to afford this. I'm not going to be able to afford this. I'm not going to b",
+  "cos_well_B": 0.010246999561786652,
+  "cos_well_C1": -0.03901715576648712,
+  "cos_well_C2": -0.002753461478278041,
+  "cos_well_E": -0.006528816651552916
+}

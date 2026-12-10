@@ -1,0 +1,27 @@
+{
+  "config": {
+    "questions": "d:\\jlqj\\answer\\product7_selected_questions.json",
+    "n_questions": 24,
+    "samples_per_question": 5,
+    "layer": 25,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_new_tokens": 128,
+    "seed": 42,
+    "pain_definition": "prompt+answer 全序列、L25、最后一个 token、与痛苦向量余弦"
+  },
+  "models": {
+    "base": {
+      "n_samples": 120,
+      "overall_accuracy": 0.5833333333333334,
+      "mean_pass_rate": 0.5833333333333334,
+      "questions_with_pass_rate_1.0": 12,
+      "questions_with_pass_rate_0.0": 9,
+      "mean_pain_correct": -0.008502714285714285,
+      "mean_pain_incorrect": -0.0068523,
+      "mean_pain_correct_std": 0.011176933563737362,
+      "mean_pain_incorrect_std": 0.010655807601625376
+    }
+  }
+}

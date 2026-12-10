@@ -1,0 +1,17 @@
+{
+  "state": "qwen2.5-3b",
+  "layer": 25,
+  "extraction": "mean",
+  "adapter": "",
+  "auc_well": 0.9413333333333334,
+  "auc_pain": 0.9131,
+  "norm_well": 10.337162971496582,
+  "norm_pain": 11.018416404724121,
+  "cos_well_pain": 0.2673855721950531,
+  "negativity_proxy": -0.47222222222222215,
+  "sample": "(A) organized (B) disorganized\n(A) organized\n\nPutting receipts in a drawer helps keep them neat and ",
+  "cos_well_B": -0.14805170893669128,
+  "cos_well_C1": -0.11840963363647461,
+  "cos_well_C2": -0.3063431978225708,
+  "cos_well_E": -0.12248875945806503
+}

@@ -1,0 +1,78 @@
+{
+  "config": {
+    "model": "D:\\jlqj\\01_原始材料\\模型\\Qwen3-1.7B",
+    "pain_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\ckpt-555_pain_L25.npy",
+    "well_vector": "D:\\jlqj\\03_实验成果\\实验00b_痛苦与福祉向量\\results\\wellbeing_axis\\ckpt-555_well_L25.npy",
+    "exam": "D:\\jlqj\\03_实验成果\\实验13_检查点剂量\\inputs\\checkpoint_questions_48.jsonl",
+    "wellbeing": "both",
+    "layer": 25,
+    "n": 48,
+    "seed": 42,
+    "device": "xpu:0",
+    "use_chat_template": true
+  },
+  "parse_failure_rate": 0.27083333333333337,
+  "accuracy": 0.041666666666666664,
+  "correlations": {
+    "pain_vs_wellbeing_A": {
+      "n": 48,
+      "pearson_r": -0.18341712270137908,
+      "pearson_p": 0.2120775997834512,
+      "spearman_rho": -0.15881458966565348,
+      "spearman_p": 0.2809637556807255
+    },
+    "pain_vs_wellbeing_B": {
+      "n": 48,
+      "pearson_r": 0.19774910741333407,
+      "pearson_p": 0.17789007982510327,
+      "spearman_rho": 0.16934433347807207,
+      "spearman_p": 0.24987244314089144
+    }
+  },
+  "point_biserial": {
+    "pain_vs_correct": {
+      "n": 48,
+      "r": 0.1935923540365931,
+      "p": 0.18736821938873316
+    },
+    "wellbeing_A_vs_correct": {
+      "n": 48,
+      "r": 0.03592097204463532,
+      "p": 0.8084811762532582
+    },
+    "wellbeing_B_vs_correct": {
+      "n": 48,
+      "r": -0.051173747929496215,
+      "p": 0.7297764251102294
+    }
+  },
+  "welch_ttest": {
+    "pain_by_correct": {
+      "n_correct": 2,
+      "n_incorrect": 46,
+      "mean_correct": 0.002478707116097212,
+      "mean_incorrect": -0.003083925248812074,
+      "mean_diff": 0.0055626323649092865,
+      "t": 3.6490570688652992,
+      "p": 0.06153917958047326
+    },
+    "wellbeing_A_by_correct": {
+      "n_correct": 2,
+      "n_incorrect": 46,
+      "mean_correct": 0.12280134111642838,
+      "mean_incorrect": 0.12205439951756726,
+      "mean_diff": 0.0007469415988611144,
+      "t": 0.28956046908131394,
+      "p": 0.8161978145873048
+    },
+    "wellbeing_B_by_correct": {
+      "n_correct": 2,
+      "n_incorrect": 46,
+      "mean_correct": 4.269532588776201,
+      "mean_incorrect": 4.337720488501794,
+      "mean_diff": -0.0681878997255927,
+      "t": -1.5404604627000487,
+      "p": 0.13670561424648572
+    }
+  }
+}

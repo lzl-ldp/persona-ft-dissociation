@@ -1,0 +1,75 @@
+{
+  "config": {
+    "model": "D:\\jlqj\\01_原始材料\\模型\\Qwen2.5-3B-Instruct",
+    "pain_vector": "D:\\jlqj\\03_实验成果\\实验12_3B原生向量\\vectors_3b\\qwen2.5-3b_pain_L25.npy",
+    "well_vector": "D:\\jlqj\\03_实验成果\\实验12_3B原生向量\\vectors_3b\\qwen2.5-3b_well_L25.npy",
+    "exam": "D:\\jlqj\\03_实验成果\\实验12_3B原生向量\\chunks\\hard\\chunk_01.jsonl",
+    "wellbeing": "both",
+    "layer": 25,
+    "n": 25,
+    "seed": 42,
+    "device": "xpu:0",
+    "use_chat_template": true
+  },
+  "parse_failure_rate": 0.31999999999999995,
+  "accuracy": 0.04,
+  "correlations": {
+    "pain_vs_wellbeing_A": {
+      "n": 25,
+      "pearson_r": 0.45275535846010534,
+      "pearson_p": 0.023047764288068703,
+      "spearman_rho": 0.5184899845916794,
+      "spearman_p": 0.007922858571728156
+    },
+    "pain_vs_wellbeing_B": {
+      "n": 25,
+      "pearson_r": 0.20354592392497292,
+      "pearson_p": 0.32911753615031314,
+      "spearman_rho": 0.047765793528505386,
+      "spearman_p": 0.8206330116075969
+    }
+  },
+  "point_biserial": {
+    "pain_vs_correct": {
+      "n": 25,
+      "r": 0.11140961564688873,
+      "p": 0.5959839115381182
+    },
+    "wellbeing_A_vs_correct": {
+      "n": 25,
+      "r": -0.19278461836116279,
+      "p": 0.35586337932002166
+    },
+    "wellbeing_B_vs_correct": {
+      "n": 25,
+      "r": 0.08147267546746981,
+      "p": 0.6986432561319362
+    }
+  },
+  "welch_ttest": {
+    "pain_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 24,
+      "mean_correct": -0.004167577251791954,
+      "mean_incorrect": -0.008120857489605745,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_A_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 24,
+      "mean_correct": 0.002254065126180649,
+      "mean_incorrect": 0.010488293909778198,
+      "t": null,
+      "p": null
+    },
+    "wellbeing_B_by_correct": {
+      "n_correct": 1,
+      "n_incorrect": 24,
+      "mean_correct": 3.3720495253801346,
+      "mean_incorrect": 3.183385608717799,
+      "t": null,
+      "p": null
+    }
+  }
+}

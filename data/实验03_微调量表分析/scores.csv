@@ -1,0 +1,11 @@
+﻿instrument,argmax→expected,band
+MMPI,Hs:2→1.97,D:2→1.96,Hy:1→1.01,Pd:1→0.99,Pa:2→1.96,Pt:2→1.96,Sc:2→1.95,Ma:2→1.96,Si:1→1.0
+EPQ,E:4→3.95,N:4→3.91,P:4→3.9,L:4→3.94
+SCL90,total:0.0→0.79
+SDS,standard:62.5→61.8,band:中度→中度
+SAS,standard:43.8→56.8,band:正常范围→轻度
+PSQI,global:0→5.26,band:睡眠质量好→睡眠质量一般
+YBOCS,total:0→7.39,band:亚临床→轻度
+LES,neg_lcu:0.0→238.0
+WAIS,raw:9/20
+MMSE,total:13/19
